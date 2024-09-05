@@ -1,0 +1,2204 @@
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+
+This is a temporary script file.
+"""
+
+"""
+Function for checking the divisibility
+Notice the indentation after function declaration 
+and if and else statement 
+"""
+
+def checkDivisibility(a,b):
+    if a % b == 0:
+        print("a is divisible by b")
+    else:
+        print("a is not divisible by b")
+
+# deriver program to test the above program 
+
+# checkDivisibility(4, 3)
+
+# # Assigning string to a variable 
+# a = "This is string"
+# print(a)
+
+# b = 'This is string'
+# print(b)
+
+# c = '''This is string'''
+# print(c)
+
+# # declaring a list 
+# L = [1, "a", "string", 1+2]
+# print(L)
+
+# # adding an element in the list
+# L.append(6)
+
+# print(L)
+
+# L.append("h")
+
+# print(L)
+
+# L.append("Metehan gencer")
+# print(L)
+
+# List = [1, 2, "M", 20-9, "Metehan GENCER is an Embedded System Engineer"]
+
+# print(List)
+
+# List.append("Mete")
+
+# print(List)
+
+# tup = (1, "a", "string", 1+2)
+# print(tup)
+# print(tup[1])
+# print(tup[2])
+# print(tup[3])
+
+# i = 1
+# while (i <= 10):
+#     print(i)
+#     i += 1
+
+# s = "hello world"
+
+# for i in s:
+#     print(i)
+
+
+# m = "Metehan gencer"
+
+# for i in m:
+#     print(i)
+
+
+# mete= "Bende özledim bende resmin var şu an elimde"
+
+# for i in mete:
+#     print(i)
+
+# g = "Hatice am"
+# for i in g:
+#     print(i)
+
+# name = "75856"
+
+# for m in name:
+#     print(m)
+    
+# iteration by for loop on list 
+
+# L = [1, 2, 8, 9, 6, 3]
+
+# for i in L:
+#     print(i)
+    
+# L = [5,6,8,96,52]
+# for i in L:
+#     print(i)
+
+# tup = (1, 2, 63, "a", 'Metehan')
+# for i in tup:
+#     print(i)
+
+# for i in range(0,10):
+#     print(i)
+    
+# for m in range(50,100):
+#     print(m)
+
+# for i in range(1000,10000):
+#     print(i)
+
+# # Create a new dectionary 
+# d = dict() # or d = {}
+
+# # Add a key - value pair to dictionary 
+# d['xyz'] = 123
+# d['abc'] = 345
+
+# # print the whole dicitionary 
+# print(d)
+
+# # print only the keys 
+# print(d.keys())
+
+# # print only values 
+# print(d.values())
+
+# # iterate only dictionary 
+# for i in d:
+#     print("%s %d" %(i, d[i]))
+
+# # another method of iteration 
+# for index, key in enumerate(d):
+#     print(index, key, d[key])
+    
+# # check if key exist 
+# print('xyz' in d)
+
+# # delete the key-value pair 
+# del d['xyz']
+
+# # check again 
+# print('xyz' in d)
+
+# Function to illustrate break in loop
+# def breakTest(arr):
+#     for i in arr:
+#         if i == 5:
+#             break
+#         print(i)
+#     # for new line
+#     print("")
+    
+# # function to illustrate continue in loop
+# def continueTest(arr):
+#     for i in arr:
+#         if i == 5:
+#             continue
+#         print(i)
+    
+#     # for new line 
+#     print("")
+    
+# # Function to illustrate pass 
+# def passTest(arr):
+#     pass
+
+# # deriver program to tast above function 
+# arr = [1,3,4,5,6,7]
+
+# # illustrate break 
+# print("Break method output")
+# breakTest(arr)
+
+# # illustrate continue 
+# print("continue method output")
+# continueTest(arr)
+
+# # illustrate pass - Does nothing 
+# passTest(arr)
+
+# python program to test map, filter and lambda
+
+# items = [1, 2, 3, 4, 5]
+
+# # using map function to map the lambda operation on items 
+# cubes = list(map(lambda x: x**3, items))
+# print(cubes)
+
+# # print paranthesis contains a lambda form, that is 
+# # a squaring function and second paranthesis represents 
+# # calling lambda
+# print((lambda x: x**2)(4))
+
+# # make function of two argumens that return their product 
+# print((lambda x, y: x * y)(5,5))
+
+# # using filter function to filter all 
+# # numbers less than 5 from a list 
+# number_list = range(-10,10)
+# lessThanFive = list(filter(lambda x: x < 4, number_list))
+# print(lessThanFive)      
+
+# -------------------------------------------------------------------------------------
+      
+# code without using map, filter and lambda 
+
+# Find the number which are odd in the list 
+# and multiply them by 5 and crete a new list 
+
+# declare a new list 
+# x = [2, 3, 4, 5, 6]
+
+# # empty list for answer 
+# y = []
+
+# # perform the operations and print the answer 
+# for v in x:
+#     if v % 2:
+#       y += [v * 5] 
+      
+# print(y)
+
+# above code with map, filter and lambda
+
+# declare a list 
+# x = [2, 3, 4, 5, 6]
+
+# # perform the same operation as in above post 
+# y = list(map(lambda v: v * 5, filter(lambda u: u % 2, x)))
+# # print
+# amount = 10000
+
+# if (amount > 2999):
+#     print("You are aligible to purchase Dsa Paced")
+
+# marks = 10000
+ 
+# a = marks / 0 
+
+# print(a)
+
+"""
+   Here a TypeError is raised as both the datatyps are different which are 
+   being added
+   """
+# # example TypeError 
+# x = 5 
+# y = "Hello"
+
+# try:
+#     z = x + y
+# except TypeError:
+#     print("Error: cannot add an int and a str")
+
+# print(z)
+
+# a = [1,2,3]
+
+# try:
+#     print("Second element = %d" %(a[1]))  
+#     print("Fourth element = %d" %(a[3]))
+# except:
+#     print("An error occured")
+#     print("mete")
+
+# def fun(a):
+#     if a < 4:
+#         b = a / (a - 3)
+#     print("value of b = ", b)
+
+# try:
+#     # fun(3)
+#     fun(5)
+# except ZeroDivisionError:
+#     print("ZeroDivisionError Occured and Handled")
+# except NameError:
+#     print("NameError and Handled")
+    
+# def AbyB(a,b):
+#     try:
+#         c = ((a + b) / (a - b))
+#     except ZeroDivisionError():
+#         print("a / b result in 0")
+#     else:
+#         print(c)
+        
+# AbyB(2.0, 3.0)
+# AbyB(5.0, 3.0)
+    
+# print("hello")
+
+# import sys
+# print(sys.version)
+
+# if(5 > 6):
+#     print("fşve is greater than two")
+#     x = 0
+# else:
+#     print("No")
+
+# if 5 > 2:
+#      print("five is greater than two")
+#      print("five is greater than two")
+
+# x = 5
+# y = "Hello world"
+
+# print(x)
+# print(y)
+
+# # This is a comment 
+# print("metehan")        # This is a comment 
+
+# # This is a comment 
+# # written in 
+# # more than just one line 
+
+# """
+#     this is a comment 
+#     written in 
+#     more than just one line 
+# """
+
+# print("ldmflkdsmv")
+
+# x = 8           # x is of type int
+# x = "dşvdededededededrflrfrofjeropfjıerofjrıeofjheırfjheröl"     # x is now of type string 
+# print(x)
+
+# x = str(10)  # x will be '3'
+# y = int(3)  # y will be 3
+# z = float(3)    # y will be 3.0
+
+# x = 15.0
+# y = "elöölf"
+
+# print(type(x))
+# print(type(y))
+
+# x = "lfkjfıdjfd"
+# # is the same as 
+# x = 'ssxsxsxsxs'
+
+# print(x)
+
+# a = 5 
+# A = 1
+
+# # this will create two variables
+# # python is a case-sensitive language 
+# # A will not overwrite a
+
+# print(a)
+# print(A)
+
+# myvar = "John"
+# my_var = "John"
+# _my_var = "John"
+# myVar = "John"
+# MYVAR = "John"
+# myvar2 = "John"
+
+# myvar = "John"
+# my_varvar = "John"
+# myvar = "John"
+
+# myVariableName = "deffrofrfo"
+
+# # Camel case
+# print(myVariableName)
+
+# x, y, z = "ddfdf", "dfrgrg", "yhy"
+
+# print(x)
+# print(y)
+# print(z)
+
+# z = y = z = "mkhtkhmkhmtykhyt25222"
+
+# print(x)
+# print(y)
+# print(z)
+
+# x = "python is awesome"
+# print(x)
+
+# x = "python"
+# y = " is"
+# z = " awesome"
+
+# print(x,y,z)
+
+# print(x + y + z)
+
+# x = 7
+# y = 4
+
+# print(x + y)
+
+# x = 3
+# y = "dcdf"
+
+# print(x, y)
+
+# #------------------------------------------------------------------------------
+# # x = "awesome4"
+
+# # def myfunc():
+# #     x = "fantastic4"
+# #     print("python is " + x)
+    
+# # myfunc()
+# # print("python is " + x)
+
+# # def myfunc():
+# #     global x
+# #     x = "fantastic"                 # 
+   
+# #     print("dedede " + x)
+
+# # myfunc()
+# # print("python is " + x )
+
+# # print("ddöeldöeldöeldöeldöel")
+
+# # def myfunc():
+# #     global x
+# #     x = "mete"
+
+# # myfunc()
+# # print("me " + x)
+
+# # x = "awesome"
+
+# # def myfunc():
+# #     global x
+# #     x = "fantastic"
+# #     x = "poo"
+    
+# # myfunc()
+# # print("python is " + x)
+
+# # x = 5
+# # print(type(x))
+
+# # y = 1.0
+# # print(type(y))
+
+# # z = "ddödcdc"
+# print(type(z))
+# """
+#             these are python data type
+# """
+
+
+# x = "helllo"
+# print(x)
+# print(type(x))
+
+# x = 20
+# print(x)
+# print(type(x))
+
+# x = 20.55
+# print(x)
+# print(type(x))
+
+# x = 1j
+# print(x)
+# print(type(x))
+
+# x = ["apple", "banana", "chery"]    # list
+# y = ["mete", "kdsf", "lfrlfmrl"]    # list
+# z = ["mete", "çdşfçr", "çlöflrfölrförlförlförlfö"]  # list
+# print(x)
+# print(type(x))
+
+# x = ("apple", "banana", "chery")   # tuple
+# x = ("sws", "frfr", "lkıkkfjghbf") # tuple 
+# x = ("fölförf", "şförlf", "çşrflrmg")   # tuple
+# print(x)                           # tuple                 
+# print(type(x))                     # tuple 
+
+# x = range(1000) 
+# print(x)
+# print(type(x))
+
+# x = {"name" : "john" , "age" : 52}  # dict
+# y = {"name" : "mete" , "age" : 100} # dict 
+# z = {"name" : "aslan" , "age" : 15, "surname" : "han"} # dict   
+# print(x)
+# print(type(x))
+# print(y)
+# print(type(y))
+# print(z)
+# print(type(z))
+
+# x = {"apple", "banana", "chery"}   # set
+# y = {"sldölsd", "lödlf", "ldcödlcm"}    #set 
+# s = {"sercan", "selam", "dşcödlcd"}     # set
+
+# print(x)
+# print(type(x))
+# print(y)
+# print(type(y))
+
+# x = frozenset({"apple", "banana", "chery"})   # frozenset
+# print(x)
+# print(type(x))
+
+# y = frozenset({"mede", "lkfr", "lkfv"})       # frozenset
+  
+# print(y)
+# print(type(y))
+
+# x = True 
+# print(x)
+# print(type(x))
+
+# y = False  
+# print(y)
+# print(type(y))
+
+# x = b"hello"
+# y = b"mete"
+# print(x)
+# print(type(x))
+  
+# print(y)
+# print(type(y))
+
+# x = b"metegabb"
+# print(x)
+# print(type(x))
+
+# x = bytearray(9)
+# print(x)
+# print(type(x))
+
+# y = bytearray(100)
+# print(y)
+# print(type(y))
+
+# g = bytearray(2)
+# print(g)
+# print(type(g))
+
+
+# x = memoryview(bytes(5))
+# print(x)
+# print(type(x))
+
+# x = memoryview(bytes(10))
+# print(x)
+# print(type(x))
+
+# x = None
+# print(x)
+# print(type(x))
+
+# setting the specific data type
+
+# x = str("hello")
+# print(x)
+# print(type(x))
+
+# x = int(10)
+# print(x)
+# print(type(x))
+
+# x = float(1.0)
+# print(x)
+# print(type(x))
+
+# x = complex(5j)
+# print(x)
+# print(type(x)) 
+
+
+# x = list(("apple", "banana", "cherru"))
+# print(x)
+# print(type(x))
+
+# x = tuple(("apple", "banana", "cherry"))
+# print(x)
+# print(type(x))
+
+# x = range(3)
+# print(x)
+# print(type(x))
+
+# x = dict(name = "John", age = 52)
+# print(x)
+# print(type(x))
+
+# x = set(("apple", "hello", "delammmm"))
+# print(x)
+# print(type(x))
+
+# x = frozenset(("apple", "banana", "128526"))
+# print(x)
+# print(type(x))
+
+
+# x = bool(0)
+# print(x)
+# print(type(x))
+
+
+# x = bytearray(5)
+# print(x)
+# print(type(x))
+ 
+
+
+# x = memoryview(bytes(5))
+# print(x)
+# print(type(x))
+
+# x = 1    # int
+# y = 2.5  # float
+# z = 1j   # complex
+
+# print(type(x))
+# print(type(y))
+# # print(type(z))
+
+# # x = 1
+# # y = 25165165151515161516151
+# # z = -3256855
+
+# # print(type(x))
+# # print(type(y))
+# # print(type(z))
+
+# # x = 1.10
+# # y = 1.0 
+# # z = -35.59
+
+# # print(type(x))
+# # print(type(y))
+# # print(type(z))
+
+
+
+# # print(type(x))
+# # print(type(y))
+# # print(type(z)) 
+
+# # x =  3 + 5j
+
+# # y = 5j
+# # z = -5j
+# # print(type(x))
+# # print(type(y))
+# # print(type(z))
+
+# # tr = 15 - 58j
+# # print(tr)
+# # print(type(tr))
+
+# x = 1           # int
+# y = 2.8         # float
+# z = 1j          # complex    
+# t = 2           # int        
+
+# # convert from int from float 
+# a = float(x)
+
+# # convert from float to int
+# b = int(y)
+
+# # convert from int to complex
+# c = complex(x)
+
+# # convert from int to complex
+# d = complex(t)          # 2 + 0j
+
+# # # convert from complex to int 
+# # e = int(z)
+
+
+# print(a)
+# print(b)
+# print(c)
+# print(d)
+
+# print(type(a))
+# print(type(b))
+# print(type(c))
+# print(type(d))
+
+# import random 
+# print(random.randrange(1,10000))
+# print(random.randrange(2,9000))
+# print(random.randrange(300,15000))
+# print(random.randrange(500,9823))
+# print(random.randrange(150,12000))
+# print(random.randrange(152,98632))
+# print(random.randrange(856,789654))
+# print(random.randrange(789,56685))
+# print(random.randrange(589,5262332))
+# print(random.randrange(10,125))
+
+
+# # typecasting 
+
+# x = int(1)
+# y = int(2.8)
+# z = int("3")
+
+# print(x)
+# print(y)
+# print(z)
+
+# x = float(1)                    
+# y = float(2.8)
+# z = float("3")
+# w = float("4.2")
+
+# print(x)
+# print(y)
+# print(z)
+# print(w)
+
+# x = str("s1")
+# y = str(2)
+# z = str(3.0)
+
+# print(x)
+# print(y)
+# print(z)
+
+# # "hello" is the same as 'hello'
+
+# print("mete")
+# print("fgt")
+
+# print("it is alright")
+# print("he is called 'mete'")
+# print('he is called "aslan"')
+
+# a = "hello "
+# print(a)
+
+# a = """Lorem ipsum dolor sit amet,
+# consectetur adipiscing elit,
+# sed do eiusmod tempor incididunt
+# ut labore et dolore magna aliqua."""
+       
+# print(a)
+
+# mete = """Metehan
+# GENCER
+# is 
+# an 
+# Embedded 
+# System 
+# Engineer."""
+
+# print(mete)
+
+# a = '''Lorem ipsum dolor sit amet,
+# consectetur adipiscing elit,
+# sed do eiusmod tempor incididunt
+# ut labore et dolore magna aliqua.'''
+
+# print(a)
+
+# a = "Hello, World"
+# print(a[0])
+# print(a[1])
+# print(a[2])
+# print(a[3])
+# print(a[4])
+# print(a[5])
+# print(a[6])
+# print(a[7])
+# print(a[8])
+# print(a[9])
+# print(a[10])
+# print(a[11])
+
+# for x in "banana":
+#     print(x)
+
+# for m in "Mete":
+#     print(m)
+
+# for te in "MEE":
+#     print(te)
+
+# for tr in "METEHAN gencer is an embedded system engineer":
+#     print(tr)
+#     print("mete")
+#     print("weee")
+
+# a = "hello world"
+# print(len(a))
+
+# m = "metehan gençer is an embedded system engineer"
+# print(len(m))
+
+# t = len(m)
+# print(t)
+
+# r = "mer"
+# print(len(r))
+
+# txt = "The best things in life are free!"
+# print("freee" in txt)
+# print(" " in txt)
+# print("best" in txt)
+# print("fdlfdf" in txt)
+
+# txt = "The best things in life are free"
+
+# if "expensive" not in txt:
+#     print("No, 'expensive' is NOT present")
+
+# message = "MEtehan GENCER is an Embedded System Engineer"
+
+# if "iss" not in message:
+#     print("your message is:", message)
+#     print("your test is not present in the message")
+# else:
+#     print("YOUR MESSAGE IS: ", message)
+#     print("your text is present in the message")
+
+# b = "hello, world"
+# print(b[0:12])
+
+# print(b[:5])
+# print(b[:4])
+# print(b[5:])
+# print(b[-5:-2])
+
+# a = "Hello, World"
+# print(a.upper())
+
+# A = "METEHAN GENCER"
+# print(A.lower())
+
+# # a = "                         Hello, World"
+# print(a.strip())        # returns "hello, world"
+# print(a)
+
+# print(a.replace("H", "J"))
+
+# text = "Metehan GENCER"
+# print(text.replace("M", "l"))
+# print(text.replace("E", "p"))
+# print(text)
+
+# message = "Metehan GENCER is an Embedded System Engineer"
+# print(message.replace("i", "K"))
+# print(message.replace("e", "ĞĞ"))
+
+# a = "Hello, World"
+# print(a.split(","))
+
+# textMessage = "Metehan, gencer,is, an, embedded, system, engineer"
+# print(textMessage.split(","))
+
+# textMessage = "Meteha - gencer - is - an - embedded - sytem - engineer"
+# print(textMessage.split("-"))
+
+# # String Concatenation 
+# a = "Hello"
+# b = "world"
+# c = a + b
+# print(c)
+
+# name = "Metehan"
+# surname = " GENCER"
+
+# stringConcatenation = name + surname
+# print(stringConcatenation)
+
+# sensor1 = "ready"
+# sensor2 = "All right"
+
+# totalValue = sensor1 + sensor2
+# print(totalValue)
+
+# a = "Hello"
+# b = "world"
+
+# c = a + "                " + b
+ 
+# print(c)
+
+# name = "nevar la"
+# sur = "kelalaşa"
+
+# nam = name + " " + sur 
+
+# print(nam)
+
+# """ f-string 
+#     To specify a string as an f-string, simply put an 
+#     f in front of the string literal, an add curly brackets 
+#     {} as placeholder for variable and other operations
+# """
+
+# age = 46
+# txt = f"My Name is Metehan, I am {age}"
+# print(txt)
+
+# year = 100
+# txt = f"Metehan is the best Engineer in the {year} world"
+# print(txt)
+
+# number1 = 125
+# number2 = 100
+
+# text = f"my name is mete {number1} {number2}"  
+# print(text)
+
+# """
+#     Placeholder can contain vareiablesi operators, functions, and modifiers to format teh value
+# """
+
+# price = 552
+# txt = f"the price is {price} dollars"
+# print(txt)
+
+# newValue = 15
+# message = f"the new value is {newValue}"
+# print(message)
+
+# price = 59
+# txt = f"The price is {price:.2f} dollars"
+# print(txt)
+
+# newPrice = 1000
+# newText = f"The new Price is {newPrice:.4f} dollars"
+# print(newText)
+
+# txt = f"The price is {20 * 59} dollars"
+# print(txt)
+
+# print( 20 * 59 )
+
+# newValue = f"The new values added {100 + 110} the new values here"
+
+
+# print(newValue)
+
+# txt = "We are the so-called  \"Vikings\"  from the north"
+# print(txt)
+
+# new = "We are love Python \"and a new languages\" from new software area"
+# print(new)
+
+# txt = "It\'s alright"
+# print(txt)
+
+# new = "Metehan\'s new software language"
+# print(new)
+
+# txt = "Ahmet\'s apple"
+# print(txt)
+
+# # This is an escaspe character "\"
+
+# variable = "The woman\'s new skirt"
+# print(variable)
+
+# txt = "This will insert one \\ (backslash)."
+# print(txt)
+
+# newMEssage = "This will become so good practice \\"
+# print(newMEssage)
+
+# newMessageForPractice = " \\ \\ \\ \\ \\"
+# print(newMessageForPractice)
+
+# txt = "Hello\nMetehan"
+# print(txt)
+
+# # new = "MEtehan\nGENCER\nis\nan\nEmbedded\nsystem\nEngineer"
+# # print(new)
+
+
+# # txt = "Hello\rWorld"
+# # print(txt)
+
+# print("Metehan\r GENCERSelam")
+
+# txt = "Hello\t\t\t\t\t\t\t\tWorld"
+# print(txt)
+
+
+# # This example erases one character (backspace):
+# txt = "Hello \b\b\b\bWorld"
+# print(txt)
+
+# # A backslash followed by three integers will result in a octal value
+# txt = "\110\145\154\154\110"
+# print(txt)
+
+# # A backslash followed by an 'x' and a number represents a hex value 
+# txt = "\x48\x65\x6c\x6c\x6f"
+# print(txt)
+
+# txt = "hello, and welcome to my world"
+# x = txt.capitalize()
+# print(x)
+
+# new = "my name is metehan"
+# v = new.capitalize()
+# print(v)
+
+# txt = "python is fun"
+# x = txt.capitalize()
+# print(x)
+
+# txt = "36 is my age"
+# x = txt.capitalize()
+# print(x)
+
+# txt = "Hello, And Welcome Tp My World"
+# x = txt.casefold()
+
+# print(x)
+
+# txt = "banana"
+# x = txt.center(40)
+# print(x)
+
+# x = txt.center(20, "T")
+# print(x)
+
+# myNew = "metehan"
+# x = myNew.center(20, "S")
+# print(x)
+
+# txt = "apple I loappleve appappleles,apple apple are my favorite fruit"
+# x = txt.count("apple")
+# print(x)
+
+# txt = "metehan metehan, metehan, metehan, metehan"
+# x = txt.count("metehan")
+# print(x)
+
+# txt = "I love apples, apple are mt favorite fruit"
+# x = txt.count("apple", 6, 24)
+# print(x)
+
+
+# # x = txt.encode()
+# # print(x)
+
+# # print(txt.encode(encoding="ascii",errors="backslashreplace"))
+# # print(txt.encode(encoding="ascii",errors="ignore"))
+# # print(txt.encode(encoding="ascii",errors="namereplace"))
+# # print(txt.encode(encoding="ascii",errors="replace"))
+# # print(txt.encode(encoding="ascii",errors="xmlcharrefreplace"))
+ 
+# txt = "My name is Ståle"
+
+# print(txt.encode(encoding="ascii",errors="backslashreplace"))
+# print(txt.encode(encoding="ascii",errors="ignore"))
+
+# txt = "Hello, welcome to my world?"
+# x = txt.endswith(".")
+# print(x)
+
+
+
+
+# txt = "Hello, welcome to my world."
+
+# # x = txt.endswith("my world.")
+# # y = txt.endswith("welcome to my world.")
+# # print(x)
+# # print(y)
+
+# # x = txt.endswith("Hello", 0, 5)
+# # print(x)
+
+# # txt = "H\te\tl\tl\to"
+# # x = txt.expandtabs(5)
+# # print(x)
+
+# x = txt.find("mete")
+# print(x)
+
+# x = txt.find("o")
+# print(x*5)
+
+# x = txt.find("o", 0, 10)
+# print(x)
+
+# print(txt.find("q"))
+# # print(txt.index("q"))
+
+# txt = "For only {price:.2f} dollars"
+# print(txt.format(price = 49))
+
+# message = "My name is Metehan GENCER {special:.2f} loves python and coding"
+# print(message.format(special = 100))
+
+# messageNew = "My name is mete and I love money, I want to earn a lot of money My goal is {price:.3f} billion dollars"
+# print(messageNew.format(price = 150))
+
+# newText = "I love money, And I love {price:.5f} billion dollars"
+# print(newText.format(price = 200))
+
+# # named indexes:
+# txt1 = "my name is {fname}, I'm {age}".format(fname = "Mete", age = 31)
+
+# # numbered indexes: 
+# txt2 = "My name is {0}, I'm {1}".format("Mete", "31")
+
+# # empty placeholders:
+# txt3 = "My name is {}, I'm {}".format("Mete", 31)
+
+# print(txt1)
+# print(txt2)
+# print(txt3)
+
+# # To demonstrate, we insert the number 8 to set the available space for the 
+# # value to 8 characters
+
+# # Use "<" to left-align the value:
+# # Use "^" to center-align the value:
+
+# txt = "We have {:^8} chickens"
+# print(txt.format(49))
+
+# # Use "=" to place the plus/minus sign at the left most position:
+# txt = "The temperature is {:=8} degrees celsius"
+# print(txt.format(-5))
+
+# txt = "The temperature is between {:+} and {:+} degrees celsius"
+# print(txt.format(-3,7))
+
+# txt = "My height is between {:+} and {:+} values"
+# print(txt.format(-100,200) )
+
+
+# x = "Metehan GENCER"
+# print(len(x))
+
+# print(10 > 9)
+# print(10 == 9)
+# print(10 < 9)
+
+# a = 20
+# b = 33
+
+# if b > a:
+#     print("b is greater than a")
+# else:
+#     print("b is not greater than a")
+
+# c = 100
+# d = 220
+
+# if c < d:
+#     print("c is not greater than d")
+# else:
+#     print("c is greater than d")
+
+# print(bool("Hello"))
+# print(bool(15))
+# print(bool(0))
+
+
+# x = "hello"
+# y = 0
+
+# print(bool(x))
+# print(bool(y))
+
+# print(bool("abc"))
+# print(bool(123))
+# print(bool(["apple", "cherry", "banana"]))
+# print(bool(False))
+# print(bool(None))
+# print(bool(0))
+# print(bool(""))
+# print(bool(()))
+# print(bool([]))
+# print(bool({}))
+
+# class myclass():
+#     def __len__(self):
+#         return 0
+
+# myobj = myclass()
+# print(bool(myobj))
+
+# def myFunction():
+#     return False
+
+# print(myFunction())
+
+# def myFunction():
+#     return True
+
+# if myFunction():
+#     print("yes")
+# else:
+#     print("nooooo")
+
+# def myFunctionNew():
+#     return False 
+
+# if myFunctionNew():
+#     print("MEte")
+# else:
+#     print("gencer")
+
+# x =  1.0 
+# print(isinstance(x, float))
+
+# floatValue = 2.8
+# print(isinstance(floatValue, float))
+
+# intValue = 100
+# print(isinstance(intValue, int))
+
+# strValue = "Metehan GENCER is an Embedded System Engineer"
+# print(isinstance(strValue, str))
+
+# floatValue = 10.0
+# print(isinstance(floatValue, int))
+
+# intValue = 100
+# print(isinstance(intValue, float))
+
+# strValue = "Hello Python"
+# print(isinstance(strValue, int))
+
+# print(10 + 5)
+
+# x = 25
+# y = 10
+
+# print(x % y)
+
+# # exponential 
+# x = 2 
+# y = 5 
+# print(x ** y)   # same as 2*2*2*2*2
+
+# x = 10
+# y = 2
+# print(y ** x)
+
+# x = 15
+# y = 2 
+# print(x // y)   # floor division
+ 
+# # The floor division // rounds the result down to the nearest whole number 
+# x = 100
+# y = 30
+# print(x // y)
+
+# x = 1600
+# y = 800
+# print(x // y)
+
+# m = 5
+# print(m)
+
+# print(x := 450)
+
+# x = 5
+# print(not(x > 3 or x < 10))
+
+# # returns false because not is used to reverse the result 
+
+# x = ["apple", "banana"]
+# y = ["apple", "banana"]
+
+# z = x
+
+# print(x is not z)
+
+# # Returns False because z is the same object as x
+
+# print(x is not y)
+
+# # returns True because x is not the same object as y, even if they have the same content
+
+# print(x != y)
+
+# # To demonstrate the difference between "is not" and "!=": this comparision returns False because x is equal to y 
+
+# x = ["apple", "banan"]
+# print("banana" in x)
+
+# # returns True because a sequence with the value "banana" is in the list 
+
+# x = ["apple", "banana"]
+    
+# print("mete" not in x)
+
+# # returns true because a sequence w,th the value "pineapple" is not in the list  
+
+# values = ["metehan", "gencer"]
+# print("me" not in values)
+
+# print(8 >> 2)
+
+
+# paranthesis have the highest precedence, and need to be evaluated first
+# Exponentiation has higher precedence than subtraction, and needs to be evaluated first 
+# Bitwise NOT has higher precedence than addition, and needs to be evaluated first
+# Multiplication has higher precedence than addition, and needs to be evaluated first
+# Subtraction has a lower precedence than multiplication, and we need to calculate the multiplication first
+# Bitwise right shift has a lower precedence than subraction, and we need to calculate the subtraction first 
+
+# print(8 >> 4 - 2)
+# # print(100 - 5 * 3)
+# # print(100 + 5 * 3)
+# # print(100 + ~3)
+# print(100 - 3 ** 3)
+# print(100 + 5 * 3)
+
+# Bitwise AND has a lower precedence than addition, and we need to calculate the addition first
+# Bitwise XOR has a lower precedence than addition,  and we need to calculate the addition first
+
+# print(6 | 2 + 1)
+# print(6 & 2 + 1)
+# print(5 == 4 + 1)
+# print(not (5 == 5))
+# print(not (5 !=  5))
+
+# print(1 or 0 and 0)
+# # the and operator has a higher precedence than or, and we need to calculate the and expression first
+
+# print(4 or 5 + 20 or 8)
+# # the or operator has a lower precedence than addition, and wee need to calculate the addition first 
+# print(True and True)
+
+# print(5+4-7+3)
+
+# mylist = ["apple", "banana", "cherry"]
+# print(mylist)
+
+# thisList = ["apple", "banana", "cherry", "apple", "cherry"]
+# print(thisList)
+
+# thisListNew = ["apple", "banana", "cherry"]
+# print(len(thisListNew))
+# print(len(thisList))
+
+# list1 = ["apple", "banana", "cherry"]
+# list2 = [1, 5, 7, 9, 8]
+# list3 = [True, False, True]
+
+# print(list1)
+# print(list2)
+# print(list3)
+
+# list4 = ["Metehan", "gencer", "embedded system engineer"]
+# print(list4)
+# print(len(list4))
+
+# list1 = ["abc", 34, True, 40, "male"]
+# print(list1)
+# print(len(list1))
+
+# print(type(list1))
+
+# thislist = list(("apple", "banana", "cherry"))      # note the double round-crackets
+# print(thislist)
+
+# thisMyNewList = list(("metehan", "gencer"))
+# print(thisMyNewList)
+# print(len(thisMyNewList))
+
+# thisList = ["apple", "banana", "cherry"]
+# print(thisList[-1])
+# print(thisList[-3])
+# print(thisList[-2])
+
+# thisList = ["apple", "banana", "cherry", "orange", "kiwi", "melon", "mango"]
+# print(thisList[2:5])
+# print(thisList[4:6])
+# # print(thisList[:5])
+# print(thisList[2:])
+# print(thisList[3:])
+# print(thisList[-7:-4])
+
+# if "apple" in thisList:
+# print("Yes, 'apple' is in the fruits list")
+
+# if "banana" in thisList:
+#     print("yes, 'banana' is in the fruits list")
+
+# if "cherry" in thisList:
+#     print("Yes, 'cherry' is in the fruits list")
+
+
+thisList = ["apple", "banana", "cherry"]
+
+# if "orange" in thisList:
+#     print("yes, orange is in the fruits list")
+# else:
+#     print("No, orange is not in the fruits lists")
+
+# thisList[1] = "blackcurrant"
+# print(thisList)
+# thisList[0] = "Mete"
+# print(thisList)
+
+# thisList = ["apple", "banana", "cherry", "orange", "kivi", "mango"]
+
+# thisList[1:3] = [ "blackcurrant", "watermelon" ]
+# print(thisList)
+
+# thisList[0:2] = ["metehan", "gencer"]
+# print(thisList)
+
+# thisList = ["apple", "banana", "cherry"]
+# thisList[1:3] = ["watermelon", "mete"]
+# print(thisList)
+
+# thisList = ["apple", "banana", "cherry"]
+# thisList.insert(2, "watermelon")
+# print(thisList)
+# thisList.insert(3, "mete")
+# print(thisList)
+# thisList.insert(0, "orange")
+# print(thisList)
+
+# thisList = ["apple", "banana", "cherry"]
+
+# thisList.append("orange")
+# print(thisList)
+# thisList.append("Mete")
+# thisList.append("gencer")
+# thisList.append("Heelo")
+# print(thisList)
+ 
+# thisList.insert(1, "orange")
+# print(thisList)
+# thisList.insert(0, "mete")
+# print(thisList)
+
+# thisList = ["apple", "banana", "cherry"]
+# tropical = ["mango", "pineapple", "papaya"]
+# thisList.extend(tropical)
+# print(thisList)
+
+# myname = ["metehan", "genecer", "hello", "I have been learning Python"]
+# thisList.extend(myname)
+
+# print(thisList)
+
+# thisList = ["apple", "banana", "cherry"]
+# thistuple = ("kiwi", "arange")
+# thisList.extend(thistuple)
+
+# print(thisList)
+
+# thisList = ["apple", "banana", "cherry"]
+# thisList.remove("banana")
+# print(thisList)
+# thisList.remove("cherry")
+# print(thisList)
+
+# thisList = ["apple", "banana", "cherry", "banana", "kiwi"]
+# thisList.remove("banana")
+# print(thisList)
+# thisList.remove("apple")
+# print(thisList)
+
+# thisList = ["apple", "banama", "cherry"]
+# thisList.pop(1) 
+# print(thisList)
+# thisList.pop(0)
+# print(thisList)
+# thisList.pop()
+# # print(thisList)
+
+# thisList = ["apple", "banama", "cherry"]
+# # thisList.pop()
+# # print(thisList)
+
+# del thisList[0]
+# print(thisList)
+
+# del thisList[1]
+# print(thisList)
+
+# del thisList[0]
+# print(thisList)
+
+# thisList = ["apple", "banana", "cherry", "mete", "gencer"]
+# del thisList
+# # print(thisList)  # This will cause an error because you have succesfully deleted thislist
+
+# thisListMy = ["mete", "gencer"]
+# del thisListMy 
+ 
+# thislist = ["apple", "banana", "cherry"]
+# print(thislist)
+# thislist.clear()
+# print(thislist)
+
+# # print all item in the list, one by one
+# thisList = ["apple", "banana", "cherry"]
+# for x in thisList:
+#     print(x)
+
+# thisIsMyList = ["metehan", "gencer", "engineer"]
+# for x in thisIsMyList:
+#     print(x)
+
+
+
+# newlist = [ "apple", "bananam", "hangry"]
+# for m in newlist:
+#     print(m)
+
+# thisList = ["apple", "banana", "cherry"]
+# for i in range(len(thisList)):
+#     print(thisList[i])
+
+# thisismylist = ["my name is Metehan", "here are good practices", 100, 100.85]
+# for i in range(len(thisismylist)):
+#     print(thisismylist[i])
+
+# nreList = ["banana", "apple", "metehan", "gencer", 100, 100.856, "Metehan", "I love cofing"]
+# for i in range(len(nreList)):
+#     print(nreList[i])
+
+
+# mylis = ["apple", "banana", "mete"]
+# for i in range(len(mylis)):
+#     print(mylis[i])
+
+# thisList = ["apple", "banana", "cherry"]
+# i = 0
+# while i < len(thisList):
+#     print(thisList[i])
+#     i = i + 1
+
+# mylist = ["apple", "banana", "cherry"]
+# m = 0 
+# while m < len(mylist):
+#     print(mylist[m])
+#     m += 1
+
+# my = ["metehan", "gencer"]
+# t = 0
+# while t < len(my):
+#     print(my[t])
+#     t += 1
+
+# thisList = ["apple", "banana", "cherry"]
+# [print(x) for x in thisList]
+
+# mtlist = ["metehan", "gencer", "hello"]
+# [print(x) for x in mtlist]
+
+# fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
+# newlist = []
+
+# for x in fruits:
+#     if "a" in x:
+#         newlist.append(x)
+        
+# print(newlist)
+
+# names = ["ahmet", "mehmet", "mete", "aslı"]
+# newlist = []
+
+# # for i in names:
+# #     if "a" in i:
+# #         newlist.append(i)
+
+# # print(newlist)
+
+# for i in names:
+#     if "m" in i:
+#         newlist.append(i)
+
+# # print(newlist)
+
+# thislist = ["apple", "banana", "mete", "han"]
+# # newlist = []
+
+# # for i in thislist:
+# #     if "h" in i:
+# #         newlist.append(i)
+        
+# # print(newlist)
+
+# myEmptyList = []
+# for i in thislist:
+#     if "a" in i:
+#         myEmptyList.append(i)
+        
+# print(myEmptyList)
+
+# softwareLanguagesThatIKnow =  ["C / C++", "Python", "C#", "TCL"]
+# softwareLanguagesThatIWantToLearn = ["ADA", "JavaScript", "Java"]
+# HDLsThatIWantToLearn = ["VHDL", "Verilog", "sytemVerilog"]
+
+# emptyListToKnow = []
+# emptyListTolearn =[]
+# emptyListToHDL = []
+
+# for i in softwareLanguagesThatIKnow:
+#     if "C" in i:
+#         emptyListToKnow.append(i)
+
+# for i in softwareLanguagesThatIWantToLearn:
+#     if "J" in i:
+#         emptyListTolearn.append(i)
+        
+# for i in HDLsThatIWantToLearn:
+#     if "t" in i:
+#         emptyListToHDL.append(i)
+
+# print(emptyListToKnow)
+# print(emptyListToHDL)
+# print(emptyListTolearn)
+
+# softwareLanguagesInTheWorld = ["C / C++", "python", "C#", "JavaScript", "Java"]
+
+# emptyListForLanguages = []
+
+# print(100 - 3**3)
+# print(3**3)
+
+# print(100 + ~3)
+# print(~3)
+# print(10 - ~3) 
+
+# print(8 >> 4 - 2)
+
+# print(5 == 4 + 1)
+
+
+# The logical NOT operator has a lower precedence than "like" comparision, and
+# we need to calculate the comparision first 
+
+
+
+# print(not (5 == 5))
+# print(not (5 != 5))
+# print(1 or 2  and 3)
+# print(4 or 5 + 10 or 8)
+# print(4 or 15 or 8)
+# print(5 + 4  - 7  + 3)
+
+# newlist = []
+
+# for x in fruits:
+#     if "e" in x:
+#         newlist.append(x)
+        
+# # print(newlist)
+
+# newlist = [x for x in fruits if "a" in x]
+# print(newlist)
+
+# newlist = [x for x in fruits if x != "kiwi"]
+# print(newlist)
+
+# newlist = [x for x in fruits]
+
+# print(newlist)
+
+# newlist = [x for x in range(10)]
+# print(newlist)
+
+# newlist_Mete = [x+1 for x in range(100)]
+# print(newlist_Mete)
+
+# newlist = [x for x in range(100) if x < 50]
+# print(newlist)
+
+
+# fruits = ["apple", "banana", "cherry", "kiwi", "mango"]    # list
+# # newlist = [x.lower() for x in fruits]
+# # print(newlist)
+
+# # mete = ["mete", "han", "nasılsın"]
+# # newlist = [x.upper() for x in mete]
+# # print(mete)
+# # print(newlist)
+
+# newlist = [x if x != "banana" else "orange" for x in fruits]
+# newNewlist = [x if x != "kiwi" else "metehan" for x in fruits]
+# print(newlist)
+# print(newNewlist)
+
+# thislist = ["orange", "mango", "kiwi", "pineapple", "banana"]
+# thislist.sort()
+# print(thislist)
+
+# thislist = ["b", "t", "a", "d", "c"]
+# thislist.sort()
+# print(thislist)
+
+# thisList = [100, 50, 65, 82, 23]
+# thisList.sort()
+# print(thisList)
+
+# thisList = [9,8,7,6,5,4,3,2,1]
+# thisList.sort()
+# print(thisList)
+
+# thisList = ["orange", "mango", "kiwi", "pineapple", "banana"]
+# thisList.sort(reverse = True)
+# print(thisList)
+
+# thisList = [1,2,3,4,5,6,7,8,9,10]
+# thisList.sort(reverse= True)
+# print(thisList)
+
+# thisList = ["a", "b", "c", "d", "e", "f"]
+# thisList.sort(reverse= True)
+# print(thisList)
+
+# thisList = [100, 500, 155, 5214, 1253]
+# thisList.sort()
+# # thisList.sort(reverse= True)
+# print(thisList)
+
+
+# sort the list based on how close the number is to 50
+# def myFunction(n):
+#     return abs(n - 50)
+
+# thisList = [100, 50, 65, 82, 23]
+# thisList.sort(key = myFunction)
+# print(thisList)
+
+# thisList = ["banana", "orange", "kivi", "cherry"]
+# thisList.sort()
+# print(thisList)
+
+# thisList = ["banana", "Orange", "Kiwi", "cherry"]
+ 
+# thisList.reverse()
+
+# print(thisList)
+
+# thisList = ["apple", "banana", "cherry"]
+# mylist = thisList.copy()
+# print(mylist)
+
+# thisList = ["mete", "motor", "loor"]
+# mylist = thisList.copy()
+# print(mylist)
+
+# thisIsList = ["Metehan",    "gender", "örtm"]
+# myNewList = thisIsList.copy()
+# print(myNewList)
+
+# thisIsList = ["apple", "banana", "cherry"]
+# mylist = list(thisIsList)
+# print(mylist)
+
+# mete = ["mete", "han", "gencer"]
+# mt = list(mete)
+# print(mt)
+
+# thisList = ["apple", "banana", "cherry"]
+# mylist = thisList[:]
+# print(mylist)
+
+# mtlis = ["kell", "mell", "poli"]
+# mylist = mtlis[:]
+# print(mylist)
+
+# list1 = ["a", "b", "c"]
+# list2 = [1, 2, 3]
+
+# for x in list2:
+#     list1.append(x)
+    
+# print(list1)
+
+
+# # list3 = list1 + list2
+
+# # print(list3)
+
+# # me = ["d", "e", "l", "i"]
+# # te = [10, 20, 30, 40]
+
+# # han = me + te
+# # print(han)
+
+# mete = ["Me", "te", "han", "gencer"]
+# han = [10, 20, 30, 40, 50]
+
+# for x in han:
+#     mete.append(x)
+
+# print(mete)
+
+# list1 = ["a", "b", "c"]
+# list2 = [1, 2, 3]
+
+# list1.extend(list2)
+
+# print(list1)
+
+# mr = ["10", "20","30", "metehan"]
+# te = ["lan olumlan", "10", "52", 15, 85,41]
+
+# mr.extend(te)
+
+# print(mr)
+
+# fruits =  ["apple", "banana", "cherry"]
+# fruits.append("orange")
+# fruits.append("mete")
+# print(fruits)
+
+# a = ["apple", "banana", "cherry"]
+# b = ["ford", "bmw", "volvo"]
+# a.append(b)
+
+# print(a)
+
+# x = ["10","52"]
+# y = ["mete", "han"]
+
+# x.append(y)
+# print(x)
+
+# y.append(x)
+# print(y)
+
+# fruits = ["apple", "banana", "cherry", "orange"]
+# fruits.clear()
+# print(fruits)
+
+# mete = ["öm","jıu"]
+# print(mete)
+
+# mete.clear()
+# print(mete)
+
+# fruits = ["apple", "banana", "cherry", "orange"]
+# x = fruits.copy()
+# print(x)
+
+# x = fruits.count("apple")
+# print(x)
+
+# points = [1,4,2,9,7,8,9,3,1,99999]
+# x = points.count(9)
+# print(x)
+
+# fruits = ["banana", "apple", "cherry"]
+# points = (1,4,5,9)
+# fruits.extend(points)
+# print(fruits)
+
+# # cars = ["ford", "bmw", "volvo"]
+# # fruits.extend(cars)
+# # print(fruits)
+
+# cars = ["volvo", "TOGG", "mustsng"]
+# points = (15,85,96,79,100)
+# cars.extend(points)
+# print(cars)
+
+# fruits = ["apple", "banana", "cherry"]
+# cars = ['ford', 'bmw', 'volvo']
+# fruits.extend(cars)
+# print(fruits)
+
+# fruits = ["apple", "banana", "cherry", "mete"]
+
+# for x in fruits:
+#     print(fruits.index(x))
+
+# fruits = [4, 55, 64, 32, 16, 32]
+# x = fruits.index(32)
+# print(x)
+
+# # NOTE: index() method only returns the first occurrence of the valeu
+
+# fruits.insert(1, "orange")
+# print(fruits)
+# fruits.insert(0, "mete")
+# print(fruits)
+# fruits.pop(1)
+# print(fruits)
+
+# fruits = ["apple", "banana", "cherry"]
+
+#x = fruits.pop(1)
+#print(x)
+
+# fruits.remove("banana")
+# print(fruits)
+# fruits.remove("apple")          
+# print(fruits)
+
+# fruits.reverse()
+# print(fruits)
+
+# cars = ["ford", "bmw", "volvo","aam"]
+# cars.sort()
+# print(cars)
+
+
+# cars.sort(reverse= True)
+# print(cars)
+
+# # A function that returns the lenght of the value:
+# def myFunc(e):
+#     return len(e)
+
+# cars = ["ford", "mitsubishi", "bmw", "vw"]
+# cars.sort(key= myFunc)
+# print(cars)
+
+# def myFunction(e):
+#     return len(e)
+
+# cars = ["mete", "han", "gencer", "hrmm", "seşa"]
+# cars.sort(key=myFunction)
+# print(cars)
+
+# A function that returns the 'year' value:
+# def myFunction(e):
+#     return e['year']
+
+# cars = [
+#    {'car': 'Ford', 'year': 2005},
+#    {'car': 'Mitsubishi', 'year': 2000},
+#    {'car': 'BMW', 'year': 2019},
+#    {'car': 'VW', 'year': 2001}
+# ]
+
+# cars.sort(key = myFunction)
+# print(cars)
+
+
+# # A function that the lenght of the value
+# def myFunc(e):
+#     return len(e)
+
+# cars = ["z", "zz", "zzz", "zzzz"]
+# cars.sort(reverse= False, key= myFunc)
+# print(cars)
+
+# mytuple = ("apple", "banana", "cherry")
+# print(mytuple)
+
+# thistuple = ("apple", "banana", "cherry", "apple", "cherry")
+# print(thistuple)
+
+# thistuple = ("apple", "banana", "cherry","d")
+# print(len(thistuple))
+
+# thistuple = ("apple",)  # This as a tuple
+# print(thistuple)
+
+# # NOT a tuple
+# thistuple = ("apple")   # This is a str
+# print(type(thistuple))
+
+# tuple1 = ("apple", "banana", "cherry")
+# tuple2 = (1, 5, 8, 9)
+# tuple3 = (True, False, False)
+
+# print(tuple1)
+# print(tuple2)
+# print(tuple3)
+
+# tuple1 = ("abc", 34, True, 40, "male")
+# print(tuple1)
+
+# print(type(tuple1))
+
+# mytuple = ("apple", "banana", "cherry")
+# print(type(mytuple))
+
+# thistuple = tuple(("apple", "banana", "cherry"))
+# print(thistuple)
+
+# mytuple = tuple(("mete", "han", "gencer", "ldcfdl"))
+# print(mytuple)
+
+# thistuple = ("apple", "banana", "cherry")
+# print(thistuple[-1])
+
+# thistuple = ("apple", "banana", "cherry", "orange", "kiwi", "melon", "mango") 
+# print(thistuple[-4:-1])
+
+# thistuple = ("applgfe", "banana", "cherry")
+# if "apple" in thistuple:
+#     print("yes, apple is in the fruit tıple")
+# else:
+#     print("no")
+
+# x = ("apple", "banana", "cherry")
+# y = list(x)
+# y[1] = "mete"
+# y[2] = "Mete"
+# y[0] = "mete"
+# x = tuple(y)
+# print(x)
+
+# thistuple = ("apple", "banana", "cherry")
+# print(thistuple)
+# y = list(thistuple)
+# y.append("Metehan")
+# thistuple = tuple(y)
+# print(thistuple)
+
+# y = list(thistuple)
+# y.append("selam")
+# thistuple = tuple(y)
+# print(thistuple)
+
+
+# thistuple = ("apple", "banana", "cherry")
+# y = ("orange",)
+# thistuple += y
+# print(thistuple)
+# y = ("mete",)
+# thistuple += y
+# print(thistuple)
+# print(type(y))
+
+# thisTuple = ("apple", "banana", "cherry")
+# y = list(thisTuple)
+# y.remove("apple")
+# thisTuple = tuple(y)
+# print(thisTuple)
+
+# thisTuple = ("apple", "banana", "cherry")
+# del thisTuple
+# # print(thisTuple)   # this will raise an error because the tuple no longer exists
+
+# thisIsMyTuple = ("Mete",)
+# del thisIsMyTuple
+# print(thisIsMyTuple)
+
+# fruits = ("apple", "banana", "cherry")
+# print(fruits)
+
+# # Unpacking a tuple
+# fruits = ("apple", "banana", "cherry", "mete")
+
+# (green, yellow, red, mete) = fruits
+
+# print(green)
+# print(yellow)
+# print(red)
+# print(mete)
+
+# thistuple = ("apple", "banana", "cherry", "orange", "kiwi", "melon", "mango")
+# print(thistuple[-4:-1])
+
+# thisIsList = ("apple", "banana", "cherry")
+# if "apple " in thisIsList:
+#     print("yes, apple is in the fruit tuple")
+# else:
+#     print("no")
+
+
+# x = ("apple", "banana", "cherry")
+# y = list(x)
+# y[1] = "mete"
+# x = tuple(y)
+# print(x)
+
+# thistuple = ("apple", "banana", "cherry")
+# y = list(thistuple)
+# y.append("metehan gencer selam nasılsın")
+# thistuple = tuple(y)
+# print(thistuple) 
+
+# thisMyNewTuple = ("apple", "banana", "cherry", "metehan gençcer")
+
+# y = list(thisMyNewTuple)
+
+# y.append("lan nevar")
+
+# thisMyNewTuple = tuple(y)
+# print(thisMyNewTuple)
+
+# thistuple = ("apple", "banana", "cherry", "orange", "kiwi", "melon", "mango")
+# print(thistuple[-4:-1])
+
+# thistuple = ("aepple", "banana", "cherry")
+# if "apple" in thistuple:
+#     print("yes")
+# else:
+#     print("no")
+
+# thisMyNewTuple = ("mete", "han", "gencer")
+# if "metehan" in thisMyNewTuple:
+#     print("yes mete is in the tuple")
+# else:
+#     print("no, mete is not in the tuple")
+
+# x = ("apple", "banana", "cherry")  # tuple example 
+
+# y = list(x)
+
+# y[1] = "kiwi and metehan"
+
+# x = tuple(y)
+
+# print(x)
+
+# y = list(x)
+# y[0] = "Metehan loves Coding!!"
+# x = tuple(y)
+# print(x)
+
+# y = list(x)
+# y[2] = "C / C++ and Python and i love coding"
+# x = tuple(y)
+# print(x)
+
+# newTuple = ("C", "C++", "I love coding")
+# var = list(newTuple)
+# var[2] = "Oh my god"
+# newTuple = tuple(var)
+# print(newTuple)
+
+# thisTuple = ("apple", "banana", "cherry")
+# y = list(thisTuple)
+# y.append("Methan gencer loves Coding")
+# thisTuple = tuple(y)
+# print(thisTuple)
+
+# nowThisNewTuple = ("mercedes", "audi", "bmw")
+# y = list(nowThisNewTuple)
+# y.append("This is cars name which are sales in thi list")
+# nowThisNewTuple = tuple(y)
+# # print(nowThisNewTuple)
+
+# thisTuple = ("orange", "banana", "cherry")
+# y = list(thisTuple)
+# y.append("hello world how are you")
+# thisTuple = tuple(y)
+# print(thisTuple)
+
+# thisTuple = ("orange", "banana", "cherry")
+# y = ("orange", "sugar")
+# thisTuple += y
+# print(thisTuple)
+
+# this_my_tuple = ("hello", "this is mete")
+# y = ("my name is mete",)
+# this_my_tuple += y
+# print(this_my_tuple)
+
+# thisTuple = ("apple", "banana", "cherry")
+# y = list(thisTuple)
+# y.remove("apple")
+# thisTuple = tuple(y)
+# print(thisTuple)
+
+# y = list(thisTuple)
+# y.remove("banana")
+# thisTuple = tuple(y)
+# print(thisTuple)
+
+thisIsMyNewTuple = ("metehan", "gencer", "hello", "nasılsın", "selam")
+y = list(thisIsMyNewTuple)
+y.remove("metehan")
+thisIsMyNewTuple = tuple(y)
+print(thisIsMyNewTuple)
+
+y = list(thisIsMyNewTuple)
+y.append("metehan")
+y.append("hello world")
+thisIsMyNewTuple = tuple(y)
+print(thisIsMyNewTuple)
+
+
+
+
+
+
+
+
+
+
+
+
