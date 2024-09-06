@@ -2353,49 +2353,179 @@ print("banana" in thisset)
 thisset = {"apple", "banana", "cherry", "meteja"}
 print("meteja" in thisset)
 
+thisset = {"apple", "banana", "cherry"}    
+print("banana" not in thisset)
 
+thisSet = {"mete", "han", "gncer"}
+print("dlfmdf0" not in thisSet)
 
+thisset = {"apple", "banana", "cherry"}
+thisset.add("orange")
+thisset.add("mete")
+print(thisset)
 
+thisset = {"apple", "banana", "cherry"}
+tropical = {"pineapple", "mango", "papaya"}
+thisset.update(tropical)
+print(thisset)
 
+set1 = {"mete", "han", "gencer"}
+set2 = {"Loves", "coding"}
+set1.update(set2)
+print(set1)
 
+thisSet = {"apple", "banana", "cherry"}
+mylist = ["kiwi", "orange"]
+thisset.update(mylist)
+print(thisset)
 
+thisset = {"apple", "banana", "cheery"}
+thisset.remove("apple")
+print(thisset)
 
+thisSet = {"apple", "banana", "cherry"}
+thisSet.discard("banana")
+print(thisSet)
 
+thisset = {"apple", "banana", "cheery"}
+x = thisset.pop()
 
+print(x)
+print(thisset)
 
+myset = {"cars", "more", "love", "Everything is OK"}
+x = myset.pop()
+print(x)
 
+thisset = {"apple", "banana", "cherry"}
+thisset.clear()
+print(thisset)
 
+thisSet = {"mete", "han"}
+thisSet.clear()
+print(thisSet)
 
+# thisSet = {"applre", "banana", "cheery"}
+# del thisSet
+# print(thisSet)
 
+thisset = {"apple", "banana", "cherry"}
+for x in thisset:
+    print(x)
 
+thisMySet = {"metehan", "gencer", "slam", "VHDL", "POOL"}
+for x in thisMySet:
+    print(x)
 
+set1 = {"a", "b", "c"}
+set2 = {1, 2, 3}
 
+set3 = set1.union(set2)
+print(set3)
 
+set1 = {"MEtehan", "gencer"}
+set2 = {"lovers", "coding"}
 
+set3 = set1.union(set2)
+print(set3)
 
+set1 = {1, 2, 54}
+set2 = {5, 85, 96}
+set3 = set1.union(set2)
+print(set3)
 
+set3 = set1 | set2 
+print(set3)
 
+set1 = {"metehan", "gencer"}
+set2 ={"lover", "Codes"}
+set3 = set1 | set2
+print(set3)
 
+set1 = {"a", "b", "c"}
+set2 = {1, 2, 3}
+set3 = {"john", "elena"}
+set4 = {"apple", "banana", "cherrt"}
 
+mySet = set1.union(set2 | set3 | set4)
+print(mySet)
 
+set1 = {"ac", "bc", "cc"}
+set2 = {12, 22, 32}
+set3 = {"johssn", "esslena"}
+set4 = {"asspple", "bssanana", "chessrrt"}
 
+mySet = set1.union(set2 | set3 | set4)
+print(mySet)
 
+x = {"a", "b", "c"}     # Set
+y = (1, 2, 3)           # Tuple
 
+z = x.union(y)
+print(z)
 
+set1 = {"a", "b", "c"}
+set2 = {1, 2, 3}
+set1.update(set2)
+print(set1)
 
+set_mete = {"This", "is", "mete"}
+set_new = {"ok", "how are you"}
+set_mete.update(set_new)
 
+print(set_mete)
 
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
 
+set3 = set1.intersection(set2)
+print(set3)
 
+set1 = {"mete", "linkedin", "instagram"}
+set2 = {"mete", "sdöf", "öfglög"}
 
+set3 = set1.intersection(set2)
+print(set3)
 
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
+set3 = set1 & set2
+print(set3)
 
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
+set1.intersection_update(set2)
+print(set1)
 
+set1 = {"apple", 1, "banana", 0, "cherry"}
+set2 = {False, "google", 1, "apple", 2, True, "banana"}
+set3 = set1.intersection(set2)
+print(set3)
 
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
 
+set3 = set1.difference(set2)
+print(set3)
 
+set1 = {"apple", "banana", "cheery"}
+set2 = {"google", "microsoft", "apple"}
 
+set3 = set1 - set2
+print(set3)
 
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
+set1.difference_update(set2
+                       
+        )
+
+print(set1)
+
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
+set3 = set1.symmetric_difference(set2)
+print(set3)
 
 
 
