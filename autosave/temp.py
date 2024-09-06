@@ -2191,6 +2191,191 @@ thisList = ["apple", "banana", "cherry"]
 # thisIsMyNewTuple = tuple(y)
 # print(thisIsMyNewTuple)
 
+# print("mete")
+# # print("metehan gencer")
+
+# thisTuple = ("apple", "banana","cherry")
+# del thisTuple
+# print(thisTuple) # This will raise an error because the tuple no longer exists
+
+"""
+    packing a Tuple
+"""
+
+# thisTuple = ("apple", "banana", "cherry")
+
+# fruits = ("apple", "banana", )
+
+# thistuple = ("apple", "banana", "cherry")
+# for x in thistuple:
+#     print(x)
+
+# myTuple = ("bmw", "volvo", "togg")
+# for m in myTuple:
+#     print(m)
+
+# thisTuple = ("apple", "banana", "cherry")
+# for i in range(len(thisTuple)):
+#     print(thisTuple[i])
+
+# thisTuple = ("cars", "volvo", "metehan", "1125", 5245)
+# for m in range(len(thisTuple)):
+#     print(thisTuple[m])
+
+# thisTuple = ("papaya", "house", "true", "myCat", "I love coding")
+# for t in range(len(thisTuple)):
+#     print(thisTuple[t])
+
+# soThisMyTuple = ("one", "two", "theree", "fpur")
+# for x in range(len(soThisMyTuple)):
+#     print(soThisMyTuple[x])
+
+# myTuple = ("apple", "banana", "cherry")
+# for x in range(len(myTuple)):
+#     print(myTuple[x])
+
+# thistuple = ("apple", "bananna", "cherry")
+# i = 0
+# while i < len(thistuple):
+#     print(thistuple[i])
+#     i = i + 1
+
+# thistuple = ("apple", "banana", "cherry")
+# m = 0
+# while m < len(thistuple):
+#     print(thistuple[m])
+#     m = m + 1 
+    
+# thistuple = ("apple", "banana", "cherry", "cars", "volvo", "bow", "FPGA")
+# for i in range(len(thistuple)):
+#     print(thistuple[i])
+
+# thistuple = ("cars", "bananas", "fpga", "vhdl")
+# i = 0 
+# while i < len(thistuple):
+#     print(thistuple[i])
+#     i = i +1 
+
+# tuple2 = ("a", "b", "c")
+# tuple1 = (1, 2, 3)
+
+# tuple3 = tuple1 + tuple2
+# print(tuple3)
+
+# myTuple = ("apple", "banana", "cherry")
+# yourTuple = ("1", "2", "3")
+
+# ownTuple = myTuple + yourTuple 
+
+# print(ownTuple)
+
+# # Join two tuple
+
+# mete = "mete"
+# han = "han"
+
+# tuple1 = ("1", "2", "3")
+# tuple2 = (mete, han)
+
+# tuple3 =  tuple1 + tuple2
+# print(tuple3)
+
+# Multiply the fruits tuple by 2:
+
+    
+# fruits = ("apple", "banana", "cherry")
+# # myTuple = fruits * 10000
+# # print(myTuple)
+
+# print(len(fruits))
+
+# myset = {"apple", "banana", "cherry", "apple"}
+# print(myset)
+
+"""
+  Set items are unchangeable, but you can remove items and add new items 
+  """
+thisset = {"apple", "banana", "cherry", True, 1, 2}  
+print(thisset)
+
+thisset = {"apple", "banana", "cherry", False, True, 0}
+print(thisset)
+
+thisset = {"apple", "banana", "cherry"}
+print(len(thisset))
+
+value = len(thisset)
+print("Value =", value)
+
+set1 = {"apple", "banana", "cherry"}
+set2 = {1, 5, 6, 8, 42, 5}
+set3 = {True, False, False}
+print(set1)
+print(set2)
+print(set3)
+
+## A set can contain different data types
+set1 = {"abc", 34, True, 40, "male"}
+print(set1)
+print(type(set1))
+
+myset = {"apple", "banana", "cherry"}
+print(type(myset))
+
+# using the set() constructor to make a set
+thisset = set(("apple", "banana", "cherry"))        # Note that double round-brackets
+print(thisset)
+
+myNewSet = {"apple", "banana", "cherry", 2, 40, True, False, 0, 1}
+print(myNewSet)
+print(type(myNewSet))
+
+myNewSet = set(("apple", "mete", "han"))
+print(myNewSet)
+
+thisset = {"apple", "banana", "cherry"}
+for x in thisset:
+    print(x)
+
+myset = {"mete", "han", "gencer"}
+for i in myset:
+    print(i)
+
+myset = set(("meteHan", "han", "gencer"))
+for i in myset:
+    print(i)
+
+thisset = {"apple", "bananna", "cherry"}
+print("apples" in thisset)
+
+print("banana" in thisset)
+
+thisset = {"apple", "banana", "cherry", "meteja"}
+print("meteja" in thisset)
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
