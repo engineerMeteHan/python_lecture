@@ -104,3 +104,14 @@ runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
 
 ## ---(Fri Sep  6 13:15:24 2024)---
 runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+
+## ---(Sat Sep  7 10:22:23 2024)---
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+
+## ---(Sun Sep  8 20:32:11 2024)---
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+git status
+git 
+cd D:
+    
+    hello

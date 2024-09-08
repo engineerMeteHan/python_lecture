@@ -20,7 +20,6 @@ def checkDivisibility(a,b):
 # deriver program to test the above program 
 
 # checkDivisibility(4, 3)
-
 # # Assigning string to a variable 
 # a = "This is string"
 # print(a)
@@ -2526,6 +2525,1735 @@ set1 = {"apple", "banana", "cherry"}
 set2 = {"google", "microsoft", "apple"}
 set3 = set1.symmetric_difference(set2)
 print(set3)
+
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
+set3 = set1 ^ set2 
+print(set3)
+
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
+set1.symmetric_difference_update(set2)
+print(set1)
+
+fruits = {"apple", "banana", "cherry"}
+x = fruits.copy()
+print(x)
+
+cars = {"bmw", "volvo", "togg"}
+mte = cars.copy()
+print(mte)
+
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "facebook", "apple"}
+z = x.isdisjoint(y)
+
+print(z)
+
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+z = x.isdisjoint(y)
+print(z)
+
+x = {"a", "b", "c"}
+y = {"f", "e", "d", "c", "b", "a"}
+z = x.issubset(y)
+print(z)
+
+x = {"a", "b", "c"}
+y = {"f", "e", "d", "c", "b"}
+z = x.issubset(y)
+print(z)
+
+x = {"f", "e", "d", "c", "b", "a"}
+y = {"a", "b", "c"}
+z = x.issuperset(y)
+print(z)
+
+fruits = {"apple", "banana", "cherry"}
+fruits.remove("apple")
+print(fruits)
+fruits.discard("bavvnana")
+print(fruits)
+
+thisdict = {
+    "brand": "Ford",
+    "model": "Mustang",
+    "year": 1696
+    }
+
+print(thisdict["brand"])
+print(thisdict["model"])
+print(thisdict["year"])
+
+# Dictionary 
+thisdict = {
+    "brand": "Ford",
+    "model": "Mustang",
+    "year": 1699
+}
+
+print(thisdict["brand"])
+print(thisdict["model"])
+print(thisdict["year"])
+
+thisNewDict = {
+    "Name": "Metehan",
+    "Surname": "GENCER",
+    "Born": "Kayseri",
+    "Univercity": "Erciyes Uni",
+    "Year": 1990
+    }
+
+print(thisNewDict)
+
+print(thisNewDict["Name"])
+print(thisNewDict["Surname"])
+print(thisNewDict["Born"])
+print(thisNewDict["Univercity"])
+print(thisNewDict["Year"])
+
+thisdict = {
+    "brand": "Ford",
+    "model": "Mustang",
+    "year": 1964
+    }
+
+print(thisdict)
+
+print(len(thisdict))
+print(len(thisNewDict))
+
+thisNewDict = {
+    "brand": "TOGG",
+    "model": "T10x",
+    "electric": False,
+    "year": 1964,
+    "colors": ["red", "white", "blue"]  # list
+    }
+
+print(thisNewDict["colors"])
+print(type(thisNewDict))
+
+thisdict = dict(name = "Mete", age = 36, country = "Germany")
+print(thisdict)
+
+newDict = dict(name = "metehan", age = 36, country = "Türkiye")
+print(newDict)
+
+thisdict = {
+    "brand": "Ford",
+    "model": "metehann",
+    "year": 1964
+    }
+
+x = thisdict["model"]
+print(x)
+y = thisdict["brand"]
+z = thisdict["year"]
+print(y)
+print(z)
+
+x = thisdict.get("model")
+print(x)
+
+y = thisdict.get("brand")
+print(y)
+
+# Get a list of the keys
+x = thisdict.keys()
+print(x)
+
+cars = {
+    "brand": "Ford",
+    "model": "Mustang",
+    "year": 1964
+}
+
+x = cars.keys()
+
+print(x) # before the change
+
+cars["color"] = "white"
+
+print(x) # after the change
+
+cars["namesOfTheCArs"] = "TOOG"
+
+print(x)
+
+y = cars.keys()
+
+print(y)
+
+cars["kl"] = "sşdfmdg"
+
+print(y)
+
+d = cars["kl"]
+print(d)
+
+x = thisdict.values()
+print(x)
+y = cars.values()
+print(y)
+
+
+#------------------------------------------------------------------------------
+cars = {
+    "brand": "Ford",
+    "model": "Mustang", 
+    "year": 1964
+}
+
+x = cars.values()
+
+print(x)    # before change
+
+cars["year"] = 2020
+
+print(x)        # after the change
+
+cars["year"] = "Meteahn"
+
+print(x)
+
+print(cars.keys())
+
+cars["My name"] = "metehan"
+print(cars["My name"])
+
+cars["brand"] = "AnyBrand"
+print(cars)
+
+car = {
+    "brand": "Ford",
+    "model": "Mustang",
+    "year": 1964
+}
+
+x = car.values()
+
+print(x)    # Before the change
+
+car["color"] = "red"
+
+print(x)    # after the change
+c = car.keys()
+print("Keys: ", c)
+
+x = car.items()
+print(x)
+
+x = thisNewDict.items()
+print(x)
+
+#------------------------------------------------------------------------------
+
+car = {
+"brand": "Ford",
+"model": "Mustang",
+"year": 1964
+}
+
+x = car.items()
+
+print(x)    # Before the change
+
+car["year"] = 20201
+
+print(x)  # after the change 
+
+#------------------------------------------------------------------------------
+thisdict = {
+    "brand": "Ford",
+    "model": "Mustang",
+    "year": 1694    
+}
+
+if "model" in thisdict:
+    print("Yes, 'model' is one of the keys in the thisdict dictionary")
+
+if "brand" in thisdict:
+    print("yes yes")
+ 
+thisdict = {
+    "brand": "Ford",
+    "model": "Mustang",
+    "year": 1694
+    }
+
+thisdict["year"] = 2018
+
+print(thisdict.values())
+
+#------------------------------------------------------------------------------
+# thisdict = {
+#     "brand": "Ford",
+#     "model": "Mustang",
+#     "year": 1964
+#     }
+
+# thisdict.update({"year": 2020})
+# print(thisdict)
+# thisdict.update({"brand": "TOOG"})
+# print(thisdict)
+# thisdict.update({"BMW": "ref"})
+# print(thisdict)
+# thisdict.update({"model": "ANYMODEL"})
+# print(thisdict)
+
+# thisdict = {
+#    "brand": "Ford",
+#    "model": "Mustang",
+#    "year": 2020
+#    }
+
+# thisdict["color"] = "red"
+# print(thisdict)
+# thisdict["name"] = "metehan"
+# print(thisdict)
+
+thisdict = {
+    "brand": "ford",
+    "model": "mustang",
+    "year": 2020
+    }
+
+thisdict.update({"color": "blue"})
+print(thisdict)
+
+thisdict = {
+    "brand": "Ford",
+    "model": "Mustang",
+    "year": 2020
+    }
+
+thisdict.pop("model")
+print(thisdict)
+thisdict.pop("brand")
+print(thisdict)
+thisdict.pop("year")
+print(thisdict)
+
+thisdict = {
+    "brand": "Ford",
+    "model": "Mustang",
+    "year": 2020
+    }
+
+x = thisdict.popitem()
+print(x)
+print(thisdict)
+
+
+# The del keyword removes the item with the specified key name
+thisdict = {
+    "brand": "FOrd",
+    "model": "mustang",
+    "year": 2020
+    }
+
+del thisdict["model"]
+print(thisdict)
+del thisdict["year"]
+print(thisdict)
+del thisdict["brand"]
+print(thisdict)
+
+# del keyowrd can also delete the dictionary completely
+thisdict = {
+    "brand": "ford",
+    "model": "mustang",
+    "year": 2020 
+    }
+
+#del thisdict
+print(thisdict)     # this will cause an error becayse "thisdict" no longer exists
+ 
+# The clear() method empties the dictionary
+
+thisdict = {
+    "brand": "ford",
+    "model": "mustang",
+    "year": 2020
+    }
+
+thisdict.clear()
+print(thisdict)
+
+fpgaINFO = {
+    "Family": "Xilinx",
+    "Name": "XC1026",
+    "year": 2020
+    }
+
+# print(fpgaINFO)
+# fpgaINFO.clear()
+# print(fpgaINFO)
+
+# Print all key names in the dictionary, one by one 
+for x in fpgaINFO:
+    print(x)
+    
+# print all values in the dictioanry, one by one 
+for x in fpgaINFO:
+    print(fpgaINFO[x])
+
+# You can also use the values() method to return values of a dictionary
+for x in fpgaINFO.values():
+    print(x)
+
+# You can use keys method to return the keys of a dictioanry
+for x in fpgaINFO.keys():
+    print(x)
+
+# Loop through both keys and values, by using the items() method
+for x, y in fpgaINFO.items():
+    print(x,y)
+
+thisdict = {
+    "Brand": "Ford",
+    "Model": "Mustang",
+    "year" : 2021
+    }
+
+for x, y in thisdict.items():
+    print(x, y)
+
+MeteName = {
+    "name": "Metehan",
+    "surname": "gencer",
+    "Born of date": 1990
+    }
+
+for x, y in MeteName.items():
+    print(x,y)
+
+# Make a copy of a dictionary with the copy method
+thisdict = {
+    "brand": "Ford",
+    "model": "Mustang",
+    "year": 2020
+    }
+
+mydict = thisdict.copy()
+print(mydict)
+
+personInfo = {
+    "Name": "Metehan",
+    "Surname": "GENCER",
+    "Year": 1990
+    }
+
+mydict = personInfo.copy()
+print(mydict)
+
+for x , y in mydict.items():
+    print(x,y)
+
+# another way to make a copy is to use the built-in function dict()
+thisdict = {
+    "brand": "Ford",
+    "model": "Mustang",
+    "year": 2020
+    }
+
+mydict = dict(thisdict)
+print(mydict)
+
+# My name is metehan gencer i am 35 years old and I love Coding!!!
+thisdict = {
+    "NAme": "Metehan",
+    "surname": "hrcnert",
+    "yeaat": 2020
+    }
+
+mynew = dict(thisdict)
+
+print(thisdict)
+
+## A dictionary can contain dictionaries, this called nested dictionaries:
+# Create a dictionary that contain three dictionaries
+
+myfamily = {
+    "child1" : {
+        "name": "emil",
+        "year": 2004
+        },
+    "child2" : {    
+        "nane": "Tobiaws",
+        "year": 2007
+        },
+    "child3" : {
+        "name": "metehan",
+        "year": 1990
+        }
+}
+
+print(myfamily)
+
+
+#-----------------------------------------------------------------------------------------------------------------------------------
+#------------------------------------------------------------------------------------------------------------------
+# Create three dictionaries, then create one dictionary that will contain the other three dictionaries -- NESTED DICTIONARY
+child1 = {
+    "name": "metehan",
+    "year": 2104
+    }
+child2 = {
+    "name": "Tobias",
+    "year": 2007
+    }
+child3 = {
+    "name": "Metehan",
+    "year": 1990
+}
+
+myfamily = {
+    "child1" : child1,
+    "child2" : child2,
+    "child3" : child3
+    }
+
+## You can loop through a dictionary by using the items() method like this
+# Loop through the keys and values of all nested dictionaries 
+for x, obj in myfamily.items():
+    print(x)
+
+    for y in obj:
+        print(y + ':', obj[y])
+
+XilinxFPGA = {
+    "Brand" : "Xilinx",
+    "Name"  : "hgrt525"
+    }
+
+AlteraFPGA = {
+    "Brand" : "Altera",
+    "Name"  : "kluy485"
+}
+
+myFPGAs = {
+    "XilinxFPGA" : XilinxFPGA,
+    "AlteraFPGA" : AlteraFPGA
+}
+
+for x, obj in myFPGAs.items():
+    print(x)
+    
+    for y in obj:
+        print(y + ':', obj[y])
+
+fatherINFO = {
+    "name": "Mustafa",
+    "year": 1658
+    }
+
+motherINFO = {
+    "name" : "Nuran",
+    "year" : 1969
+    }
+
+sisterINFO = {
+    "name" : "Cigdem",
+    "year" : 1563 
+    }
+
+myfamiliy = {
+    "fatherINFO" : fatherINFO,
+    "motherONFO" : motherINFO,
+    "sisterINFO" : sisterINFO
+}
+
+for x, obj in myfamiliy.items():
+    print(x)
+    
+    for y in obj:
+        print(y + ':', obj[y])
+
+sister1 = {
+    "name" : "hale",
+    "year" : 1658
+    }
+
+sister2 = {
+    "name" : "gamze",
+    "year" : 2563
+    }
+
+mySisters = {
+    "sister1:" : sister1,
+    "sister2:" : sister2
+    }
+
+for x, obj in mySisters.items():
+    print(x)
+    
+    for y in obj:
+        print(y + ':', obj[y])
+
+car = {
+       "brand" : "Ford",
+       "model" : "mustang",
+       "year"  : 1253
+       }
+
+x = car.copy()
+
+print(x)
+
+x = ('key1', 'key2', 'key3')
+
+thisdict = dict.fromkeys(x)
+
+print(thisdict)
+
+#-----------------------------------------------------------------------------
+# The fromkeys() method returns a dictionary with the specified keys and the specified value
+thisdict = {
+    "brand" : "ford",
+    "model" : "mustang",
+    "year"  : 2016
+    }
+
+x = ("mete", "gencer", "han")
+y = 10
+
+thisdict = dict.fromkeys(x, y)
+print(thisdict)
+
+#-----------------------------------------------------------------------------
+myFamily = {
+    "Mother" : "Nuran",
+    "Father" : "KEMAL",
+    "sister": "Cigdem"
+}
+ 
+x = myFamily.get("Mother")
+print(x)
+
+x = car.get("price", 15000)
+print(x)
+
+x = car.setdefault("color", "white")
+print(x)
+
+#----------------------------------------------------------------------------------------------------------
+# IF Statement
+
+a = 330
+b = 200
+
+if b > a:
+    print("b is greater than a")
+else:
+    print("b is not greater than a")
+
+
+### The elif ketword is Python's way of saying "if the previous conditions were not true, then try this condition"
+a = 33
+b = 33
+
+if a > b:
+    print("b is greater than a")
+elif a == b:
+    print( "a and b are equal" )
+
+m = 100
+n = 200
+
+if m == n:
+    print("m and n are equal")
+elif m >= n:
+    print("m is greater than n")
+
+a = 200
+b = 33
+
+if b > a:
+    print("b is greater than a")
+elif a == b:
+    print("a and b are equal")
+else:
+    print("a is greater than b")
+    print("mete")
+
+a = 200
+b = 33
+
+if b > a:
+    print("b is greater than a")
+else:
+    print("b is not greater than a")
+
+if a > b: print("a is greater than b")
+
+a = 2
+b = 330
+
+print("A") if a > b else print("B")
+
+# one line if statement, with three conditions
+a = 430
+b = 730
+
+print("A") if a > b else print("=") if a == b else print("B")
+
+# The and keyword is a logical operator, and is used to combine conditional statements
+a = 200
+b = 33
+c = 500
+
+if a > b and c > a:
+    print("Both conditions are True")
+else:
+    print("Both conditions are not True")
+
+#-----------------------------------------------------------------------------------------------
+# OR keyword
+# The or keyword is a logical operator, and is used to combine conditional statement 
+
+a = 200
+b = 33
+c = 500
+
+if a > b or a > c:
+    print("At least one of the conditions is True")
+
+#------------------------------------------------------------------------------------------------
+# NOT keyword is a logical operator, and is used to reverse the result of the condition statement 
+
+a = 33
+b = 200
+
+if (not a > b):
+    print("a is NOT greater than b")
+
+#------------------------------------------------------------------------------------------------
+# Nested if 
+x = 11
+
+if x > 10:
+    print("Above ten,")
+    if x > 20:
+        print("and also above 20!")
+    else:
+        print("but not above 20.")
+else:
+    print("Meteeee")
+#-----------------------------------------------------------------------------------------------------
+a = 33
+b = 200
+
+if b > a:
+    pass
+else:
+    print("metejaaa")
+# --------------------------------------------------------------------------------------------------
+# Python While loop
+
+"""
+     Python has two primitive loop commands:
+   
+        while loop
+        for loop
+        
+    -- The while loop
+        With the while loop we can execute a set of statements as long as condition is true
+        
+    -- The for loop
+       A for loop is used for iterating over a sequence
+"""
+
+# Print i as long as i is less than 6
+i = 1
+while i < 6:
+    print(i)
+    i += 1
+    
+i = 0
+while (i <= 100):
+    print("i : ", i)
+    i += 50
+
+# Remember to increment i, or else the loop will continue forever
+i = 1 
+while i < 100:
+    print(i)
+    if i == 50:
+        break
+    i += 1
+
+## Continue Statement: With the continue statement we can stop the current iteration, and continue with the next
+i = 0 
+
+while i < 100:
+    i += 1
+    if i == 10:
+        continue
+    print(i)
+
+# With the else statemnt we can run a block of code once when the conidition no longer is true
+
+i = 1
+while i < 6:
+    print(i)
+    i += 1
+else:
+    print("i is no longer less than 6")
+
+i = 100
+while i >= 0:
+    print(i)
+    i -= 1
+else: 
+    print("i is no longer greater than 100")
+
+#------------------------------------------------------------------------------
+# FOR loop
+fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+    print(x)
+
+cars = ["bmw", "ford", "TOGG", "Volvo"]
+for m in cars:
+    print(m)
+
+# Note: The for loop does not require an indexing variable to set beforehand
+
+# Loop thtough a string -- Loop through the letters şn the word "banana"
+for x in "banana":
+    print(x)
+
+for x in "metehan":
+    print(x)
+for x in "gencer":
+    print(x)
+
+## The break statement - With the break statement we can stop the loop before it has looped through all the items 
+
+# exit the loop when x is "banana"
+# fruits = ["apple", "banana", "cherry"]   # list
+# for x in fruits:
+#     if x == "banana":
+#         break
+#     print(x)
+
+fruits = ["apple", "banana", "cherry"]   # list
+for x in fruits:
+    if x == "banana":
+        continue
+    print(x)
+
+# for x in range(6):
+#     print(x)
+
+# for x in range(100):
+#     print(x)
+
+# for x in range(20,31):
+#     print(x)
+
+for x in range(5, 31, 5):
+    print(x)
+
+for x in range(6):
+    print(x)
+else:
+    print("Finally finished")
+
+for x in range(0, 50, 5):
+    print(x)
+    if x == 25:
+        break
+else:
+    print("finally finished")
+
+# The else block will not be executed if the loop is stopped by a break statement 
+
+for x in range(6):
+    if x == 3:
+        break
+    print(x)
+else:
+    print("Finally finizhed")
+
+# nested loop
+# A nested loop is a loop inside a loop 
+# The inner loop will be executed one time for iteration of the outer loop
+
+# adj = ["red", "big", "tasty"]    # List
+# fruits = ["apple", "banana", "cherry"]
+
+
+# # this is a nested loop
+# for x in adj:
+#     for y in fruits:
+#         print(x ,y)
+
+adj = ["red", "blue", "white"]
+cars = ["bmw", "volvo", "ford", "TOGG"]
+
+for x in adj:
+    for y in cars:
+        print(x, y)
+
+numbers = [1, 2, 3, 4, 5]
+names = ["Metehan", "gencer"]
+
+for x in numbers:
+    for y in names:
+        print(x, y)
+
+for x in [0, 1, 2]:
+    pass
+ 
+"""
+    A function is a clock of code which only runs when it is called
+    You can pass data, known as parameters, into a function
+    A function can return data as a result 
+"""
+ 
+# in python a function is defined using the def keyword
+
+def my_function():
+    print("hello from a function")
+my_function()
+
+"""
+    Information can be passed into function as argument 
+    Arguments are specified after the function name, inside the parenthesis.
+    You can add as many arguments as you want, just separate them eith a comma 
+"""
+
+def my_func(fname):
+    print(fname + " GENCER")
+    
+my_func("Metehan")
+my_func("Nuran")
+my_func("Kemal")
+
+# Arguments are often shortened to args in Python documents
+# So, fname is parameters and "Metehan" and "Nuran" vs. are an Arguments 
+
+"""
+    Parameters or Arguments?
+    The terms parameters and arguments can be used for the same thing: information that are 
+    passed into a function 
+    
+    From a function's perspective: 
+        A parameter is the variable listed inside the parenthesis in the function definition 
+        An argument is the value that is sent to the function when it is called 
+"""
+
+def myFunc(fname, lname):
+    print(fname + " " + lname)
+    
+myFunc("metehan", "gencer")
+
+def myFun(fname, lname):
+    print(fname + " " + lname)
+
+myFun("nuran", "gencer")
+
+# Arbitrary arguments
+
+# If the number of arguments is unknown, add a * before the parameter name 
+def myFunc(*kids):
+    print("the youngest child is " + kids[0])
+
+myFunc("mete", "tobias", "linus")
+
+# arbitrary arguments are aften shortened to *args in Ptyhon documents 
+
+# keyword arguments 
+def mtFunc(child3, child2, child1):
+    print("The youngest child is " + child3)
+
+mtFunc(child1 = "Emil", child2 = "Tobias", child3 = "linus")
+
+
+# # If the number of keyword arguments is unknown, add a double ** before the parameter name 
+# def myFunc(**kid):
+#     print("His last name is " + kid["lmane"])
+# myFunc(fname = "Mete", lname = "Gnecer")
+
+
+# default parameter value 
+def myFunc(country = "Türkiye"):
+    print("I am from " + country)
+    
+myFunc("Sweeden")
+myFunc("India")
+myFunc()
+myFunc("Brazil")
+
+
+#--------------------------------------------------------------------------------------------
+def myFunc(food):
+    for x in food:
+        print(x)
+
+fruits = ["apple", "banana", "cherry"]
+
+myFunc(fruits)
+
+#-------------------------------------------------------------------------------------------
+def names(name):
+    for x in name:
+        print(x)
+
+name = ["metehan", "ahmet", "cüneyt"]
+
+names(name)
+
+#------------------------------------------------------------------------------------------
+# To let a function a return value, use return statement
+def myFunc(x):
+    return 5 * x
+
+print(myFunc(3))
+print(myFunc(5))
+print(myFunc(9))
+
+#←----------------------------------------------------------------------------
+# To let a function a return value, use return statement 
+
+def myfunction(x):
+    return x + 10 
+
+print(myfunction(10))
+
+print(myfunction(20))
+
+print(myfunction(30))
+
+print(myfunction(40))
+
+#---------------------------------------------------------------------------------
+def fuc():
+    pass
+
+fuc()
+#----------------------------------------------------------------------------------------
+
+def myfunc(x, /):
+    print(x)
+
+myfunc(3)
+
+#---------------------------------------------------------------------------------
+
+def myFunc(x):
+    print(x)
+
+myFunc(x = 3)
+#-------------------------------------------------------------------------------
+def myFunc(x):
+    print(x)
+
+myFunc(100)
+
+#-----------------------------------------------------------------------------
+def myFunc(a, b, /, *, c, d):
+    print(a + b + c + d)
+
+myFunc(5, 6, c = 7, d = 8)
+
+#------------------------------------------------------------------------------
+# Recursive Function
+
+def tri_recursion(k):
+    if(k > 0):
+        result = k + tri_recursion(k - 1)
+        print(result)
+    else:
+        result = 0
+    return result
+
+print("\n\nRecursion Example Results")
+tri_recursion(6)
+
+#-----------------------------------------------------------------------------
+## Add 10 to argument a, and return the result 
+
+x = lambda a : a + 10
+print(x(1))
+
+y = lambda b : b * 10
+print(y(10))
+
+t = lambda y : y / 2.0
+print(t(10))
+
+## Lambda functions can take any number of aruments
+x = lambda a, b : a * b
+print(x(5, 6))
+
+y = lambda a, b, c : a * b * c
+print(y(10, 10, 10))
+
+t = lambda a, b, c : a + b + c
+print(t(10, 10, 10))
+
+#------------------------------------------------------------------------------
+# Why use lambda functions
+def myFunc(n):
+    return lambda a : a * n    
+
+#------------------------------------------------------------------------------
+
+def myfunc(n):
+    return lambda a : a * n
+
+mydoubler = myfunc(3)
+
+print(mydoubler(11))
+
+#-----------------------------------------------------------------------------
+# Or, use the same function to make the both function, in the same program 
+# n is parameter in here, and 2 and 3 are arguments
+def myFunc(n):
+    return lambda a : a * n
+
+mydoubler = myFunc(2)
+mytripler = myFunc(3)
+
+print(mydoubler(11))
+print(mytripler(11))
+
+# Use lambda function when anonymous function is required for a short period of time 
+
+#------------------------------------
+# Arrays in Python
+
+# Arrays are used to store multiple values in one single variable - Create an array containing car names 
+cars = ["ford", "volvo", "bmw"]
+print(cars)
+
+x = cars[0]
+print(x)
+
+cars[0] = "Toyota"
+print(cars[0])
+
+x = len(cars)
+print(x)
+print(len(cars))
+
+for x in cars:
+    print(x)
+
+names = ["mete", "gencer", "hello Python"]
+for x in names:
+    print(x)
+
+# You can use the append() meyhod to add an element to an array 
+cars.append("Honda")
+cars.append("TOOG")
+for x in cars: 
+    print(x)
+
+# You can use the pop() method to remove an element frım the array
+cars.pop(0)
+for x in cars:
+    print(x)
+
+# You can also use the remove() method to remove an element from the array
+cars.remove("TOOG")
+for x in cars:
+    print(x)
+
+fruits = ["apple", "cherry", "banana", "cherry"]
+x = fruits.count("cherry")
+print(x)
+
+fruits = ["apple", "banana", "cherry"]
+# points = (1, 4, 5, 9)
+# fruits.extend(points)
+print(fruits)
+fruits.reverse()
+print(fruits)
+
+fruits.sort()
+print(fruits)
+
+#-----------------------------------------------------------------------------
+# OOP 
+# Python Classes and Objects
+# PYTHON IS AN OBJECT ORIENTED PROGRAMMING LANGUAGE
+
+# Create Class - Create a Class named MyClass, with a property named x
+class MyClass:
+    x = 5 
+    
+print(MyClass())
+
+# Now we can use class named MyClass to create objects
+p1 = MyClass()
+print(  p1.x)
+
+class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+        
+p1 = Person("Mete", 36)
+
+print(p1.name)
+print(p1.age)
+
+# The __init__() function is called automatically every time the class is being 
+# used to create a new object
+
+class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+        
+p1 = Person("Metehan", 110)
+
+print(p1.name)
+print(p1.age)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
