@@ -3707,16 +3707,280 @@ print(p1.age)
 # The __init__() function is called automatically every time the class is being 
 # used to create a new object
 
+# class Person:
+#     def __init__(self, name, age):
+#         self.name = name
+#         self.age = age
+        
+# p1 = Person("Metehan", 110)
+
+# print(p1.name)
+# print(p1.age)
+
+# class Person:
+#     def __init__(self, name, age):
+#         self.name = name 
+#         self.age = age
+        
+# p1 = Person("MEte", 110)
+
+# print(p1)
+
 class Person:
     def __init__(self, name, age):
         self.name = name
         self.age = age
         
-p1 = Person("Metehan", 110)
+    def __str__(self):
+        return f"{self.name}({self.age})"
 
-print(p1.name)
+p1 = Person("Mete", 110)
+
+print(p1)
+
+#------------------------------------------------------------------------------
+class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+        
+    def myFunc(self):
+        print("Hello My name is " + self.name)
+        
+p1 = Person("metehan gencer", 110)
+p1.myFunc()
+
+#------------------------------------------------------------------------------
+class Person:
+    def __init__(mysillyobject, name, age):
+        mysillyobject.name = name
+        mysillyobject.age = age
+        
+    def myFunc(abcx):
+        print("Hello my name is " + abcx.name)
+        
+p1 = Person("Metehan", 100)
+print(p1.age)
+p1.age = 40 
 print(p1.age)
 
+#-----------------------------------------------------------------------------
+# Modifiy object properties 
+# delete object Properties 
+
+#-----------------------------------------------------------------------------
+# Inheritance
+# Create a PArent Class 
+
+## Create a class named Person, with firstname and lastname properties, and printname method
+
+class Person:
+    def __init__(self, fname, lname):
+        self.firstname = fname
+        self.lastname = lname
+
+    def printname(self):
+        print(self.firstname, self.lastname)
+        
+# Use the Person Class to create an object, and than execute the printname method 
+
+x = Person("MEte", 100)  # This is an Object
+x.printname()
+
+## Create a child class 
+# To create a class that inherits the functionality from another class, send the parent class as a 
+# parameter when creating the child class
+
+# class Student(Person):
+#     pass
+
+# Now the student class has the same properties and methods as the Person class
+
+class Person:
+    def __init__(self, fname, lname):
+        self.firstname = fname
+        self.lastname = lname
+        
+    def printname(self):
+        print(self.firstname, self.lastname)
+        print("Hello World, My name is MEtehan")
+
+    def add(self, x, y):
+        print("The sum of two values: ", x + y)
+                
+class Student(Person):
+    pass
+
+x = Student("MEtehan", "Gencer")
+x.printname()
+x.add(5, 5)
+
+#------------------------------------------------------------------------------
+class Person:
+    def __init__(self, fname, lname):
+        self.firstname = fname
+        self.lastname = lname
+        
+    def printname(self):
+        print(self.firstname, self.lastname)
+        
+class Student(Person):
+    def __init__(self, fname, lname):
+        Person.__init__(self, fname, lname)
+    
+x = Student("Metejam", "Gencer")
+x.printname()
+
+#------------------------------------------------------------------------------
+class Person:
+    def __init__(self, fname, lname):
+        self.firstname = fname
+        self.lastname = lname
+        
+    def printname(self):
+        print(self.firstname, self.lastname)
+
+class Student(Person):
+    def __init__(self, fname, lname):
+        super().__init__(fname, lname)
+
+x = Student("METEHAN", "GENCER")
+x.printname()
+
+#------------------------------------------------------------------------------
+class Person:
+    def __init__(self, fname, lname):
+        self.firstname = fname
+        self.lastname = lname
+        
+    def printname(self):
+        print(self.firstname, self.lastname)
+        
+class Student(Person):
+    def __init__(self, fname, lname):
+        super().__init__(fname, lname)
+        self.graduationyear = 2019
+        
+x = Student("MetehanGENCER", "Embedded")
+print(x.graduationyear)
+
+x.printname()
+
+#------------------------------------------------------------------------------
+class Person:
+    def __init__(self, fname, lname):
+        self.firstname = fname
+        self.lastname = lname
+        
+    def printname(self):
+        print(self.firstname, self.lastname)
+        
+class Student(Person):
+    def __init__(self, fname, lname, year):
+        super().__init__(fname, lname)
+        self.graduationyear = year
+        
+x = Student("Metehan", "gencer", 2020)
+print(x.graduationyear)        
+x.printname() 
+        
+# Add a method called welcome to the Student class 
+class Person:
+    def __init__(self, fname, lname):
+        self.firstname = fname
+        self.lastname = lname
+        
+    def printname(self):
+        print(self.firstname, self.lastname)
+        
+class Student(Person):
+    def __init__(self, fname, lname, year):
+        super().__init__(fname, lname)
+        self.graduationyear = year
+        
+    def welcome(self):
+        print("Welcome", self.firstname, self.lastname, "to the class of", self.graduationyear)
+
+x = Student("Metehan", "gencer", 2024)        
+x.welcome()
+        
+#------------------------------------------------------------------------------
+mytuple = ("apple", "banana", "cherry")
+myit = iter(mytuple)
+        
+print(next(myit))
+print(next(myit))        
+print(next(myit))        
+        
+#------------------------------------------------------------------------------        
+mystr = "banana"
+myit = iter(mystr)        
+        
+print(next(myit))
+print(next(myit))
+print(next(myit))
+print(next(myit))
+print(next(myit))
+print(next(myit))
+
+#------------------------------------------------------------------------------        
+# You can also use a for loop to iterate through as iterable object
+
+mytuple = ("apple", "banana", "cherry")
+
+for x in mytuple:
+    print(x)
+
+#------------------------------------------------------------------------------        
+# Iterate the characters of a string
+mystr = "banana"
+mystr_name = "metehan"
+
+for x in mystr:
+    print(x)
+
+for x in mystr_name:
+    print(x)
+
+#------------------------------------------------------------------------------        
+# class MyNumbers:
+#     def __iter__(self):
+#         self.a = 1
+#         return self
+    
+#     def __next__(self):
+#         x = self.a
+#         self.a += 1
+#         return x
+
+# myclass = MyNumbers()
+# myiter = iter(myclass)
+
+# print(next(myiter))
+# print(next(myiter))
+# print(next(myiter))
+# print(next(myiter))
+# print(next(myiter))
+  
+#------------------------------------------------------------------------------        
+class MyNumbers:
+    def __iter__(self):
+        self.a = 1
+        return self
+    
+    def __next__(self):
+        if self.a <= 20:
+            x = self.a
+            self.a += 1
+            return x 
+        else:
+            raise StopIteration
+            
+myclass = MyNumbers()
+myiter = iter(myclass)
+
+for x in myiter:
+    print(x)
 
 
 
@@ -3743,26 +4007,24 @@ print(p1.age)
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
 
 
 
