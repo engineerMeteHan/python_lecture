@@ -4358,7 +4358,11 @@ print(y)
 # print(json.dumps(False))
 # print(json.dumps(None))
 
+# Convert a Python object containing all the legal data types
+
 import json
+
+# Format The result
 
 x = {
     "name": "Mete",
@@ -4373,7 +4377,95 @@ x = {
     ]    
 }
 
-print(json.dumps(x))
+# use . and a space to separate objects, and a space, a = and a space to 
+# separate keys from their values  
+
+print(json.dumps(x, indent = 4, separators=(". ", " = ")))
+
+#------------------------------------------------------------------------------
+# The json.dumps() method has parameter to order the keys in the result
+
+import json
+
+# Format The result
+
+x = {
+    "name": "Mete",
+    "age": 100,
+    "married": True,
+    "divorced": False,
+    "children": ("Ann", "Billy"),
+    "pets": None,
+    "cars": [
+        {"model": "BMW 230", "mpg": 27.5},
+        {"model": "Ford Edge", "mpg": 24.1}
+    ]    
+}
+
+# sort the result alphabetically by keys
+
+print("-----------------------------------------------------------------------")
+print(json.dumps(x, indent = 4, sort_keys= True))
+
+#---------------------------------------------------------------------------------------------
+
+# A RegEx, or Regular Expression, is a sequence of characters that forms a search pattern.
+# RegEx can be used to check if a string contains the specified search pattern
+
+# Python has a built-in package called re, which can used to work with Regular Expressions
+
+# import the re module 
+
+import re
+ 
+# When you have imported the re modulei you can start using regular expression 
+# Search the string to see if it starts with "The" and ends with "Spain"
+
+# Check if the string starts with "The" and ends with "Spain"
+
+txt = "The rain in Spain"
+
+x = re.search("^The.*Spain$", txt)
+
+if x:
+    print("Yes, WE have a match")
+else:
+    print("No match")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
