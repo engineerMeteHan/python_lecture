@@ -119,3 +119,8 @@ runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
 runcell(0, 'C:/Users/User/.spyder-py3/temp.py')
 runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
 debugfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+
+## ---(Mon Sep  9 19:31:54 2024)---
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+runfile('C:/Users/User/.spyder-py3/mymodule.py', wdir='C:/Users/User/.spyder-py3')
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')

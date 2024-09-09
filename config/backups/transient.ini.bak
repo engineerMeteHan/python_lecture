@@ -98,10 +98,10 @@ search_in_index = 0
 
 [editor]
 splitter_state = 000000ff00000001000000010000048d01ffffffff010000000100
-recent_files = ['C:\\Users\\User\\.spyder-py3\\temp.py', 'C:\\Users\\User\\AppData\\Local\\Programs\\Spyder\\pkgs\\jedi\\third_party\\typeshed\\stdlib\\3\\builtins.pyi', 'C:\\Users\\User\\.Xilinx\\registry\\notifications.xml']
+recent_files = ['C:\\Users\\User\\AppData\\Local\\Programs\\Spyder\\pkgs\\jedi\\third_party\\typeshed\\stdlib\\3\\builtins.pyi', 'C:\\Users\\User\\.spyder-py3\\temp.py', 'C:\\Users\\User\\.Xilinx\\registry\\notifications.xml']
 filenames = ['C:\\Users\\User\\AppData\\Local\\Programs\\Spyder\\pkgs\\jedi\\third_party\\typeshed\\stdlib\\3\\builtins.pyi', 'C:\\Users\\User\\.spyder-py3\\temp.py']
 bookmarks = {}
-layout_settings = {'hexstate': '000000ff00000001000000010000042a00ffffffff010000000100', 'sizes': [1066], 'splitsettings': [(False, 'C:\\Users\\User\\.spyder-py3\\temp.py', [178, 3477])]}
+layout_settings = {'hexstate': '000000ff00000001000000010000042a00ffffffff010000000100', 'sizes': [1066], 'splitsettings': [(False, 'C:\\Users\\User\\.spyder-py3\\temp.py', [178, 3982])]}
 
 [outline_explorer]
 scrollbar_position = None

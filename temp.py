@@ -3982,6 +3982,619 @@ myiter = iter(myclass)
 for x in myiter:
     print(x)
 
+#------------------------------------------------------------------------------
+print("mete")
+
+# For string len() returns the number of characters
+x = "hesllo world"
+print(len(x))
+
+#------------------------------------------------------------------------------
+# For tuples len() returns the number of items in the tuple
+mytuple = ("apple", "banana", "cherry")
+print(len(mytuple))
+
+#------------------------------------------------------------------------------
+# For dictionaries len() returns the number of kry/value pairs in the dictionary
+thisdict = {
+    "brand": "ford",
+    "model": "Mustang",
+    "year": 1964
+    }
+
+print(len(thisdict))
+
+#------------------------------------------------------------------------------
+# Different classes with the same method
+
+class Car: 
+    def __init__(self, brand, model):
+        self.brand = brand
+        self.model = model
+        
+    def move(self):
+        print("Drive!")
+
+class Boat:
+    def __init__(self, brand, model):
+        self.brand = brand
+        self.model = model 
+        
+    def move(self):
+        print("Sail!")
+        
+class Plane:
+    def __init__(self, brand, model):
+        self.brand = brand
+        self.model = model
+    
+    def move(self):
+        print("Fly!")
+    
+car1 = Car("Ford", "Mustang")           # Create a car class
+boat1 = Boat("Ibiza", "Touring 20")     # Create a Boat class
+plane1 = Plane("Boing", "747")          # Create a Plane class
+
+for x in (car1, boat1, plane1):
+    x.move()
+
+# Look at the for loop at the end. Because of polimorphism we can execute the same method for all three clesses
+# And this is Polimorphism
+
+#------------------------------------------------------------------------------
+# Create a Class called Vehicle and make Car, Boat, Plane child classes of Vehicle
+
+class Vehicle:
+    def __init__(self, brand, model):
+        self.brand = brand
+        self.model = model,
+        
+    def move(self):
+        print("Move")
+        
+class Car(Vehicle):
+    pass
+
+class Boat(Vehicle):
+    def move(self):
+        print("Fly")
+        
+class Plane(Vehicle):
+    def move(self):
+        print("Fly")
+
+car1 = Car("Ford", "Mustang")           # Create a Car object
+boat1 = Boat("Ibiza", "Touring 20")     # Creat a Boat object
+plane1 = Plane("Boing", "747")          # Create a Plane pbject
+
+for x in (car1, boat1, plane1):
+    print(x.brand)
+    print(x.model)
+    x.move()
+
+# Child Classes inherits the propert,es and methods from the parent class
+# In the example above you can see that the Car class is empty, but it inherits 
+# brand, model, and move() from Vehicle
+
+# The Boat and Plane classes also inherit brand, model, and move() from Vehicle
+# but they boyh override the move method()
+
+# Because of polymorphism we can execute the same method for all classes 
+
+#------------------------------------------------------------------------------
+# Python Scope 
+# A variable is only available from inside the region it is created. This is called scope
+
+# A variable created inside a function is available inside that function 
+def myfunc():
+    x = 300         # Now, x is a local variable and can anly be used inside this (myfunc()) function 
+    print(x)
+
+myfunc()
+
+#------------------------------------------------------------------------------
+# Function inside a Function 
+# As explained in the example above, the variable x is not available outside the function,
+# but it is available for any function inside the function 
+
+def myfunc():
+    x = 300
+    def myinnerfunc():
+        print(x)
+    myinnerfunc()
+
+myfunc()
+
+#------------------------------------------------------------------------------
+# Global Scope
+# A variable created in the main body of the python Code is a global variable and 
+# belongs to the global scope.
+
+x = 500     #♥ Global Variable
+
+def myfunc():
+    print(x)
+
+myfunc()
+print(x)
+
+#------------------------------------------------------------------------------
+x = 1000
+
+def myfunc():
+    x = 800
+    print(x)
+    
+myfunc()
+print(x)
+
+#------------------------------------------------------------------------------
+def myfunc():
+    global x 
+    x = 50
+    
+myfunc()
+print(x)
+
+#------------------------------------------------------------------------------
+# Also, use the global keyword if you want to make a change to a global variable inside a function 
+# To change the value of a global variable inside a functioni refer to the variable by using the global keyword
+
+x = 9500
+t = 450
+
+def myfunc():
+    global x
+    global t
+    x = 650
+    t = 90    
+    
+myfunc()
+
+print(x)
+print(t)
+
+
+#------------------------------------------------------------------------------
+# The Nonlocal keyword is used to work with variables inside nested functions 
+# If you use the nonlocal keyword, the variable will belong to the outer function
+
+def myfunc1():
+    x = "Jane"
+    def myfunc2():
+        nonlocal x 
+        x = "hello"
+    myfunc2()
+    return x
+
+print(myfunc1())
+
+#------------------------------------------------------------------------------
+# What is a Module?
+
+# Consider a module to be the same as a code library
+# A file containing a set of functions you want to include in your application 
+import mymodule
+import carsname
+
+# mymodule.greeting("Metehan")
+# x = mymodule.calculator(100, 11)
+# print(x)
+
+# carsname.cars()
+
+#------------------------------------------------------------------------------
+#  When using a function from a module, use the syntax : modulu_name.function_name
+
+a = mymodule.person1["age"]
+print(a)
+print(mymodule.person1["name"])
+
+#------------------------------------------------------------------------------
+import mymodule as mx
+a = mx.person1["age"]
+print(a)
+print(mx.person1["name"])
+print(mx.person1["country"])
+
+#------------------------------------------------------------------------------
+# There are several built-in modules in Python, which you can import whenever you like:
+
+# import and use the platform module 
+
+import platform
+
+x = platform.system()
+print(x)
+
+#------------------------------------------------------------------------------
+# There is a built-in function to list all the function names (or variable names) in a module. 
+# The dir() function
+
+x = dir(platform)
+print(x)
+
+print(platform.sys)
+print(platform.release())
+
+print(dir(mymodule))
+print(dir(carsname))
+
+#------------------------------------------------------------------------------
+# The dir() function can be used on all modules, also the ones create yourself 
+
+#------------------------------------------------------------------------------
+
+# You can choose to import only parts from a module, by using the from keyword
+# The module named mymodule has one function one dictionary
+
+# Import only the person1 dictionary from the module 
+# from mymodule import greeting
+
+# print(person1["age"])
+# print(person1["name"])
+# print(dir(mymodule))
+
+# print(greeting("MetehanGENCER"))
+
+#------------------------------------------------------------------------------
+# import datetime
+
+# x = datetime.datetime.now()
+
+# print(x.year)
+# print(x.strftime("%A"))
+
+# x = datetime.datetime(2020, 5, 17)
+# print(x)
+
+import datetime
+
+x = datetime.datetime(2018, 10, 10)
+
+print(x.strftime("%V"))
+
+#------------------------------------------------------------------------------
+x = min(5,10,25)
+y = max(5, 10, 25)
+
+print(x)
+print(y)
+
+x = abs(-7.25)
+print(x)
+
+#------------------------------------------------------------------------------
+x = pow(4, 3)
+print(x)
+
+#------------------------------------------------------------------------------
+# import math
+
+# x = math.sqrt(64)
+# print(x)
+# print(dir(math))
+
+#------------------------------------------------------------------------------
+# import math
+
+# x = math.ceil(1.4)
+# y = math.floor(1.4)
+
+# print(x)
+# print(y)
+
+#------------------------------------------------------------------------------
+import math
+
+x = math.pi
+
+print(x)
+print(math.pi)
+
+#------------------------------------------------------------------------------
+#------------------------------------------------------------------------------
+
+# Python JSON
+
+# JSON is a syntax for storing and exchanging data
+# JSON is text, written with JavaScript object notation
+
+# Python has a built-in package called json, which can be used to work with JSON data
+
+  
+# NOTE: The result will be a Python Dictionary
+
+#------------------------------------------------------------------------------
+
+# Convert from JSON to Python 
+
+import json 
+
+# some JSON:
+x = '{"name": "Mete", "age": 30, "city": "New York"}'
+
+# parse x:
+y = json.loads(x)
+
+# the result a Python Dictionary 
+print(y["age"])
+print(y["name"])
+print(y["city"])
+
+#------------------------------------------------------------------------------
+# Convert from Python to JSON
+# If you have a Python object, you can convert it into a JSON string by using the json.dumps() methos
+
+import json 
+
+# a Python object (dict)
+
+x = {
+     "name": "Mete",
+     "age": 100,
+     "city": "New York"
+}
+
+# convert into JSON 
+y = json.dumps(x)
+
+# the result is a JSON string
+print(y)
+
+
+#------------------------------------------------------------------------------
+
+# # Convert from Python to JSON using with dumps() method
+# import json 
+
+# print(json.dumps({"name": "Mete", "age": 30}))
+# print(json.dumps(["apple", "banana"]))
+# print(json.dumps(("apple", "banana")))
+# print(json.dumps("hello"))
+# print(json.dumps(42))
+# print(json.dumps(31.76))
+# print(json.dumps(True))
+# print(json.dumps(False))
+# print(json.dumps(None))
+
+import json
+
+x = {
+    "name": "Mete",
+    "age": 100,
+    "married": True,
+    "divorced": False,
+    "children": ("Ann", "Billy"),
+    "pets": None,
+    "cars": [
+        {"model": "BMW 230", "mpg": 27.5},
+        {"model": "Ford Edge", "mpg": 24.1}
+    ]    
+}
+
+print(json.dumps(x))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
