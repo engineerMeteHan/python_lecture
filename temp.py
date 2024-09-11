@@ -4855,9 +4855,10 @@ print(x.string)
 
 import re 
 
-string = "The rain in Spain"
+# Search for an upper case "S" characer in the beggining of the word, and print the word
+string = "khe rain in Tpain"
 
-x = re.search(r"\bS\w+", string)
+x = re.search(r"\bT\w+", string)
 print(x.group())
 
 
