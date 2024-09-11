@@ -4432,6 +4432,555 @@ if x:
 else:
     print("No match")
 
+#---------------------------------------------------------------------------------------------
+# Metacharacters are characters with a special meaning 
+
+import re 
+
+txt = "The rain in Spain"
+
+# Find all lower case characters alphabetically between "a" and "m"
+
+x = re.findall("[a-m]", txt)
+print(x)
+
+#---------------------------------------------------------------------------------------------
+import re 
+string = "That will be 0059 dollars"
+
+# Find all digit characters
+
+x = re.findall("\d", string)
+print(x)
+
+#---------------------------------------------------------------------------------------------
+import re
+
+string = "hello planet"
+
+# Search for a sequence that starts with "he", followed by two (any) characters, and an "o"
+
+x = re.findall("he..o", string)
+print(x)
+
+#---------------------------------------------------------------------------------------------
+import re 
+string = "helldo planet"
+
+# Check if the string starts with 'hello'
+x = re.findall("^hello", string)
+
+if x:
+    print("Yes, the string starts with hello")
+else:
+    print("no match")
+
+#---------------------------------------------------------------------------------------------
+import re
+
+string = "hello planet"
+
+# Check if the string ends with 'planet'
+
+x = re.findall("planet$", string)
+if x:
+    print("yes, the stirng ends with planet")
+else:
+    print("no match")
+
+#---------------------------------------------------------------------------------------------
+
+import re
+string = "hello planet"
+
+# Search for a sequence that starts with "he", followed by 0 or more (any) characters, and an "o"
+
+x = re.findall("he.*o", string)
+print(x)
+
+if x: 
+    print("Yes")
+else:
+    print("no")
+
+#---------------------------------------------------------------------------------------------
+import re 
+
+string = "hello planet"
+
+# Search for a sequence that starts with "he", followed by 1 or more (any) characters, and an "o"
+
+x = re.findall("he.+o", string)
+print(x)
+
+#---------------------------------------------------------------------------------------------
+import re 
+
+string = "hello planet"
+
+# Search for a sequence that starts with "he", followed by 0 or 1 (any), characters, and an "o"
+
+x = re.findall("he.?o", string)
+
+print(x)
+
+# This time we got no match, because there were not zreo, not one, but two characters between "he" and the "o"
+
+#---------------------------------------------------------------------------------------------
+
+import re 
+string = "hello planet"
+
+# search for a sequence that starts with "he", followed exactly 2 (any) charactersi and an "o"
+
+x = re.findall("he.{2}o", string)
+print(x)
+
+#---------------------------------------------------------------------------------------------
+
+import re
+
+string = "The rain in Spain falls  stays mainly in the plain!"
+
+# Check if the string contains either "falls" or "stays"
+
+x = re.findall("falls|stays", string)
+
+print(x)
+
+if x:
+    print("Yes, there is at least one match !")
+else:
+    print("no match")
+
+#---------------------------------------------------------------------------------------------
+import re  
+string = "dgfda rain in Spain"
+
+# Check if the string starts with "The"
+
+x = re.findall("\Adgf", string)
+
+print(x)
+
+if x: 
+    print("Yes, there is a match")
+else:
+    print("no match")
+
+#---------------------------------------------------------------------------------------------
+import re 
+string = "The bain in Spain"
+
+# Check if "ain" is present at the beggining or a EORD
+
+x = re.findall(r"ain\b"	, string)
+
+print(x)
+
+if x:
+    print("Yes, there is at least one match")
+else:
+    print("no match")
+
+#---------------------------------------------------------------------------------------------
+import re 
+
+string = "The  rain  in  Spain"
+
+# Check if the string contains any digits (numbers from 0-9)
+
+x = re.findall("\D", string)
+
+print(x)
+
+if x:
+    print("Yes, there is at least one match")
+else:
+    print("no match")
+
+#---------------------------------------------------------------------------------------------
+import re
+
+string = "The rain in Spain"
+
+# Return a match at every white-space scaracters
+
+x = re.findall("\S", string)
+
+print(x)
+
+if x: 
+    print("Yes there is at least one match")
+else:
+    print("no match")
+
+#---------------------------------------------------------------------------------------------
+import re 
+string = "The rain in Spain"
+
+# Return a match at every eord character (characters from a to Z, digits from 0-9, and underscore _ character)
+
+x = re.findall("Spain\Z", string)
+
+print(x)
+
+if x: 
+    print("Yes, there is at least one match")
+else:
+    print("no match")
+
+#---------------------------------------------------------------------------------------------
+
+import re
+
+string = "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyayyyy"
+
+# Check if the string has any a, r, or n characters
+
+x = re.findall("[arn]", string)
+
+print(x)
+
+if x:
+    print("Yesi theere is at least one match")
+else:
+    print("No match")
+
+#---------------------------------------------------------------------------------------------
+import re
+
+string = "The rain in Spain"
+
+# Check if the string has any characters between a and n
+
+x = re.findall("[a-n]", string)
+
+print(x)
+
+if x:
+    print("yes, there is at least one match")
+else:
+    print("no match")
+
+#---------------------------------------------------------------------------------------------
+import re
+
+string = "8"
+
+# Check if the string has any characters from a to z lower case, and A to Z upper case
+x = re.findall("[a-zA-Z]", string)
+
+print(x)
+
+if x:
+    print("yes, there is at least one match")
+else:
+    print("no match")
+
+#---------------------------------------------------------------------------------------------
+import re 
+
+string = "8 times before+ 11:45 AM"
+
+# Chack if the string has any + characters
+
+x = re.findall("[+]", string)
+
+print(x)
+
+if x:
+    print("yes, there is at least one match")
+else:
+    print("no match")
+
+#---------------------------------------------------------------------------------------------
+# The findall() function returns a list containing all matches 
+
+import re
+
+# Return a list containig every occurrence of "ai"
+# The list contains the matches in the order they are found
+# If no matches are found, an empty list is returned 
+string = "The rain in Spain"
+
+x = re.findall("ai", string)
+
+print(x)
+
+# Return an empty list if no match is found
+
+import re
+
+string = "The rain in Spain"
+
+x = re.findall("Portugal", string)
+
+print(x)
+
+if x:
+    print("yes, there is at least one match")
+else:
+    print("No match ")
+
+#---------------------------------------------------------------------------------------------
+# The search() function
+# The search() function searches the string fo a match, and returns a Match object if there is a match
+# If there is more that one match, only the first occurrence of the match will returned 
+
+# Search for the first white-space characters in the string
+
+import re
+
+string = "Therain in Spain"
+
+x = re.search("\s", string)
+
+print("The first white-space characters is located in position:", x.start())
+
+# if no matches are found, the value none is returned 
+
+# Make a search that returns no match
+import re
+
+string = "The rain in Spain"
+
+x = re.search("Portugal", string)
+
+print(x)
+
+#--------------------------------------------------------------------------------------
+# The split() function returns a list where the strin has been split at each öatch
+# Split at each white-space character 
+
+import re
+
+string = "The rain in Spain"
+txt = "MEtehan GEncer is am Embedded System Engineer"
+x = re.split("\s", string)
+y = re.split("\s", txt)
+print(x)
+print(y)
+
+#---------------------------------------------------------------------------------------------
+# You can control the number of occurrence by specifying the maxsplit parameter 
+# Split the string only at the first occurrence 
+
+import re
+
+string = "The rain in Spain"
+
+x = re.split("\s", string, 3)
+print(x)
+
+#------------------------------------------------------------------------------
+# the Sub() Function 
+
+# The sub() function repalces the matches eith the taxt of your chooice 
+# Replace every white-space character with the number 9
+
+import re
+
+message = "The rain in Spain"
+
+x = re.sub("\s", "->>", message)
+
+print(x)
+
+# You can control the number of replacements by specifying the count paremeter 
+# Replace the first two occurrences
+
+import re 
+
+string = "The rain in Spain"
+
+x = re.sub("\s", "9", string, 2)
+print(x)
+
+#------------------------------------------------------------------------------
+# The match Object
+# A match object is an object containing information about the search and result 
+# NOTE: If three is no match, the value None will be returned, instead of match object
+
+# Do a search that will return a Match Object
+
+import re
+
+string = "The rain in Spain"
+
+a = re.search("ai", string)
+print(a)    # This will print an object
+
+# The match object has properties and methods used to retrieve information about the search, and the result
+
+# .span() returns a tuple containing the start-, and end position of the match
+# .string returns the string passed into the function 
+# .group() returns the part of the string where there was a match
+
+# Print the position (start- and end-position) of the first match occurrence 
+# The regular ecpression looks for any words that start with an uppercase "S"
+
+import re
+string = " hello planet"
+
+# Search for a sequence that starts with "he", followed by two (any) characters, and an "o"
+
+x = re.findall("he..o", string)
+print(x)
+
+# Print the string passed into the function 
+
+#-----------------------------------------------------------------------------
+import re
+
+# Search for an upper case "S" character in the beginning of a word, and print its position
+string = "The rain in Spain"
+x = re.search(r"\bS\w+", string)
+
+print(x.span())
+
+#-----------------------------------------------------------------------------
+import re 
+
+# The string property returns the search string 
+
+string = "The rain in Spain"
+
+x = re.search(r"\bS\w+", string)
+print(x.string)
+
+#-----------------------------------------------------------------------------
+# Print the part og the string where there was a match
+# The regular expression look for any words that with an upper case "S"
+
+import re 
+
+string = "The rain in Spain"
+
+x = re.search(r"\bS\w+", string)
+print(x.group())
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
