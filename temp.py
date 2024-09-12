@@ -4923,230 +4923,231 @@ thisList = ["apple", "banana", "cherry"]
 # # Try to open and write to a file that is no writable
 # The try block will raise an error when trying to write to a read-only file 
 # The Program can continue, without leaving the file object open  
-try:
-    f = open("demolife.txt")
-    try:
-        f.write("Lorum Ipsum")
-    except:
-        print("Something went wrong when writing to the file")
-    finally:
-        f.close()
-except:
-    print("Something went wrong when opening the file")
+# try:
+#     f = open("demolife.txt")
+#     try:
+#         f.write("Lorum Ipsum")
+#     except:
+#         print("Something went wrong when writing to the file")
+#     finally:
+#         f.close()
+# except:
+#     print("Something went wrong when opening the file")
 
-#------------------------------------------------------------------------------
-# As a python developer you can choose to throw an exception is a condition occurs
-# To throw (or raise) an exception, use the raise keyword
-# Raise an error ans stop the program is x is lower than 0
+# #------------------------------------------------------------------------------
+# # As a python developer you can choose to throw an exception is a condition occurs
+# # To throw (or raise) an exception, use the raise keyword
+# # Raise an error ans stop the program is x is lower than 0
 
-# x = -1
+# # x = -1
 
-# if x < 0:
-#    raise Exception("Sorry, no numbers below zero")
+# # if x < 0:
+# #    raise Exception("Sorry, no numbers below zero")
 
-# The raise keyword is used to raise an exception 
-# You can define ehat kind of error to raise, and the text to print to the user
+# # The raise keyword is used to raise an exception 
+# # You can define ehat kind of error to raise, and the text to print to the user
 
-# Raise a TypeError if x is not an integer
+# # Raise a TypeError if x is not an integer
 
-x = 10
+# x = 10
 
-if not type(x) is int:
-    raise TypeError("Only integers are allowed")
-else:
-    print(x)
+# if not type(x) is int:
+#     raise TypeError("Only integers are allowed")
+# else:
+#     print(x)
 
-y = "10"
+# y = "10"
 
-if not type(y) is str:
-    raise TypeError("Only strings are allowed")
+# if not type(y) is str:
+#     raise TypeError("Only strings are allowed")
     
-mete = 100
+# mete = 100
 
-if not type(mete) is int: 
-    raise TypeError("Only integers are allowed")
-else:
-    print("Everything is OK")
-    print(mete)
+# if not type(mete) is int: 
+#     raise TypeError("Only integers are allowed")
+# else:
+#     print("Everything is OK")
+#     print(mete)
+# #------------------------------------------------------------------------------
+
+# # username = input("Enter username: ")
+# # print("Username is: " + username)
+
+# # username = input("Enter username: ")
+# # print("USer name is: " + username)
+
+# #- Python stops executing when it comes to the input() function, and continues when the user has given some input
+# price = 15
+# txt = f"The price is {price} dollars"
+# print(txt)
+
+# # Placeholder and Modifiers
+# # {} is a placeholder
+
+# # Add a placeholder for the price variable 
+# price = 100
+# txt = f"The price is {price} dollars"
+# print(txt)
+
+# #------------------------------------------------------------------------------
+# price = 59.1
+# txt = f"The price is {price:.3f} dollars"
+# print(txt)
+
+
+# #------------------------------------------------------------------------------
+# txt = f"The price is {95:.2f} dollars"
+# print(txt)
+
+# message_is = f"The new price is {100:.2f} Turkish liras"
+# print(message_is)
+
+# txt = f"the price is {20 * 10} dollars"
+# print(txt)
+
+# price = 59
+# tax = 0.25
+
+# txt = f"The price is {price + (price * tax)} dellars"
+# print(txt)
+
+# price = 100 
+# txt = f"It is very {'Expensive' if price > 50 else 'Cheap'}"
+# print(txt)
+
+# price = 100
+# txt = f"it is very {'EXPENSIVE' if price > 100 else 'CHEAP'}"
+
+# #------------------------------------------------------------------------------
+# fruits = "apples"
+# txt = f"I love {fruits.upper()}"
+# print(txt)
+
+# mete = "banana and apple"
+# txt = f"I love {mete.upper()}"
+# print(txt)
+
+# metehan = "I LOVE APPLE AND BANANA"
+# txt = f"I love {metehan.lower()}"
+# print(txt)
+
+# #-----------------------------------------------------------------------------
+# def myconverter(x):
+#     return x * 0.3048
+
+# txt = f"The plane is flying at a {myconverter(30000)} meter altitude"
+# print(txt)
+
+# #------------------------------------------------------------------------------
+# price = 59000
+# txt = f"The price is {price:,} dollars"
+# print(txt)
+
+# #------------------------------------------------------------------------------
+# # To demonstrate, we insert the number 8 to set the available space for the value to 8 characters
+
+# # use "<" to left-align the value
+
+# txt = f"We have {49:^8} chickens."
+# print(txt)
+
+
+# txt = f"The temperature is {-5:=8} degrees celsius."
+
+# print(txt)
+# txt = f"The temperature is between {-3:+} and {7:+} degrees celsius."
+
+# print(txt)
+
+# txt = f"The temperature is between {-3:-} and {7:-} degrees celsius."
+
+# print(txt)
+# txt = f"The temperature is between {-3: } and {7: } degrees celsius."
+
+# print(txt)
+
+# txt = f"The universe is {13800000000:,} years old."
+
+# print(txt)
+
+# txt = f"The universe is {13800000000:_} years old."
+
+# print(txt)
+
+# #------------------------------------------------------------------------------
+# # Use "b" to convert the number ,nto binary format
+# txt = f"The binary version of 1 is {3:b}"
+# print(txt)
+
+# #------------------------------------------------------------------------------
+# txt = f"We have {5:E} chickens"
+# print(txt)
+
+# txt = f"The price is {45:.2f} dollars."
+# print(txt)
+
+# txt = f"The price is {45:f} dollars."
+# print(txt)
+
+# #------------------------------------------------------------------------------
+
+# #Use "F" to convert a number into a fixed point number, but display inf and nan as INF and NAN:
+
+# x = float('inf')
+
+# txt = f"The price is {x:F} dollars."
+# print(txt)
+
+# #same example, but with a lower case f:
+
+# txt = f"The price is {x:f} dollars."
+# print(txt)
+
+# #Use "o" to convert the number into octal format:
+
+# txt = f"The octal version of 10 is {10:o}"
+
+# print(txt)
+
+# txt = f"The Hexadecimal version of 255 is {255:X}"
+
+# print(txt)
+
+# txt = f"You scored {0.25:%}"
+# print(txt)
+
+# #Or, without any decimals:
+
+# txt = f"You scored {0.25:.0%}"
+# print(txt)
+
+# #-----------------------------------------------------------------------------
+# price = 15
+
+# txt = "The price is {:.2f} dollars"
+# print(txt.format(price))
+
+# #-----------------------------------------------------------------------------
+# quantity = 3
+# itemno = 564
+# price = 49
+
+# myorder = "I want {0} pices of item number {1} for {2:.2f} dollars"
+# print(myorder.format(quantity, itemno, price))
+
+# #-----------------------------------------------------------------------------
+# age = 36
+# name = "Mete"
+# txt = "His name is {1}. {1} is {0} years old"
+# print(txt.format(age, name))
+# #-----------------------------------------------------------------------------
+
+# myorder = "I have a {carname}, it is a {model}"
+# print(myorder.format(carname = "Ford", model = "Mustang"))
+
 #------------------------------------------------------------------------------
-
-# username = input("Enter username: ")
-# print("Username is: " + username)
-
-# username = input("Enter username: ")
-# print("USer name is: " + username)
-
-#- Python stops executing when it comes to the input() function, and continues when the user has given some input
-price = 15
-txt = f"The price is {price} dollars"
-print(txt)
-
-# Placeholder and Modifiers
-# {} is a placeholder
-
-# Add a placeholder for the price variable 
-price = 100
-txt = f"The price is {price} dollars"
-print(txt)
-
-#------------------------------------------------------------------------------
-price = 59.1
-txt = f"The price is {price:.3f} dollars"
-print(txt)
-
-
-#------------------------------------------------------------------------------
-txt = f"The price is {95:.2f} dollars"
-print(txt)
-
-message_is = f"The new price is {100:.2f} Turkish liras"
-print(message_is)
-
-txt = f"the price is {20 * 10} dollars"
-print(txt)
-
-price = 59
-tax = 0.25
-
-txt = f"The price is {price + (price * tax)} dellars"
-print(txt)
-
-price = 100 
-txt = f"It is very {'Expensive' if price > 50 else 'Cheap'}"
-print(txt)
-
-price = 100
-txt = f"it is very {'EXPENSIVE' if price > 100 else 'CHEAP'}"
-
-#------------------------------------------------------------------------------
-fruits = "apples"
-txt = f"I love {fruits.upper()}"
-print(txt)
-
-mete = "banana and apple"
-txt = f"I love {mete.upper()}"
-print(txt)
-
-metehan = "I LOVE APPLE AND BANANA"
-txt = f"I love {metehan.lower()}"
-print(txt)
-
-#-----------------------------------------------------------------------------
-def myconverter(x):
-    return x * 0.3048
-
-txt = f"The plane is flying at a {myconverter(30000)} meter altitude"
-print(txt)
-
-#------------------------------------------------------------------------------
-price = 59000
-txt = f"The price is {price:,} dollars"
-print(txt)
-
-#------------------------------------------------------------------------------
-# To demonstrate, we insert the number 8 to set the available space for the value to 8 characters
-
-# use "<" to left-align the value
-
-txt = f"We have {49:^8} chickens."
-print(txt)
-
-
-txt = f"The temperature is {-5:=8} degrees celsius."
-
-print(txt)
-txt = f"The temperature is between {-3:+} and {7:+} degrees celsius."
-
-print(txt)
-
-txt = f"The temperature is between {-3:-} and {7:-} degrees celsius."
-
-print(txt)
-txt = f"The temperature is between {-3: } and {7: } degrees celsius."
-
-print(txt)
-
-txt = f"The universe is {13800000000:,} years old."
-
-print(txt)
-
-txt = f"The universe is {13800000000:_} years old."
-
-print(txt)
-
-#------------------------------------------------------------------------------
-# Use "b" to convert the number ,nto binary format
-txt = f"The binary version of 1 is {3:b}"
-print(txt)
-
-#------------------------------------------------------------------------------
-txt = f"We have {5:E} chickens"
-print(txt)
-
-txt = f"The price is {45:.2f} dollars."
-print(txt)
-
-txt = f"The price is {45:f} dollars."
-print(txt)
-
-#------------------------------------------------------------------------------
-
-#Use "F" to convert a number into a fixed point number, but display inf and nan as INF and NAN:
-
-x = float('inf')
-
-txt = f"The price is {x:F} dollars."
-print(txt)
-
-#same example, but with a lower case f:
-
-txt = f"The price is {x:f} dollars."
-print(txt)
-
-#Use "o" to convert the number into octal format:
-
-txt = f"The octal version of 10 is {10:o}"
-
-print(txt)
-
-txt = f"The Hexadecimal version of 255 is {255:X}"
-
-print(txt)
-
-txt = f"You scored {0.25:%}"
-print(txt)
-
-#Or, without any decimals:
-
-txt = f"You scored {0.25:.0%}"
-print(txt)
-
-#-----------------------------------------------------------------------------
-price = 15
-
-txt = "The price is {:.2f} dollars"
-print(txt.format(price))
-
-#-----------------------------------------------------------------------------
-quantity = 3
-itemno = 564
-price = 49
-
-myorder = "I want {0} pices of item number {1} for {2:.2f} dollars"
-print(myorder.format(quantity, itemno, price))
-
-#-----------------------------------------------------------------------------
-age = 36
-name = "Mete"
-txt = "His name is {1}. {1} is {0} years old"
-print(txt.format(age, name))
-#-----------------------------------------------------------------------------
-
-myorder = "I have a {carname}, it is a {model}"
-print(myorder.format(carname = "Ford", model = "Mustang"))
-
-
-
+f = open("demofile.txt", "r")
+print(f.read())
 
 
 
