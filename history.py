@@ -127,3 +127,36 @@ runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
 
 ## ---(Wed Sep 11 14:44:57 2024)---
 runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+
+## ---(Wed Sep 11 18:32:34 2024)---
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+import camelcase
+import sklearn
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+pip list
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+pip show camelcase
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+runfile('C:/Users/User/AppData/Local/Programs/Spyder/pkgs/jedi/third_party/typeshed/stdlib/3/pipes.pyi', wdir='C:/Users/User/AppData/Local/Programs/Spyder/pkgs/jedi/third_party/typeshed/stdlib/3')
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+
+## ---(Thu Sep 12 15:10:39 2024)---
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir
+
+## ---(Thu Sep 12 15:41:33 2024)---
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir
+%runfile C:/Users/User/AppData/Local/spyder-6/envs/spyder-runtime/Lib/site-packages/spyder_kernels/customize/utils.py --wdir
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir
+pip install camelcase
+import camelcase
+
+## ---(Thu Sep 12 15:47:22 2024)---
+pip --version
+!pip install platform 
+.\venv\Scripts\activate
+!pip install platform
+python.exe -m pip install --upgrade pip
+!pip install pandas
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir
+10
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir

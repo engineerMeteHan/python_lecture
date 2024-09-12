@@ -2294,2595 +2294,2856 @@ thisList = ["apple", "banana", "cherry"]
 """
   Set items are unchangeable, but you can remove items and add new items 
   """
-thisset = {"apple", "banana", "cherry", True, 1, 2}  
-print(thisset)
+# thisset = {"apple", "banana", "cherry", True, 1, 2}  
+# print(thisset)
 
-thisset = {"apple", "banana", "cherry", False, True, 0}
-print(thisset)
+# thisset = {"apple", "banana", "cherry", False, True, 0}
+# print(thisset)
 
-thisset = {"apple", "banana", "cherry"}
-print(len(thisset))
+# thisset = {"apple", "banana", "cherry"}
+# print(len(thisset))
 
-value = len(thisset)
-print("Value =", value)
+# value = len(thisset)
+# print("Value =", value)
 
-set1 = {"apple", "banana", "cherry"}
-set2 = {1, 5, 6, 8, 42, 5}
-set3 = {True, False, False}
-print(set1)
-print(set2)
-print(set3)
+# set1 = {"apple", "banana", "cherry"}
+# set2 = {1, 5, 6, 8, 42, 5}
+# set3 = {True, False, False}
+# print(set1)
+# print(set2)
+# print(set3)
 
-## A set can contain different data types
-set1 = {"abc", 34, True, 40, "male"}
-print(set1)
-print(type(set1))
+# ## A set can contain different data types
+# set1 = {"abc", 34, True, 40, "male"}
+# print(set1)
+# print(type(set1))
 
-myset = {"apple", "banana", "cherry"}
-print(type(myset))
+# myset = {"apple", "banana", "cherry"}
+# print(type(myset))
 
-# using the set() constructor to make a set
-thisset = set(("apple", "banana", "cherry"))        # Note that double round-brackets
-print(thisset)
+# # using the set() constructor to make a set
+# thisset = set(("apple", "banana", "cherry"))        # Note that double round-brackets
+# print(thisset)
 
-myNewSet = {"apple", "banana", "cherry", 2, 40, True, False, 0, 1}
-print(myNewSet)
-print(type(myNewSet))
+# myNewSet = {"apple", "banana", "cherry", 2, 40, True, False, 0, 1}
+# print(myNewSet)
+# print(type(myNewSet))
 
-myNewSet = set(("apple", "mete", "han"))
-print(myNewSet)
+# myNewSet = set(("apple", "mete", "han"))
+# print(myNewSet)
 
-thisset = {"apple", "banana", "cherry"}
-for x in thisset:
-    print(x)
+# thisset = {"apple", "banana", "cherry"}
+# for x in thisset:
+#     print(x)
 
-myset = {"mete", "han", "gencer"}
-for i in myset:
-    print(i)
+# myset = {"mete", "han", "gencer"}
+# for i in myset:
+#     print(i)
 
-myset = set(("meteHan", "han", "gencer"))
-for i in myset:
-    print(i)
+# myset = set(("meteHan", "han", "gencer"))
+# for i in myset:
+#     print(i)
 
-thisset = {"apple", "bananna", "cherry"}
-print("apples" in thisset)
+# thisset = {"apple", "bananna", "cherry"}
+# print("apples" in thisset)
 
-print("banana" in thisset)
+# print("banana" in thisset)
 
-thisset = {"apple", "banana", "cherry", "meteja"}
-print("meteja" in thisset)
+# thisset = {"apple", "banana", "cherry", "meteja"}
+# print("meteja" in thisset)
 
-thisset = {"apple", "banana", "cherry"}    
-print("banana" not in thisset)
+# thisset = {"apple", "banana", "cherry"}    
+# print("banana" not in thisset)
 
-thisSet = {"mete", "han", "gncer"}
-print("dlfmdf0" not in thisSet)
+# thisSet = {"mete", "han", "gncer"}
+# print("dlfmdf0" not in thisSet)
 
-thisset = {"apple", "banana", "cherry"}
-thisset.add("orange")
-thisset.add("mete")
-print(thisset)
+# thisset = {"apple", "banana", "cherry"}
+# thisset.add("orange")
+# thisset.add("mete")
+# print(thisset)
 
-thisset = {"apple", "banana", "cherry"}
-tropical = {"pineapple", "mango", "papaya"}
-thisset.update(tropical)
-print(thisset)
+# thisset = {"apple", "banana", "cherry"}
+# tropical = {"pineapple", "mango", "papaya"}
+# thisset.update(tropical)
+# print(thisset)
 
-set1 = {"mete", "han", "gencer"}
-set2 = {"Loves", "coding"}
-set1.update(set2)
-print(set1)
+# set1 = {"mete", "han", "gencer"}
+# set2 = {"Loves", "coding"}
+# set1.update(set2)
+# print(set1)
 
-thisSet = {"apple", "banana", "cherry"}
-mylist = ["kiwi", "orange"]
-thisset.update(mylist)
-print(thisset)
+# thisSet = {"apple", "banana", "cherry"}
+# mylist = ["kiwi", "orange"]
+# thisset.update(mylist)
+# print(thisset)
 
-thisset = {"apple", "banana", "cheery"}
-thisset.remove("apple")
-print(thisset)
+# thisset = {"apple", "banana", "cheery"}
+# thisset.remove("apple")
+# print(thisset)
 
-thisSet = {"apple", "banana", "cherry"}
-thisSet.discard("banana")
-print(thisSet)
-
-thisset = {"apple", "banana", "cheery"}
-x = thisset.pop()
-
-print(x)
-print(thisset)
-
-myset = {"cars", "more", "love", "Everything is OK"}
-x = myset.pop()
-print(x)
-
-thisset = {"apple", "banana", "cherry"}
-thisset.clear()
-print(thisset)
-
-thisSet = {"mete", "han"}
-thisSet.clear()
-print(thisSet)
-
-# thisSet = {"applre", "banana", "cheery"}
-# del thisSet
+# thisSet = {"apple", "banana", "cherry"}
+# thisSet.discard("banana")
 # print(thisSet)
 
-thisset = {"apple", "banana", "cherry"}
-for x in thisset:
-    print(x)
+# thisset = {"apple", "banana", "cheery"}
+# x = thisset.pop()
 
-thisMySet = {"metehan", "gencer", "slam", "VHDL", "POOL"}
-for x in thisMySet:
-    print(x)
+# print(x)
+# print(thisset)
 
-set1 = {"a", "b", "c"}
-set2 = {1, 2, 3}
+# myset = {"cars", "more", "love", "Everything is OK"}
+# x = myset.pop()
+# print(x)
 
-set3 = set1.union(set2)
-print(set3)
+# thisset = {"apple", "banana", "cherry"}
+# thisset.clear()
+# print(thisset)
 
-set1 = {"MEtehan", "gencer"}
-set2 = {"lovers", "coding"}
+# thisSet = {"mete", "han"}
+# thisSet.clear()
+# print(thisSet)
 
-set3 = set1.union(set2)
-print(set3)
+# # thisSet = {"applre", "banana", "cheery"}
+# # del thisSet
+# # print(thisSet)
 
-set1 = {1, 2, 54}
-set2 = {5, 85, 96}
-set3 = set1.union(set2)
-print(set3)
+# thisset = {"apple", "banana", "cherry"}
+# for x in thisset:
+#     print(x)
 
-set3 = set1 | set2 
-print(set3)
+# thisMySet = {"metehan", "gencer", "slam", "VHDL", "POOL"}
+# for x in thisMySet:
+#     print(x)
 
-set1 = {"metehan", "gencer"}
-set2 ={"lover", "Codes"}
-set3 = set1 | set2
-print(set3)
+# set1 = {"a", "b", "c"}
+# set2 = {1, 2, 3}
 
-set1 = {"a", "b", "c"}
-set2 = {1, 2, 3}
-set3 = {"john", "elena"}
-set4 = {"apple", "banana", "cherrt"}
+# set3 = set1.union(set2)
+# print(set3)
 
-mySet = set1.union(set2 | set3 | set4)
-print(mySet)
+# set1 = {"MEtehan", "gencer"}
+# set2 = {"lovers", "coding"}
 
-set1 = {"ac", "bc", "cc"}
-set2 = {12, 22, 32}
-set3 = {"johssn", "esslena"}
-set4 = {"asspple", "bssanana", "chessrrt"}
+# set3 = set1.union(set2)
+# print(set3)
 
-mySet = set1.union(set2 | set3 | set4)
-print(mySet)
+# set1 = {1, 2, 54}
+# set2 = {5, 85, 96}
+# set3 = set1.union(set2)
+# print(set3)
 
-x = {"a", "b", "c"}     # Set
-y = (1, 2, 3)           # Tuple
+# set3 = set1 | set2 
+# print(set3)
 
-z = x.union(y)
-print(z)
+# set1 = {"metehan", "gencer"}
+# set2 ={"lover", "Codes"}
+# set3 = set1 | set2
+# print(set3)
 
-set1 = {"a", "b", "c"}
-set2 = {1, 2, 3}
-set1.update(set2)
-print(set1)
+# set1 = {"a", "b", "c"}
+# set2 = {1, 2, 3}
+# set3 = {"john", "elena"}
+# set4 = {"apple", "banana", "cherrt"}
 
-set_mete = {"This", "is", "mete"}
-set_new = {"ok", "how are you"}
-set_mete.update(set_new)
+# mySet = set1.union(set2 | set3 | set4)
+# print(mySet)
 
-print(set_mete)
+# set1 = {"ac", "bc", "cc"}
+# set2 = {12, 22, 32}
+# set3 = {"johssn", "esslena"}
+# set4 = {"asspple", "bssanana", "chessrrt"}
 
-set1 = {"apple", "banana", "cherry"}
-set2 = {"google", "microsoft", "apple"}
+# mySet = set1.union(set2 | set3 | set4)
+# print(mySet)
 
-set3 = set1.intersection(set2)
-print(set3)
+# x = {"a", "b", "c"}     # Set
+# y = (1, 2, 3)           # Tuple
 
-set1 = {"mete", "linkedin", "instagram"}
-set2 = {"mete", "sdöf", "öfglög"}
+# z = x.union(y)
+# print(z)
 
-set3 = set1.intersection(set2)
-print(set3)
+# set1 = {"a", "b", "c"}
+# set2 = {1, 2, 3}
+# set1.update(set2)
+# print(set1)
 
-set1 = {"apple", "banana", "cherry"}
-set2 = {"google", "microsoft", "apple"}
-set3 = set1 & set2
-print(set3)
+# set_mete = {"This", "is", "mete"}
+# set_new = {"ok", "how are you"}
+# set_mete.update(set_new)
 
-set1 = {"apple", "banana", "cherry"}
-set2 = {"google", "microsoft", "apple"}
-set1.intersection_update(set2)
-print(set1)
+# print(set_mete)
 
-set1 = {"apple", 1, "banana", 0, "cherry"}
-set2 = {False, "google", 1, "apple", 2, True, "banana"}
-set3 = set1.intersection(set2)
-print(set3)
+# set1 = {"apple", "banana", "cherry"}
+# set2 = {"google", "microsoft", "apple"}
 
-set1 = {"apple", "banana", "cherry"}
-set2 = {"google", "microsoft", "apple"}
+# set3 = set1.intersection(set2)
+# print(set3)
 
-set3 = set1.difference(set2)
-print(set3)
+# set1 = {"mete", "linkedin", "instagram"}
+# set2 = {"mete", "sdöf", "öfglög"}
 
-set1 = {"apple", "banana", "cheery"}
-set2 = {"google", "microsoft", "apple"}
+# set3 = set1.intersection(set2)
+# print(set3)
 
-set3 = set1 - set2
-print(set3)
+# set1 = {"apple", "banana", "cherry"}
+# set2 = {"google", "microsoft", "apple"}
+# set3 = set1 & set2
+# print(set3)
 
-set1 = {"apple", "banana", "cherry"}
-set2 = {"google", "microsoft", "apple"}
-set1.difference_update(set2
+# set1 = {"apple", "banana", "cherry"}
+# set2 = {"google", "microsoft", "apple"}
+# set1.intersection_update(set2)
+# print(set1)
+
+# set1 = {"apple", 1, "banana", 0, "cherry"}
+# set2 = {False, "google", 1, "apple", 2, True, "banana"}
+# set3 = set1.intersection(set2)
+# print(set3)
+
+# set1 = {"apple", "banana", "cherry"}
+# set2 = {"google", "microsoft", "apple"}
+
+# set3 = set1.difference(set2)
+# print(set3)
+
+# set1 = {"apple", "banana", "cheery"}
+# set2 = {"google", "microsoft", "apple"}
+
+# set3 = set1 - set2
+# print(set3)
+
+# set1 = {"apple", "banana", "cherry"}
+# set2 = {"google", "microsoft", "apple"}
+# set1.difference_update(set2
                        
-        )
-
-print(set1)
-
-set1 = {"apple", "banana", "cherry"}
-set2 = {"google", "microsoft", "apple"}
-set3 = set1.symmetric_difference(set2)
-print(set3)
-
-set1 = {"apple", "banana", "cherry"}
-set2 = {"google", "microsoft", "apple"}
-set3 = set1 ^ set2 
-print(set3)
-
-set1 = {"apple", "banana", "cherry"}
-set2 = {"google", "microsoft", "apple"}
-set1.symmetric_difference_update(set2)
-print(set1)
-
-fruits = {"apple", "banana", "cherry"}
-x = fruits.copy()
-print(x)
-
-cars = {"bmw", "volvo", "togg"}
-mte = cars.copy()
-print(mte)
-
-x = {"apple", "banana", "cherry"}
-y = {"google", "microsoft", "facebook", "apple"}
-z = x.isdisjoint(y)
-
-print(z)
-
-x = {"apple", "banana", "cherry"}
-y = {"google", "microsoft", "apple"}
-z = x.isdisjoint(y)
-print(z)
-
-x = {"a", "b", "c"}
-y = {"f", "e", "d", "c", "b", "a"}
-z = x.issubset(y)
-print(z)
-
-x = {"a", "b", "c"}
-y = {"f", "e", "d", "c", "b"}
-z = x.issubset(y)
-print(z)
-
-x = {"f", "e", "d", "c", "b", "a"}
-y = {"a", "b", "c"}
-z = x.issuperset(y)
-print(z)
-
-fruits = {"apple", "banana", "cherry"}
-fruits.remove("apple")
-print(fruits)
-fruits.discard("bavvnana")
-print(fruits)
-
-thisdict = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 1696
-    }
-
-print(thisdict["brand"])
-print(thisdict["model"])
-print(thisdict["year"])
-
-# Dictionary 
-thisdict = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 1699
-}
+#         )
+
+# print(set1)
+
+# set1 = {"apple", "banana", "cherry"}
+# set2 = {"google", "microsoft", "apple"}
+# set3 = set1.symmetric_difference(set2)
+# print(set3)
+
+# set1 = {"apple", "banana", "cherry"}
+# set2 = {"google", "microsoft", "apple"}
+# set3 = set1 ^ set2 
+# print(set3)
+
+# set1 = {"apple", "banana", "cherry"}
+# set2 = {"google", "microsoft", "apple"}
+# set1.symmetric_difference_update(set2)
+# print(set1)
+
+# fruits = {"apple", "banana", "cherry"}
+# x = fruits.copy()
+# print(x)
+
+# cars = {"bmw", "volvo", "togg"}
+# mte = cars.copy()
+# print(mte)
+
+# x = {"apple", "banana", "cherry"}
+# y = {"google", "microsoft", "facebook", "apple"}
+# z = x.isdisjoint(y)
+
+# print(z)
+
+# x = {"apple", "banana", "cherry"}
+# y = {"google", "microsoft", "apple"}
+# z = x.isdisjoint(y)
+# print(z)
+
+# x = {"a", "b", "c"}
+# y = {"f", "e", "d", "c", "b", "a"}
+# z = x.issubset(y)
+# print(z)
+
+# x = {"a", "b", "c"}
+# y = {"f", "e", "d", "c", "b"}
+# z = x.issubset(y)
+# print(z)
+
+# x = {"f", "e", "d", "c", "b", "a"}
+# y = {"a", "b", "c"}
+# z = x.issuperset(y)
+# print(z)
+
+# fruits = {"apple", "banana", "cherry"}
+# fruits.remove("apple")
+# print(fruits)
+# fruits.discard("bavvnana")
+# print(fruits)
+
+# thisdict = {
+#     "brand": "Ford",
+#     "model": "Mustang",
+#     "year": 1696
+#     }
+
+# print(thisdict["brand"])
+# print(thisdict["model"])
+# print(thisdict["year"])
+
+# # Dictionary 
+# thisdict = {
+#     "brand": "Ford",
+#     "model": "Mustang",
+#     "year": 1699
+# }
+
+# print(thisdict["brand"])
+# print(thisdict["model"])
+# print(thisdict["year"])
+
+# thisNewDict = {
+#     "Name": "Metehan",
+#     "Surname": "GENCER",
+#     "Born": "Kayseri",
+#     "Univercity": "Erciyes Uni",
+#     "Year": 1990
+#     }
+
+# print(thisNewDict)
+
+# print(thisNewDict["Name"])
+# print(thisNewDict["Surname"])
+# print(thisNewDict["Born"])
+# print(thisNewDict["Univercity"])
+# print(thisNewDict["Year"])
 
-print(thisdict["brand"])
-print(thisdict["model"])
-print(thisdict["year"])
-
-thisNewDict = {
-    "Name": "Metehan",
-    "Surname": "GENCER",
-    "Born": "Kayseri",
-    "Univercity": "Erciyes Uni",
-    "Year": 1990
-    }
-
-print(thisNewDict)
-
-print(thisNewDict["Name"])
-print(thisNewDict["Surname"])
-print(thisNewDict["Born"])
-print(thisNewDict["Univercity"])
-print(thisNewDict["Year"])
-
-thisdict = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 1964
-    }
-
-print(thisdict)
-
-print(len(thisdict))
-print(len(thisNewDict))
-
-thisNewDict = {
-    "brand": "TOGG",
-    "model": "T10x",
-    "electric": False,
-    "year": 1964,
-    "colors": ["red", "white", "blue"]  # list
-    }
-
-print(thisNewDict["colors"])
-print(type(thisNewDict))
-
-thisdict = dict(name = "Mete", age = 36, country = "Germany")
-print(thisdict)
-
-newDict = dict(name = "metehan", age = 36, country = "Türkiye")
-print(newDict)
-
-thisdict = {
-    "brand": "Ford",
-    "model": "metehann",
-    "year": 1964
-    }
-
-x = thisdict["model"]
-print(x)
-y = thisdict["brand"]
-z = thisdict["year"]
-print(y)
-print(z)
-
-x = thisdict.get("model")
-print(x)
-
-y = thisdict.get("brand")
-print(y)
-
-# Get a list of the keys
-x = thisdict.keys()
-print(x)
-
-cars = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 1964
-}
-
-x = cars.keys()
-
-print(x) # before the change
-
-cars["color"] = "white"
-
-print(x) # after the change
-
-cars["namesOfTheCArs"] = "TOOG"
-
-print(x)
-
-y = cars.keys()
-
-print(y)
-
-cars["kl"] = "sşdfmdg"
-
-print(y)
-
-d = cars["kl"]
-print(d)
-
-x = thisdict.values()
-print(x)
-y = cars.values()
-print(y)
-
-
-#------------------------------------------------------------------------------
-cars = {
-    "brand": "Ford",
-    "model": "Mustang", 
-    "year": 1964
-}
-
-x = cars.values()
-
-print(x)    # before change
-
-cars["year"] = 2020
-
-print(x)        # after the change
-
-cars["year"] = "Meteahn"
-
-print(x)
-
-print(cars.keys())
-
-cars["My name"] = "metehan"
-print(cars["My name"])
-
-cars["brand"] = "AnyBrand"
-print(cars)
-
-car = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 1964
-}
-
-x = car.values()
-
-print(x)    # Before the change
-
-car["color"] = "red"
-
-print(x)    # after the change
-c = car.keys()
-print("Keys: ", c)
-
-x = car.items()
-print(x)
-
-x = thisNewDict.items()
-print(x)
-
-#------------------------------------------------------------------------------
-
-car = {
-"brand": "Ford",
-"model": "Mustang",
-"year": 1964
-}
-
-x = car.items()
-
-print(x)    # Before the change
-
-car["year"] = 20201
-
-print(x)  # after the change 
-
-#------------------------------------------------------------------------------
-thisdict = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 1694    
-}
-
-if "model" in thisdict:
-    print("Yes, 'model' is one of the keys in the thisdict dictionary")
-
-if "brand" in thisdict:
-    print("yes yes")
- 
-thisdict = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 1694
-    }
-
-thisdict["year"] = 2018
-
-print(thisdict.values())
-
-#------------------------------------------------------------------------------
 # thisdict = {
 #     "brand": "Ford",
 #     "model": "Mustang",
 #     "year": 1964
 #     }
 
-# thisdict.update({"year": 2020})
 # print(thisdict)
-# thisdict.update({"brand": "TOOG"})
+
+# print(len(thisdict))
+# print(len(thisNewDict))
+
+# thisNewDict = {
+#     "brand": "TOGG",
+#     "model": "T10x",
+#     "electric": False,
+#     "year": 1964,
+#     "colors": ["red", "white", "blue"]  # list
+#     }
+
+# print(thisNewDict["colors"])
+# print(type(thisNewDict))
+
+# thisdict = dict(name = "Mete", age = 36, country = "Germany")
 # print(thisdict)
-# thisdict.update({"BMW": "ref"})
-# print(thisdict)
-# thisdict.update({"model": "ANYMODEL"})
+
+# newDict = dict(name = "metehan", age = 36, country = "Türkiye")
+# print(newDict)
+
+# thisdict = {
+#     "brand": "Ford",
+#     "model": "metehann",
+#     "year": 1964
+#     }
+
+# x = thisdict["model"]
+# print(x)
+# y = thisdict["brand"]
+# z = thisdict["year"]
+# print(y)
+# print(z)
+
+# x = thisdict.get("model")
+# print(x)
+
+# y = thisdict.get("brand")
+# print(y)
+
+# # Get a list of the keys
+# x = thisdict.keys()
+# print(x)
+
+# cars = {
+#     "brand": "Ford",
+#     "model": "Mustang",
+#     "year": 1964
+# }
+
+# x = cars.keys()
+
+# print(x) # before the change
+
+# cars["color"] = "white"
+
+# print(x) # after the change
+
+# cars["namesOfTheCArs"] = "TOOG"
+
+# print(x)
+
+# y = cars.keys()
+
+# print(y)
+
+# cars["kl"] = "sşdfmdg"
+
+# print(y)
+
+# d = cars["kl"]
+# print(d)
+
+# x = thisdict.values()
+# print(x)
+# y = cars.values()
+# print(y)
+
+
+# #------------------------------------------------------------------------------
+# cars = {
+#     "brand": "Ford",
+#     "model": "Mustang", 
+#     "year": 1964
+# }
+
+# x = cars.values()
+
+# print(x)    # before change
+
+# cars["year"] = 2020
+
+# print(x)        # after the change
+
+# cars["year"] = "Meteahn"
+
+# print(x)
+
+# print(cars.keys())
+
+# cars["My name"] = "metehan"
+# print(cars["My name"])
+
+# cars["brand"] = "AnyBrand"
+# print(cars)
+
+# car = {
+#     "brand": "Ford",
+#     "model": "Mustang",
+#     "year": 1964
+# }
+
+# x = car.values()
+
+# print(x)    # Before the change
+
+# car["color"] = "red"
+
+# print(x)    # after the change
+# c = car.keys()
+# print("Keys: ", c)
+
+# x = car.items()
+# print(x)
+
+# x = thisNewDict.items()
+# print(x)
+
+# #------------------------------------------------------------------------------
+
+# car = {
+# "brand": "Ford",
+# "model": "Mustang",
+# "year": 1964
+# }
+
+# x = car.items()
+
+# print(x)    # Before the change
+
+# car["year"] = 20201
+
+# print(x)  # after the change 
+
+# #------------------------------------------------------------------------------
+# thisdict = {
+#     "brand": "Ford",
+#     "model": "Mustang",
+#     "year": 1694    
+# }
+
+# if "model" in thisdict:
+#     print("Yes, 'model' is one of the keys in the thisdict dictionary")
+
+# if "brand" in thisdict:
+#     print("yes yes")
+ 
+# thisdict = {
+#     "brand": "Ford",
+#     "model": "Mustang",
+#     "year": 1694
+#     }
+
+# thisdict["year"] = 2018
+
+# print(thisdict.values())
+
+# #------------------------------------------------------------------------------
+# # thisdict = {
+# #     "brand": "Ford",
+# #     "model": "Mustang",
+# #     "year": 1964
+# #     }
+
+# # thisdict.update({"year": 2020})
+# # print(thisdict)
+# # thisdict.update({"brand": "TOOG"})
+# # print(thisdict)
+# # thisdict.update({"BMW": "ref"})
+# # print(thisdict)
+# # thisdict.update({"model": "ANYMODEL"})
+# # print(thisdict)
+
+# # thisdict = {
+# #    "brand": "Ford",
+# #    "model": "Mustang",
+# #    "year": 2020
+# #    }
+
+# # thisdict["color"] = "red"
+# # print(thisdict)
+# # thisdict["name"] = "metehan"
+# # print(thisdict)
+
+# thisdict = {
+#     "brand": "ford",
+#     "model": "mustang",
+#     "year": 2020
+#     }
+
+# thisdict.update({"color": "blue"})
 # print(thisdict)
 
 # thisdict = {
-#    "brand": "Ford",
-#    "model": "Mustang",
-#    "year": 2020
-#    }
+#     "brand": "Ford",
+#     "model": "Mustang",
+#     "year": 2020
+#     }
 
-# thisdict["color"] = "red"
+# thisdict.pop("model")
 # print(thisdict)
-# thisdict["name"] = "metehan"
+# thisdict.pop("brand")
+# print(thisdict)
+# thisdict.pop("year")
 # print(thisdict)
 
-thisdict = {
-    "brand": "ford",
-    "model": "mustang",
-    "year": 2020
-    }
+# thisdict = {
+#     "brand": "Ford",
+#     "model": "Mustang",
+#     "year": 2020
+#     }
 
-thisdict.update({"color": "blue"})
-print(thisdict)
-
-thisdict = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 2020
-    }
-
-thisdict.pop("model")
-print(thisdict)
-thisdict.pop("brand")
-print(thisdict)
-thisdict.pop("year")
-print(thisdict)
-
-thisdict = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 2020
-    }
-
-x = thisdict.popitem()
-print(x)
-print(thisdict)
+# x = thisdict.popitem()
+# print(x)
+# print(thisdict)
 
 
-# The del keyword removes the item with the specified key name
-thisdict = {
-    "brand": "FOrd",
-    "model": "mustang",
-    "year": 2020
-    }
+# # The del keyword removes the item with the specified key name
+# thisdict = {
+#     "brand": "FOrd",
+#     "model": "mustang",
+#     "year": 2020
+#     }
 
-del thisdict["model"]
-print(thisdict)
-del thisdict["year"]
-print(thisdict)
-del thisdict["brand"]
-print(thisdict)
+# del thisdict["model"]
+# print(thisdict)
+# del thisdict["year"]
+# print(thisdict)
+# del thisdict["brand"]
+# print(thisdict)
 
-# del keyowrd can also delete the dictionary completely
-thisdict = {
-    "brand": "ford",
-    "model": "mustang",
-    "year": 2020 
-    }
+# # del keyowrd can also delete the dictionary completely
+# thisdict = {
+#     "brand": "ford",
+#     "model": "mustang",
+#     "year": 2020 
+#     }
 
-#del thisdict
-print(thisdict)     # this will cause an error becayse "thisdict" no longer exists
+# #del thisdict
+# print(thisdict)     # this will cause an error becayse "thisdict" no longer exists
  
-# The clear() method empties the dictionary
+# # The clear() method empties the dictionary
 
-thisdict = {
-    "brand": "ford",
-    "model": "mustang",
-    "year": 2020
-    }
+# thisdict = {
+#     "brand": "ford",
+#     "model": "mustang",
+#     "year": 2020
+#     }
 
-thisdict.clear()
-print(thisdict)
+# thisdict.clear()
+# print(thisdict)
 
-fpgaINFO = {
-    "Family": "Xilinx",
-    "Name": "XC1026",
-    "year": 2020
-    }
+# fpgaINFO = {
+#     "Family": "Xilinx",
+#     "Name": "XC1026",
+#     "year": 2020
+#     }
 
-# print(fpgaINFO)
-# fpgaINFO.clear()
-# print(fpgaINFO)
+# # print(fpgaINFO)
+# # fpgaINFO.clear()
+# # print(fpgaINFO)
 
-# Print all key names in the dictionary, one by one 
-for x in fpgaINFO:
-    print(x)
+# # Print all key names in the dictionary, one by one 
+# for x in fpgaINFO:
+#     print(x)
     
-# print all values in the dictioanry, one by one 
-for x in fpgaINFO:
-    print(fpgaINFO[x])
+# # print all values in the dictioanry, one by one 
+# for x in fpgaINFO:
+#     print(fpgaINFO[x])
 
-# You can also use the values() method to return values of a dictionary
-for x in fpgaINFO.values():
-    print(x)
+# # You can also use the values() method to return values of a dictionary
+# for x in fpgaINFO.values():
+#     print(x)
 
-# You can use keys method to return the keys of a dictioanry
-for x in fpgaINFO.keys():
-    print(x)
+# # You can use keys method to return the keys of a dictioanry
+# for x in fpgaINFO.keys():
+#     print(x)
 
-# Loop through both keys and values, by using the items() method
-for x, y in fpgaINFO.items():
-    print(x,y)
+# # Loop through both keys and values, by using the items() method
+# for x, y in fpgaINFO.items():
+#     print(x,y)
 
-thisdict = {
-    "Brand": "Ford",
-    "Model": "Mustang",
-    "year" : 2021
-    }
+# thisdict = {
+#     "Brand": "Ford",
+#     "Model": "Mustang",
+#     "year" : 2021
+#     }
 
-for x, y in thisdict.items():
-    print(x, y)
+# for x, y in thisdict.items():
+#     print(x, y)
 
-MeteName = {
-    "name": "Metehan",
-    "surname": "gencer",
-    "Born of date": 1990
-    }
+# MeteName = {
+#     "name": "Metehan",
+#     "surname": "gencer",
+#     "Born of date": 1990
+#     }
 
-for x, y in MeteName.items():
-    print(x,y)
+# for x, y in MeteName.items():
+#     print(x,y)
 
-# Make a copy of a dictionary with the copy method
-thisdict = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 2020
-    }
+# # Make a copy of a dictionary with the copy method
+# thisdict = {
+#     "brand": "Ford",
+#     "model": "Mustang",
+#     "year": 2020
+#     }
 
-mydict = thisdict.copy()
-print(mydict)
+# mydict = thisdict.copy()
+# print(mydict)
 
-personInfo = {
-    "Name": "Metehan",
-    "Surname": "GENCER",
-    "Year": 1990
-    }
+# personInfo = {
+#     "Name": "Metehan",
+#     "Surname": "GENCER",
+#     "Year": 1990
+#     }
 
-mydict = personInfo.copy()
-print(mydict)
+# mydict = personInfo.copy()
+# print(mydict)
 
-for x , y in mydict.items():
-    print(x,y)
+# for x , y in mydict.items():
+#     print(x,y)
 
-# another way to make a copy is to use the built-in function dict()
-thisdict = {
-    "brand": "Ford",
-    "model": "Mustang",
-    "year": 2020
-    }
+# # another way to make a copy is to use the built-in function dict()
+# thisdict = {
+#     "brand": "Ford",
+#     "model": "Mustang",
+#     "year": 2020
+#     }
 
-mydict = dict(thisdict)
-print(mydict)
+# mydict = dict(thisdict)
+# print(mydict)
 
-# My name is metehan gencer i am 35 years old and I love Coding!!!
-thisdict = {
-    "NAme": "Metehan",
-    "surname": "hrcnert",
-    "yeaat": 2020
-    }
+# # My name is metehan gencer i am 35 years old and I love Coding!!!
+# thisdict = {
+#     "NAme": "Metehan",
+#     "surname": "hrcnert",
+#     "yeaat": 2020
+#     }
 
-mynew = dict(thisdict)
+# mynew = dict(thisdict)
 
-print(thisdict)
+# print(thisdict)
 
-## A dictionary can contain dictionaries, this called nested dictionaries:
-# Create a dictionary that contain three dictionaries
+# ## A dictionary can contain dictionaries, this called nested dictionaries:
+# # Create a dictionary that contain three dictionaries
 
-myfamily = {
-    "child1" : {
-        "name": "emil",
-        "year": 2004
-        },
-    "child2" : {    
-        "nane": "Tobiaws",
-        "year": 2007
-        },
-    "child3" : {
-        "name": "metehan",
-        "year": 1990
-        }
-}
+# myfamily = {
+#     "child1" : {
+#         "name": "emil",
+#         "year": 2004
+#         },
+#     "child2" : {    
+#         "nane": "Tobiaws",
+#         "year": 2007
+#         },
+#     "child3" : {
+#         "name": "metehan",
+#         "year": 1990
+#         }
+# }
 
-print(myfamily)
+# print(myfamily)
 
 
-#-----------------------------------------------------------------------------------------------------------------------------------
-#------------------------------------------------------------------------------------------------------------------
-# Create three dictionaries, then create one dictionary that will contain the other three dictionaries -- NESTED DICTIONARY
-child1 = {
-    "name": "metehan",
-    "year": 2104
-    }
-child2 = {
-    "name": "Tobias",
-    "year": 2007
-    }
-child3 = {
-    "name": "Metehan",
-    "year": 1990
-}
+# #-----------------------------------------------------------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------------------------------------------
+# # Create three dictionaries, then create one dictionary that will contain the other three dictionaries -- NESTED DICTIONARY
+# child1 = {
+#     "name": "metehan",
+#     "year": 2104
+#     }
+# child2 = {
+#     "name": "Tobias",
+#     "year": 2007
+#     }
+# child3 = {
+#     "name": "Metehan",
+#     "year": 1990
+# }
 
-myfamily = {
-    "child1" : child1,
-    "child2" : child2,
-    "child3" : child3
-    }
+# myfamily = {
+#     "child1" : child1,
+#     "child2" : child2,
+#     "child3" : child3
+#     }
 
-## You can loop through a dictionary by using the items() method like this
-# Loop through the keys and values of all nested dictionaries 
-for x, obj in myfamily.items():
-    print(x)
+# ## You can loop through a dictionary by using the items() method like this
+# # Loop through the keys and values of all nested dictionaries 
+# for x, obj in myfamily.items():
+#     print(x)
 
-    for y in obj:
-        print(y + ':', obj[y])
+#     for y in obj:
+#         print(y + ':', obj[y])
 
-XilinxFPGA = {
-    "Brand" : "Xilinx",
-    "Name"  : "hgrt525"
-    }
+# XilinxFPGA = {
+#     "Brand" : "Xilinx",
+#     "Name"  : "hgrt525"
+#     }
 
-AlteraFPGA = {
-    "Brand" : "Altera",
-    "Name"  : "kluy485"
-}
+# AlteraFPGA = {
+#     "Brand" : "Altera",
+#     "Name"  : "kluy485"
+# }
 
-myFPGAs = {
-    "XilinxFPGA" : XilinxFPGA,
-    "AlteraFPGA" : AlteraFPGA
-}
+# myFPGAs = {
+#     "XilinxFPGA" : XilinxFPGA,
+#     "AlteraFPGA" : AlteraFPGA
+# }
 
-for x, obj in myFPGAs.items():
-    print(x)
+# for x, obj in myFPGAs.items():
+#     print(x)
     
-    for y in obj:
-        print(y + ':', obj[y])
+#     for y in obj:
+#         print(y + ':', obj[y])
 
-fatherINFO = {
-    "name": "Mustafa",
-    "year": 1658
-    }
+# fatherINFO = {
+#     "name": "Mustafa",
+#     "year": 1658
+#     }
 
-motherINFO = {
-    "name" : "Nuran",
-    "year" : 1969
-    }
+# motherINFO = {
+#     "name" : "Nuran",
+#     "year" : 1969
+#     }
 
-sisterINFO = {
-    "name" : "Cigdem",
-    "year" : 1563 
-    }
+# sisterINFO = {
+#     "name" : "Cigdem",
+#     "year" : 1563 
+#     }
 
-myfamiliy = {
-    "fatherINFO" : fatherINFO,
-    "motherONFO" : motherINFO,
-    "sisterINFO" : sisterINFO
-}
+# myfamiliy = {
+#     "fatherINFO" : fatherINFO,
+#     "motherONFO" : motherINFO,
+#     "sisterINFO" : sisterINFO
+# }
 
-for x, obj in myfamiliy.items():
-    print(x)
+# for x, obj in myfamiliy.items():
+#     print(x)
     
-    for y in obj:
-        print(y + ':', obj[y])
+#     for y in obj:
+#         print(y + ':', obj[y])
 
-sister1 = {
-    "name" : "hale",
-    "year" : 1658
-    }
+# sister1 = {
+#     "name" : "hale",
+#     "year" : 1658
+#     }
 
-sister2 = {
-    "name" : "gamze",
-    "year" : 2563
-    }
+# sister2 = {
+#     "name" : "gamze",
+#     "year" : 2563
+#     }
 
-mySisters = {
-    "sister1:" : sister1,
-    "sister2:" : sister2
-    }
+# mySisters = {
+#     "sister1:" : sister1,
+#     "sister2:" : sister2
+#     }
 
-for x, obj in mySisters.items():
-    print(x)
+# for x, obj in mySisters.items():
+#     print(x)
     
-    for y in obj:
-        print(y + ':', obj[y])
+#     for y in obj:
+#         print(y + ':', obj[y])
 
-car = {
-       "brand" : "Ford",
-       "model" : "mustang",
-       "year"  : 1253
-       }
+# car = {
+#        "brand" : "Ford",
+#        "model" : "mustang",
+#        "year"  : 1253
+#        }
 
-x = car.copy()
+# x = car.copy()
 
-print(x)
+# print(x)
 
-x = ('key1', 'key2', 'key3')
+# x = ('key1', 'key2', 'key3')
 
-thisdict = dict.fromkeys(x)
+# thisdict = dict.fromkeys(x)
 
-print(thisdict)
+# print(thisdict)
 
-#-----------------------------------------------------------------------------
-# The fromkeys() method returns a dictionary with the specified keys and the specified value
-thisdict = {
-    "brand" : "ford",
-    "model" : "mustang",
-    "year"  : 2016
-    }
+# #-----------------------------------------------------------------------------
+# # The fromkeys() method returns a dictionary with the specified keys and the specified value
+# thisdict = {
+#     "brand" : "ford",
+#     "model" : "mustang",
+#     "year"  : 2016
+#     }
 
-x = ("mete", "gencer", "han")
-y = 10
+# x = ("mete", "gencer", "han")
+# y = 10
 
-thisdict = dict.fromkeys(x, y)
-print(thisdict)
+# thisdict = dict.fromkeys(x, y)
+# print(thisdict)
 
-#-----------------------------------------------------------------------------
-myFamily = {
-    "Mother" : "Nuran",
-    "Father" : "KEMAL",
-    "sister": "Cigdem"
-}
+# #-----------------------------------------------------------------------------
+# myFamily = {
+#     "Mother" : "Nuran",
+#     "Father" : "KEMAL",
+#     "sister": "Cigdem"
+# }
  
-x = myFamily.get("Mother")
-print(x)
+# x = myFamily.get("Mother")
+# print(x)
 
-x = car.get("price", 15000)
-print(x)
+# x = car.get("price", 15000)
+# print(x)
 
-x = car.setdefault("color", "white")
-print(x)
+# x = car.setdefault("color", "white")
+# print(x)
 
-#----------------------------------------------------------------------------------------------------------
-# IF Statement
+# #----------------------------------------------------------------------------------------------------------
+# # IF Statement
 
-a = 330
-b = 200
+# a = 330
+# b = 200
 
-if b > a:
-    print("b is greater than a")
-else:
-    print("b is not greater than a")
+# if b > a:
+#     print("b is greater than a")
+# else:
+#     print("b is not greater than a")
 
 
-### The elif ketword is Python's way of saying "if the previous conditions were not true, then try this condition"
-a = 33
-b = 33
+# ### The elif ketword is Python's way of saying "if the previous conditions were not true, then try this condition"
+# a = 33
+# b = 33
 
-if a > b:
-    print("b is greater than a")
-elif a == b:
-    print( "a and b are equal" )
+# if a > b:
+#     print("b is greater than a")
+# elif a == b:
+#     print( "a and b are equal" )
 
-m = 100
-n = 200
+# m = 100
+# n = 200
 
-if m == n:
-    print("m and n are equal")
-elif m >= n:
-    print("m is greater than n")
+# if m == n:
+#     print("m and n are equal")
+# elif m >= n:
+#     print("m is greater than n")
 
-a = 200
-b = 33
+# a = 200
+# b = 33
 
-if b > a:
-    print("b is greater than a")
-elif a == b:
-    print("a and b are equal")
-else:
-    print("a is greater than b")
-    print("mete")
+# if b > a:
+#     print("b is greater than a")
+# elif a == b:
+#     print("a and b are equal")
+# else:
+#     print("a is greater than b")
+#     print("mete")
 
-a = 200
-b = 33
+# a = 200
+# b = 33
 
-if b > a:
-    print("b is greater than a")
-else:
-    print("b is not greater than a")
+# if b > a:
+#     print("b is greater than a")
+# else:
+#     print("b is not greater than a")
 
-if a > b: print("a is greater than b")
+# if a > b: print("a is greater than b")
 
-a = 2
-b = 330
+# a = 2
+# b = 330
 
-print("A") if a > b else print("B")
+# print("A") if a > b else print("B")
 
-# one line if statement, with three conditions
-a = 430
-b = 730
+# # one line if statement, with three conditions
+# a = 430
+# b = 730
 
-print("A") if a > b else print("=") if a == b else print("B")
+# print("A") if a > b else print("=") if a == b else print("B")
 
-# The and keyword is a logical operator, and is used to combine conditional statements
-a = 200
-b = 33
-c = 500
+# # The and keyword is a logical operator, and is used to combine conditional statements
+# a = 200
+# b = 33
+# c = 500
 
-if a > b and c > a:
-    print("Both conditions are True")
-else:
-    print("Both conditions are not True")
+# if a > b and c > a:
+#     print("Both conditions are True")
+# else:
+#     print("Both conditions are not True")
 
-#-----------------------------------------------------------------------------------------------
-# OR keyword
-# The or keyword is a logical operator, and is used to combine conditional statement 
+# #-----------------------------------------------------------------------------------------------
+# # OR keyword
+# # The or keyword is a logical operator, and is used to combine conditional statement 
 
-a = 200
-b = 33
-c = 500
+# a = 200
+# b = 33
+# c = 500
 
-if a > b or a > c:
-    print("At least one of the conditions is True")
+# if a > b or a > c:
+#     print("At least one of the conditions is True")
 
-#------------------------------------------------------------------------------------------------
-# NOT keyword is a logical operator, and is used to reverse the result of the condition statement 
+# #------------------------------------------------------------------------------------------------
+# # NOT keyword is a logical operator, and is used to reverse the result of the condition statement 
 
-a = 33
-b = 200
+# a = 33
+# b = 200
 
-if (not a > b):
-    print("a is NOT greater than b")
+# if (not a > b):
+#     print("a is NOT greater than b")
 
-#------------------------------------------------------------------------------------------------
-# Nested if 
-x = 11
+# #------------------------------------------------------------------------------------------------
+# # Nested if 
+# x = 11
 
-if x > 10:
-    print("Above ten,")
-    if x > 20:
-        print("and also above 20!")
-    else:
-        print("but not above 20.")
-else:
-    print("Meteeee")
-#-----------------------------------------------------------------------------------------------------
-a = 33
-b = 200
+# if x > 10:
+#     print("Above ten,")
+#     if x > 20:
+#         print("and also above 20!")
+#     else:
+#         print("but not above 20.")
+# else:
+#     print("Meteeee")
+# #-----------------------------------------------------------------------------------------------------
+# a = 33
+# b = 200
 
-if b > a:
-    pass
-else:
-    print("metejaaa")
-# --------------------------------------------------------------------------------------------------
-# Python While loop
+# if b > a:
+#     pass
+# else:
+#     print("metejaaa")
+# # --------------------------------------------------------------------------------------------------
+# # Python While loop
 
-"""
-     Python has two primitive loop commands:
+# """
+#      Python has two primitive loop commands:
    
-        while loop
-        for loop
+#         while loop
+#         for loop
         
-    -- The while loop
-        With the while loop we can execute a set of statements as long as condition is true
+#     -- The while loop
+#         With the while loop we can execute a set of statements as long as condition is true
         
-    -- The for loop
-       A for loop is used for iterating over a sequence
-"""
+#     -- The for loop
+#        A for loop is used for iterating over a sequence
+# """
 
-# Print i as long as i is less than 6
-i = 1
-while i < 6:
-    print(i)
-    i += 1
+# # Print i as long as i is less than 6
+# i = 1
+# while i < 6:
+#     print(i)
+#     i += 1
     
-i = 0
-while (i <= 100):
-    print("i : ", i)
-    i += 50
+# i = 0
+# while (i <= 100):
+#     print("i : ", i)
+#     i += 50
 
-# Remember to increment i, or else the loop will continue forever
-i = 1 
-while i < 100:
-    print(i)
-    if i == 50:
-        break
-    i += 1
+# # Remember to increment i, or else the loop will continue forever
+# i = 1 
+# while i < 100:
+#     print(i)
+#     if i == 50:
+#         break
+#     i += 1
 
-## Continue Statement: With the continue statement we can stop the current iteration, and continue with the next
-i = 0 
+# ## Continue Statement: With the continue statement we can stop the current iteration, and continue with the next
+# i = 0 
 
-while i < 100:
-    i += 1
-    if i == 10:
-        continue
-    print(i)
+# while i < 100:
+#     i += 1
+#     if i == 10:
+#         continue
+#     print(i)
 
-# With the else statemnt we can run a block of code once when the conidition no longer is true
+# # With the else statemnt we can run a block of code once when the conidition no longer is true
 
-i = 1
-while i < 6:
-    print(i)
-    i += 1
-else:
-    print("i is no longer less than 6")
+# i = 1
+# while i < 6:
+#     print(i)
+#     i += 1
+# else:
+#     print("i is no longer less than 6")
 
-i = 100
-while i >= 0:
-    print(i)
-    i -= 1
-else: 
-    print("i is no longer greater than 100")
+# i = 100
+# while i >= 0:
+#     print(i)
+#     i -= 1
+# else: 
+#     print("i is no longer greater than 100")
 
-#------------------------------------------------------------------------------
-# FOR loop
-fruits = ["apple", "banana", "cherry"]
-for x in fruits:
-    print(x)
+# #------------------------------------------------------------------------------
+# # FOR loop
+# fruits = ["apple", "banana", "cherry"]
+# for x in fruits:
+#     print(x)
 
-cars = ["bmw", "ford", "TOGG", "Volvo"]
-for m in cars:
-    print(m)
+# cars = ["bmw", "ford", "TOGG", "Volvo"]
+# for m in cars:
+#     print(m)
 
-# Note: The for loop does not require an indexing variable to set beforehand
+# # Note: The for loop does not require an indexing variable to set beforehand
 
-# Loop thtough a string -- Loop through the letters şn the word "banana"
-for x in "banana":
-    print(x)
+# # Loop thtough a string -- Loop through the letters şn the word "banana"
+# for x in "banana":
+#     print(x)
 
-for x in "metehan":
-    print(x)
-for x in "gencer":
-    print(x)
+# for x in "metehan":
+#     print(x)
+# for x in "gencer":
+#     print(x)
 
-## The break statement - With the break statement we can stop the loop before it has looped through all the items 
+# ## The break statement - With the break statement we can stop the loop before it has looped through all the items 
 
-# exit the loop when x is "banana"
+# # exit the loop when x is "banana"
+# # fruits = ["apple", "banana", "cherry"]   # list
+# # for x in fruits:
+# #     if x == "banana":
+# #         break
+# #     print(x)
+
 # fruits = ["apple", "banana", "cherry"]   # list
 # for x in fruits:
 #     if x == "banana":
-#         break
+#         continue
 #     print(x)
 
-fruits = ["apple", "banana", "cherry"]   # list
-for x in fruits:
-    if x == "banana":
-        continue
-    print(x)
+# # for x in range(6):
+# #     print(x)
+
+# # for x in range(100):
+# #     print(x)
+
+# # for x in range(20,31):
+# #     print(x)
+
+# for x in range(5, 31, 5):
+#     print(x)
 
 # for x in range(6):
 #     print(x)
+# else:
+#     print("Finally finished")
 
-# for x in range(100):
+# for x in range(0, 50, 5):
 #     print(x)
+#     if x == 25:
+#         break
+# else:
+#     print("finally finished")
 
-# for x in range(20,31):
+# # The else block will not be executed if the loop is stopped by a break statement 
+
+# for x in range(6):
+#     if x == 3:
+#         break
 #     print(x)
+# else:
+#     print("Finally finizhed")
 
-for x in range(5, 31, 5):
-    print(x)
+# # nested loop
+# # A nested loop is a loop inside a loop 
+# # The inner loop will be executed one time for iteration of the outer loop
 
-for x in range(6):
-    print(x)
-else:
-    print("Finally finished")
+# # adj = ["red", "big", "tasty"]    # List
+# # fruits = ["apple", "banana", "cherry"]
 
-for x in range(0, 50, 5):
-    print(x)
-    if x == 25:
-        break
-else:
-    print("finally finished")
 
-# The else block will not be executed if the loop is stopped by a break statement 
+# # # this is a nested loop
+# # for x in adj:
+# #     for y in fruits:
+# #         print(x ,y)
 
-for x in range(6):
-    if x == 3:
-        break
-    print(x)
-else:
-    print("Finally finizhed")
+# adj = ["red", "blue", "white"]
+# cars = ["bmw", "volvo", "ford", "TOGG"]
 
-# nested loop
-# A nested loop is a loop inside a loop 
-# The inner loop will be executed one time for iteration of the outer loop
+# for x in adj:
+#     for y in cars:
+#         print(x, y)
 
-# adj = ["red", "big", "tasty"]    # List
+# numbers = [1, 2, 3, 4, 5]
+# names = ["Metehan", "gencer"]
+
+# for x in numbers:
+#     for y in names:
+#         print(x, y)
+
+# for x in [0, 1, 2]:
+#     pass
+ 
+# """
+#     A function is a clock of code which only runs when it is called
+#     You can pass data, known as parameters, into a function
+#     A function can return data as a result 
+# """
+ 
+# # in python a function is defined using the def keyword
+
+# def my_function():
+#     print("hello from a function")
+# my_function()
+
+# """
+#     Information can be passed into function as argument 
+#     Arguments are specified after the function name, inside the parenthesis.
+#     You can add as many arguments as you want, just separate them eith a comma 
+# """
+
+# def my_func(fname):
+#     print(fname + " GENCER")
+    
+# my_func("Metehan")
+# my_func("Nuran")
+# my_func("Kemal")
+
+# # Arguments are often shortened to args in Python documents
+# # So, fname is parameters and "Metehan" and "Nuran" vs. are an Arguments 
+
+# """
+#     Parameters or Arguments?
+#     The terms parameters and arguments can be used for the same thing: information that are 
+#     passed into a function 
+    
+#     From a function's perspective: 
+#         A parameter is the variable listed inside the parenthesis in the function definition 
+#         An argument is the value that is sent to the function when it is called 
+# """
+
+# def myFunc(fname, lname):
+#     print(fname + " " + lname)
+    
+# myFunc("metehan", "gencer")
+
+# def myFun(fname, lname):
+#     print(fname + " " + lname)
+
+# myFun("nuran", "gencer")
+
+# # Arbitrary arguments
+
+# # If the number of arguments is unknown, add a * before the parameter name 
+# def myFunc(*kids):
+#     print("the youngest child is " + kids[0])
+
+# myFunc("mete", "tobias", "linus")
+
+# # arbitrary arguments are aften shortened to *args in Ptyhon documents 
+
+# # keyword arguments 
+# def mtFunc(child3, child2, child1):
+#     print("The youngest child is " + child3)
+
+# mtFunc(child1 = "Emil", child2 = "Tobias", child3 = "linus")
+
+
+# # # If the number of keyword arguments is unknown, add a double ** before the parameter name 
+# # def myFunc(**kid):
+# #     print("His last name is " + kid["lmane"])
+# # myFunc(fname = "Mete", lname = "Gnecer")
+
+
+# # default parameter value 
+# def myFunc(country = "Türkiye"):
+#     print("I am from " + country)
+    
+# myFunc("Sweeden")
+# myFunc("India")
+# myFunc()
+# myFunc("Brazil")
+
+
+# #--------------------------------------------------------------------------------------------
+# def myFunc(food):
+#     for x in food:
+#         print(x)
+
 # fruits = ["apple", "banana", "cherry"]
 
+# myFunc(fruits)
 
-# # this is a nested loop
-# for x in adj:
-#     for y in fruits:
-#         print(x ,y)
+# #-------------------------------------------------------------------------------------------
+# def names(name):
+#     for x in name:
+#         print(x)
 
-adj = ["red", "blue", "white"]
-cars = ["bmw", "volvo", "ford", "TOGG"]
+# name = ["metehan", "ahmet", "cüneyt"]
 
-for x in adj:
-    for y in cars:
-        print(x, y)
+# names(name)
 
-numbers = [1, 2, 3, 4, 5]
-names = ["Metehan", "gencer"]
+# #------------------------------------------------------------------------------------------
+# # To let a function a return value, use return statement
+# def myFunc(x):
+#     return 5 * x
 
-for x in numbers:
-    for y in names:
-        print(x, y)
+# print(myFunc(3))
+# print(myFunc(5))
+# print(myFunc(9))
 
-for x in [0, 1, 2]:
-    pass
- 
-"""
-    A function is a clock of code which only runs when it is called
-    You can pass data, known as parameters, into a function
-    A function can return data as a result 
-"""
- 
-# in python a function is defined using the def keyword
+# #←----------------------------------------------------------------------------
+# # To let a function a return value, use return statement 
 
-def my_function():
-    print("hello from a function")
-my_function()
+# def myfunction(x):
+#     return x + 10 
 
-"""
-    Information can be passed into function as argument 
-    Arguments are specified after the function name, inside the parenthesis.
-    You can add as many arguments as you want, just separate them eith a comma 
-"""
+# print(myfunction(10))
 
-def my_func(fname):
-    print(fname + " GENCER")
+# print(myfunction(20))
+
+# print(myfunction(30))
+
+# print(myfunction(40))
+
+# #---------------------------------------------------------------------------------
+# def fuc():
+#     pass
+
+# fuc()
+# #----------------------------------------------------------------------------------------
+
+# def myfunc(x, /):
+#     print(x)
+
+# myfunc(3)
+
+# #---------------------------------------------------------------------------------
+
+# def myFunc(x):
+#     print(x)
+
+# myFunc(x = 3)
+# #-------------------------------------------------------------------------------
+# def myFunc(x):
+#     print(x)
+
+# myFunc(100)
+
+# #-----------------------------------------------------------------------------
+# def myFunc(a, b, /, *, c, d):
+#     print(a + b + c + d)
+
+# myFunc(5, 6, c = 7, d = 8)
+
+# #------------------------------------------------------------------------------
+# # Recursive Function
+
+# def tri_recursion(k):
+#     if(k > 0):
+#         result = k + tri_recursion(k - 1)
+#         print(result)
+#     else:
+#         result = 0
+#     return result
+
+# print("\n\nRecursion Example Results")
+# tri_recursion(6)
+
+# #-----------------------------------------------------------------------------
+# ## Add 10 to argument a, and return the result 
+
+# x = lambda a : a + 10
+# print(x(1))
+
+# y = lambda b : b * 10
+# print(y(10))
+
+# t = lambda y : y / 2.0
+# print(t(10))
+
+# ## Lambda functions can take any number of aruments
+# x = lambda a, b : a * b
+# print(x(5, 6))
+
+# y = lambda a, b, c : a * b * c
+# print(y(10, 10, 10))
+
+# t = lambda a, b, c : a + b + c
+# print(t(10, 10, 10))
+
+# #------------------------------------------------------------------------------
+# # Why use lambda functions
+# def myFunc(n):
+#     return lambda a : a * n    
+
+# #------------------------------------------------------------------------------
+
+# def myfunc(n):
+#     return lambda a : a * n
+
+# mydoubler = myfunc(3)
+
+# print(mydoubler(11))
+
+# #-----------------------------------------------------------------------------
+# # Or, use the same function to make the both function, in the same program 
+# # n is parameter in here, and 2 and 3 are arguments
+# def myFunc(n):
+#     return lambda a : a * n
+
+# mydoubler = myFunc(2)
+# mytripler = myFunc(3)
+
+# print(mydoubler(11))
+# print(mytripler(11))
+
+# # Use lambda function when anonymous function is required for a short period of time 
+
+# #------------------------------------
+# # Arrays in Python
+
+# # Arrays are used to store multiple values in one single variable - Create an array containing car names 
+# cars = ["ford", "volvo", "bmw"]
+# print(cars)
+
+# x = cars[0]
+# print(x)
+
+# cars[0] = "Toyota"
+# print(cars[0])
+
+# x = len(cars)
+# print(x)
+# print(len(cars))
+
+# for x in cars:
+#     print(x)
+
+# names = ["mete", "gencer", "hello Python"]
+# for x in names:
+#     print(x)
+
+# # You can use the append() meyhod to add an element to an array 
+# cars.append("Honda")
+# cars.append("TOOG")
+# for x in cars: 
+#     print(x)
+
+# # You can use the pop() method to remove an element frım the array
+# cars.pop(0)
+# for x in cars:
+#     print(x)
+
+# # You can also use the remove() method to remove an element from the array
+# cars.remove("TOOG")
+# for x in cars:
+#     print(x)
+
+# fruits = ["apple", "cherry", "banana", "cherry"]
+# x = fruits.count("cherry")
+# print(x)
+
+# fruits = ["apple", "banana", "cherry"]
+# # points = (1, 4, 5, 9)
+# # fruits.extend(points)
+# print(fruits)
+# fruits.reverse()
+# print(fruits)
+
+# fruits.sort()
+# print(fruits)
+
+# #-----------------------------------------------------------------------------
+# # OOP 
+# # Python Classes and Objects
+# # PYTHON IS AN OBJECT ORIENTED PROGRAMMING LANGUAGE
+
+# # Create Class - Create a Class named MyClass, with a property named x
+# class MyClass:
+#     x = 5 
     
-my_func("Metehan")
-my_func("Nuran")
-my_func("Kemal")
-
-# Arguments are often shortened to args in Python documents
-# So, fname is parameters and "Metehan" and "Nuran" vs. are an Arguments 
-
-"""
-    Parameters or Arguments?
-    The terms parameters and arguments can be used for the same thing: information that are 
-    passed into a function 
-    
-    From a function's perspective: 
-        A parameter is the variable listed inside the parenthesis in the function definition 
-        An argument is the value that is sent to the function when it is called 
-"""
-
-def myFunc(fname, lname):
-    print(fname + " " + lname)
-    
-myFunc("metehan", "gencer")
-
-def myFun(fname, lname):
-    print(fname + " " + lname)
-
-myFun("nuran", "gencer")
-
-# Arbitrary arguments
-
-# If the number of arguments is unknown, add a * before the parameter name 
-def myFunc(*kids):
-    print("the youngest child is " + kids[0])
-
-myFunc("mete", "tobias", "linus")
-
-# arbitrary arguments are aften shortened to *args in Ptyhon documents 
-
-# keyword arguments 
-def mtFunc(child3, child2, child1):
-    print("The youngest child is " + child3)
-
-mtFunc(child1 = "Emil", child2 = "Tobias", child3 = "linus")
-
-
-# # If the number of keyword arguments is unknown, add a double ** before the parameter name 
-# def myFunc(**kid):
-#     print("His last name is " + kid["lmane"])
-# myFunc(fname = "Mete", lname = "Gnecer")
-
-
-# default parameter value 
-def myFunc(country = "Türkiye"):
-    print("I am from " + country)
-    
-myFunc("Sweeden")
-myFunc("India")
-myFunc()
-myFunc("Brazil")
-
-
-#--------------------------------------------------------------------------------------------
-def myFunc(food):
-    for x in food:
-        print(x)
-
-fruits = ["apple", "banana", "cherry"]
-
-myFunc(fruits)
-
-#-------------------------------------------------------------------------------------------
-def names(name):
-    for x in name:
-        print(x)
-
-name = ["metehan", "ahmet", "cüneyt"]
-
-names(name)
-
-#------------------------------------------------------------------------------------------
-# To let a function a return value, use return statement
-def myFunc(x):
-    return 5 * x
-
-print(myFunc(3))
-print(myFunc(5))
-print(myFunc(9))
-
-#←----------------------------------------------------------------------------
-# To let a function a return value, use return statement 
-
-def myfunction(x):
-    return x + 10 
-
-print(myfunction(10))
-
-print(myfunction(20))
-
-print(myfunction(30))
-
-print(myfunction(40))
-
-#---------------------------------------------------------------------------------
-def fuc():
-    pass
-
-fuc()
-#----------------------------------------------------------------------------------------
-
-def myfunc(x, /):
-    print(x)
-
-myfunc(3)
-
-#---------------------------------------------------------------------------------
-
-def myFunc(x):
-    print(x)
-
-myFunc(x = 3)
-#-------------------------------------------------------------------------------
-def myFunc(x):
-    print(x)
-
-myFunc(100)
-
-#-----------------------------------------------------------------------------
-def myFunc(a, b, /, *, c, d):
-    print(a + b + c + d)
-
-myFunc(5, 6, c = 7, d = 8)
-
-#------------------------------------------------------------------------------
-# Recursive Function
-
-def tri_recursion(k):
-    if(k > 0):
-        result = k + tri_recursion(k - 1)
-        print(result)
-    else:
-        result = 0
-    return result
-
-print("\n\nRecursion Example Results")
-tri_recursion(6)
-
-#-----------------------------------------------------------------------------
-## Add 10 to argument a, and return the result 
-
-x = lambda a : a + 10
-print(x(1))
-
-y = lambda b : b * 10
-print(y(10))
-
-t = lambda y : y / 2.0
-print(t(10))
-
-## Lambda functions can take any number of aruments
-x = lambda a, b : a * b
-print(x(5, 6))
-
-y = lambda a, b, c : a * b * c
-print(y(10, 10, 10))
-
-t = lambda a, b, c : a + b + c
-print(t(10, 10, 10))
-
-#------------------------------------------------------------------------------
-# Why use lambda functions
-def myFunc(n):
-    return lambda a : a * n    
-
-#------------------------------------------------------------------------------
-
-def myfunc(n):
-    return lambda a : a * n
-
-mydoubler = myfunc(3)
-
-print(mydoubler(11))
-
-#-----------------------------------------------------------------------------
-# Or, use the same function to make the both function, in the same program 
-# n is parameter in here, and 2 and 3 are arguments
-def myFunc(n):
-    return lambda a : a * n
-
-mydoubler = myFunc(2)
-mytripler = myFunc(3)
-
-print(mydoubler(11))
-print(mytripler(11))
-
-# Use lambda function when anonymous function is required for a short period of time 
-
-#------------------------------------
-# Arrays in Python
-
-# Arrays are used to store multiple values in one single variable - Create an array containing car names 
-cars = ["ford", "volvo", "bmw"]
-print(cars)
-
-x = cars[0]
-print(x)
-
-cars[0] = "Toyota"
-print(cars[0])
-
-x = len(cars)
-print(x)
-print(len(cars))
-
-for x in cars:
-    print(x)
-
-names = ["mete", "gencer", "hello Python"]
-for x in names:
-    print(x)
-
-# You can use the append() meyhod to add an element to an array 
-cars.append("Honda")
-cars.append("TOOG")
-for x in cars: 
-    print(x)
-
-# You can use the pop() method to remove an element frım the array
-cars.pop(0)
-for x in cars:
-    print(x)
-
-# You can also use the remove() method to remove an element from the array
-cars.remove("TOOG")
-for x in cars:
-    print(x)
-
-fruits = ["apple", "cherry", "banana", "cherry"]
-x = fruits.count("cherry")
-print(x)
-
-fruits = ["apple", "banana", "cherry"]
-# points = (1, 4, 5, 9)
-# fruits.extend(points)
-print(fruits)
-fruits.reverse()
-print(fruits)
-
-fruits.sort()
-print(fruits)
-
-#-----------------------------------------------------------------------------
-# OOP 
-# Python Classes and Objects
-# PYTHON IS AN OBJECT ORIENTED PROGRAMMING LANGUAGE
-
-# Create Class - Create a Class named MyClass, with a property named x
-class MyClass:
-    x = 5 
-    
-print(MyClass())
-
-# Now we can use class named MyClass to create objects
-p1 = MyClass()
-print(  p1.x)
-
-class Person:
-    def __init__(self, name, age):
-        self.name = name
-        self.age = age
-        
-p1 = Person("Mete", 36)
-
-print(p1.name)
-print(p1.age)
-
-# The __init__() function is called automatically every time the class is being 
-# used to create a new object
+# print(MyClass())
+
+# # Now we can use class named MyClass to create objects
+# p1 = MyClass()
+# print(  p1.x)
 
 # class Person:
 #     def __init__(self, name, age):
 #         self.name = name
 #         self.age = age
         
-# p1 = Person("Metehan", 110)
+# p1 = Person("Mete", 36)
 
 # print(p1.name)
 # print(p1.age)
 
+# # The __init__() function is called automatically every time the class is being 
+# # used to create a new object
+
+# # class Person:
+# #     def __init__(self, name, age):
+# #         self.name = name
+# #         self.age = age
+        
+# # p1 = Person("Metehan", 110)
+
+# # print(p1.name)
+# # print(p1.age)
+
+# # class Person:
+# #     def __init__(self, name, age):
+# #         self.name = name 
+# #         self.age = age
+        
+# # p1 = Person("MEte", 110)
+
+# # print(p1)
+
 # class Person:
 #     def __init__(self, name, age):
-#         self.name = name 
+#         self.name = name
 #         self.age = age
         
-# p1 = Person("MEte", 110)
+#     def __str__(self):
+#         return f"{self.name}({self.age})"
+
+# p1 = Person("Mete", 110)
 
 # print(p1)
 
-class Person:
-    def __init__(self, name, age):
-        self.name = name
-        self.age = age
+# #------------------------------------------------------------------------------
+# class Person:
+#     def __init__(self, name, age):
+#         self.name = name
+#         self.age = age
         
-    def __str__(self):
-        return f"{self.name}({self.age})"
-
-p1 = Person("Mete", 110)
-
-print(p1)
-
-#------------------------------------------------------------------------------
-class Person:
-    def __init__(self, name, age):
-        self.name = name
-        self.age = age
+#     def myFunc(self):
+#         print("Hello My name is " + self.name)
         
-    def myFunc(self):
-        print("Hello My name is " + self.name)
+# p1 = Person("metehan gencer", 110)
+# p1.myFunc()
+
+# #------------------------------------------------------------------------------
+# class Person:
+#     def __init__(mysillyobject, name, age):
+#         mysillyobject.name = name
+#         mysillyobject.age = age
         
-p1 = Person("metehan gencer", 110)
-p1.myFunc()
-
-#------------------------------------------------------------------------------
-class Person:
-    def __init__(mysillyobject, name, age):
-        mysillyobject.name = name
-        mysillyobject.age = age
+#     def myFunc(abcx):
+#         print("Hello my name is " + abcx.name)
         
-    def myFunc(abcx):
-        print("Hello my name is " + abcx.name)
+# p1 = Person("Metehan", 100)
+# print(p1.age)
+# p1.age = 40 
+# print(p1.age)
+
+# #-----------------------------------------------------------------------------
+# # Modifiy object properties 
+# # delete object Properties 
+
+# #-----------------------------------------------------------------------------
+# # Inheritance
+# # Create a PArent Class 
+
+# ## Create a class named Person, with firstname and lastname properties, and printname method
+
+# class Person:
+#     def __init__(self, fname, lname):
+#         self.firstname = fname
+#         self.lastname = lname
+
+#     def printname(self):
+#         print(self.firstname, self.lastname)
         
-p1 = Person("Metehan", 100)
-print(p1.age)
-p1.age = 40 
-print(p1.age)
+# # Use the Person Class to create an object, and than execute the printname method 
 
-#-----------------------------------------------------------------------------
-# Modifiy object properties 
-# delete object Properties 
+# x = Person("MEte", 100)  # This is an Object
+# x.printname()
 
-#-----------------------------------------------------------------------------
-# Inheritance
-# Create a PArent Class 
+# ## Create a child class 
+# # To create a class that inherits the functionality from another class, send the parent class as a 
+# # parameter when creating the child class
 
-## Create a class named Person, with firstname and lastname properties, and printname method
+# # class Student(Person):
+# #     pass
 
-class Person:
-    def __init__(self, fname, lname):
-        self.firstname = fname
-        self.lastname = lname
+# # Now the student class has the same properties and methods as the Person class
 
-    def printname(self):
-        print(self.firstname, self.lastname)
+# class Person:
+#     def __init__(self, fname, lname):
+#         self.firstname = fname
+#         self.lastname = lname
         
-# Use the Person Class to create an object, and than execute the printname method 
+#     def printname(self):
+#         print(self.firstname, self.lastname)
+#         print("Hello World, My name is MEtehan")
 
-x = Person("MEte", 100)  # This is an Object
-x.printname()
-
-## Create a child class 
-# To create a class that inherits the functionality from another class, send the parent class as a 
-# parameter when creating the child class
-
+#     def add(self, x, y):
+#         print("The sum of two values: ", x + y)
+                
 # class Student(Person):
 #     pass
 
-# Now the student class has the same properties and methods as the Person class
+# x = Student("MEtehan", "Gencer")
+# x.printname()
+# x.add(5, 5)
 
-class Person:
-    def __init__(self, fname, lname):
-        self.firstname = fname
-        self.lastname = lname
+# #------------------------------------------------------------------------------
+# class Person:
+#     def __init__(self, fname, lname):
+#         self.firstname = fname
+#         self.lastname = lname
         
-    def printname(self):
-        print(self.firstname, self.lastname)
-        print("Hello World, My name is MEtehan")
-
-    def add(self, x, y):
-        print("The sum of two values: ", x + y)
-                
-class Student(Person):
-    pass
-
-x = Student("MEtehan", "Gencer")
-x.printname()
-x.add(5, 5)
-
-#------------------------------------------------------------------------------
-class Person:
-    def __init__(self, fname, lname):
-        self.firstname = fname
-        self.lastname = lname
+#     def printname(self):
+#         print(self.firstname, self.lastname)
         
-    def printname(self):
-        print(self.firstname, self.lastname)
-        
-class Student(Person):
-    def __init__(self, fname, lname):
-        Person.__init__(self, fname, lname)
+# class Student(Person):
+#     def __init__(self, fname, lname):
+#         Person.__init__(self, fname, lname)
     
-x = Student("Metejam", "Gencer")
-x.printname()
+# x = Student("Metejam", "Gencer")
+# x.printname()
 
-#------------------------------------------------------------------------------
-class Person:
-    def __init__(self, fname, lname):
-        self.firstname = fname
-        self.lastname = lname
+# #------------------------------------------------------------------------------
+# class Person:
+#     def __init__(self, fname, lname):
+#         self.firstname = fname
+#         self.lastname = lname
         
-    def printname(self):
-        print(self.firstname, self.lastname)
+#     def printname(self):
+#         print(self.firstname, self.lastname)
 
-class Student(Person):
-    def __init__(self, fname, lname):
-        super().__init__(fname, lname)
+# class Student(Person):
+#     def __init__(self, fname, lname):
+#         super().__init__(fname, lname)
 
-x = Student("METEHAN", "GENCER")
-x.printname()
+# x = Student("METEHAN", "GENCER")
+# x.printname()
 
-#------------------------------------------------------------------------------
-class Person:
-    def __init__(self, fname, lname):
-        self.firstname = fname
-        self.lastname = lname
+# #------------------------------------------------------------------------------
+# class Person:
+#     def __init__(self, fname, lname):
+#         self.firstname = fname
+#         self.lastname = lname
         
-    def printname(self):
-        print(self.firstname, self.lastname)
+#     def printname(self):
+#         print(self.firstname, self.lastname)
         
-class Student(Person):
-    def __init__(self, fname, lname):
-        super().__init__(fname, lname)
-        self.graduationyear = 2019
+# class Student(Person):
+#     def __init__(self, fname, lname):
+#         super().__init__(fname, lname)
+#         self.graduationyear = 2019
         
-x = Student("MetehanGENCER", "Embedded")
-print(x.graduationyear)
+# x = Student("MetehanGENCER", "Embedded")
+# print(x.graduationyear)
 
-x.printname()
+# x.printname()
 
-#------------------------------------------------------------------------------
-class Person:
-    def __init__(self, fname, lname):
-        self.firstname = fname
-        self.lastname = lname
+# #------------------------------------------------------------------------------
+# class Person:
+#     def __init__(self, fname, lname):
+#         self.firstname = fname
+#         self.lastname = lname
         
-    def printname(self):
-        print(self.firstname, self.lastname)
+#     def printname(self):
+#         print(self.firstname, self.lastname)
         
-class Student(Person):
-    def __init__(self, fname, lname, year):
-        super().__init__(fname, lname)
-        self.graduationyear = year
+# class Student(Person):
+#     def __init__(self, fname, lname, year):
+#         super().__init__(fname, lname)
+#         self.graduationyear = year
         
-x = Student("Metehan", "gencer", 2020)
-print(x.graduationyear)        
-x.printname() 
+# x = Student("Metehan", "gencer", 2020)
+# print(x.graduationyear)        
+# x.printname() 
         
-# Add a method called welcome to the Student class 
-class Person:
-    def __init__(self, fname, lname):
-        self.firstname = fname
-        self.lastname = lname
+# # Add a method called welcome to the Student class 
+# class Person:
+#     def __init__(self, fname, lname):
+#         self.firstname = fname
+#         self.lastname = lname
         
-    def printname(self):
-        print(self.firstname, self.lastname)
+#     def printname(self):
+#         print(self.firstname, self.lastname)
         
-class Student(Person):
-    def __init__(self, fname, lname, year):
-        super().__init__(fname, lname)
-        self.graduationyear = year
+# class Student(Person):
+#     def __init__(self, fname, lname, year):
+#         super().__init__(fname, lname)
+#         self.graduationyear = year
         
-    def welcome(self):
-        print("Welcome", self.firstname, self.lastname, "to the class of", self.graduationyear)
+#     def welcome(self):
+#         print("Welcome", self.firstname, self.lastname, "to the class of", self.graduationyear)
 
-x = Student("Metehan", "gencer", 2024)        
-x.welcome()
+# x = Student("Metehan", "gencer", 2024)        
+# x.welcome()
         
-#------------------------------------------------------------------------------
-mytuple = ("apple", "banana", "cherry")
-myit = iter(mytuple)
+# #------------------------------------------------------------------------------
+# mytuple = ("apple", "banana", "cherry")
+# myit = iter(mytuple)
         
-print(next(myit))
-print(next(myit))        
-print(next(myit))        
+# print(next(myit))
+# print(next(myit))        
+# print(next(myit))        
         
-#------------------------------------------------------------------------------        
-mystr = "banana"
-myit = iter(mystr)        
+# #------------------------------------------------------------------------------        
+# mystr = "banana"
+# myit = iter(mystr)        
         
-print(next(myit))
-print(next(myit))
-print(next(myit))
-print(next(myit))
-print(next(myit))
-print(next(myit))
+# print(next(myit))
+# print(next(myit))
+# print(next(myit))
+# print(next(myit))
+# print(next(myit))
+# print(next(myit))
 
-#------------------------------------------------------------------------------        
-# You can also use a for loop to iterate through as iterable object
+# #------------------------------------------------------------------------------        
+# # You can also use a for loop to iterate through as iterable object
 
-mytuple = ("apple", "banana", "cherry")
+# mytuple = ("apple", "banana", "cherry")
 
-for x in mytuple:
-    print(x)
+# for x in mytuple:
+#     print(x)
 
-#------------------------------------------------------------------------------        
-# Iterate the characters of a string
-mystr = "banana"
-mystr_name = "metehan"
+# #------------------------------------------------------------------------------        
+# # Iterate the characters of a string
+# mystr = "banana"
+# mystr_name = "metehan"
 
-for x in mystr:
-    print(x)
+# for x in mystr:
+#     print(x)
 
-for x in mystr_name:
-    print(x)
+# for x in mystr_name:
+#     print(x)
 
-#------------------------------------------------------------------------------        
+# #------------------------------------------------------------------------------        
+# # class MyNumbers:
+# #     def __iter__(self):
+# #         self.a = 1
+# #         return self
+    
+# #     def __next__(self):
+# #         x = self.a
+# #         self.a += 1
+# #         return x
+
+# # myclass = MyNumbers()
+# # myiter = iter(myclass)
+
+# # print(next(myiter))
+# # print(next(myiter))
+# # print(next(myiter))
+# # print(next(myiter))
+# # print(next(myiter))
+  
+# #------------------------------------------------------------------------------        
 # class MyNumbers:
 #     def __iter__(self):
 #         self.a = 1
 #         return self
     
 #     def __next__(self):
-#         x = self.a
-#         self.a += 1
-#         return x
-
+#         if self.a <= 20:
+#             x = self.a
+#             self.a += 1
+#             return x 
+#         else:
+#             raise StopIteration
+            
 # myclass = MyNumbers()
 # myiter = iter(myclass)
 
-# print(next(myiter))
-# print(next(myiter))
-# print(next(myiter))
-# print(next(myiter))
-# print(next(myiter))
-  
-#------------------------------------------------------------------------------        
-class MyNumbers:
-    def __iter__(self):
-        self.a = 1
-        return self
-    
-    def __next__(self):
-        if self.a <= 20:
-            x = self.a
-            self.a += 1
-            return x 
-        else:
-            raise StopIteration
-            
-myclass = MyNumbers()
-myiter = iter(myclass)
+# for x in myiter:
+#     print(x)
 
-for x in myiter:
-    print(x)
+# #------------------------------------------------------------------------------
+# print("mete")
 
-#------------------------------------------------------------------------------
-print("mete")
+# # For string len() returns the number of characters
+# x = "hesllo world"
+# print(len(x))
 
-# For string len() returns the number of characters
-x = "hesllo world"
-print(len(x))
+# #------------------------------------------------------------------------------
+# # For tuples len() returns the number of items in the tuple
+# mytuple = ("apple", "banana", "cherry")
+# print(len(mytuple))
 
-#------------------------------------------------------------------------------
-# For tuples len() returns the number of items in the tuple
-mytuple = ("apple", "banana", "cherry")
-print(len(mytuple))
+# #------------------------------------------------------------------------------
+# # For dictionaries len() returns the number of kry/value pairs in the dictionary
+# thisdict = {
+#     "brand": "ford",
+#     "model": "Mustang",
+#     "year": 1964
+#     }
 
-#------------------------------------------------------------------------------
-# For dictionaries len() returns the number of kry/value pairs in the dictionary
-thisdict = {
-    "brand": "ford",
-    "model": "Mustang",
-    "year": 1964
-    }
+# print(len(thisdict))
 
-print(len(thisdict))
+# #------------------------------------------------------------------------------
+# # Different classes with the same method
 
-#------------------------------------------------------------------------------
-# Different classes with the same method
-
-class Car: 
-    def __init__(self, brand, model):
-        self.brand = brand
-        self.model = model
+# class Car: 
+#     def __init__(self, brand, model):
+#         self.brand = brand
+#         self.model = model
         
-    def move(self):
-        print("Drive!")
+#     def move(self):
+#         print("Drive!")
 
-class Boat:
-    def __init__(self, brand, model):
-        self.brand = brand
-        self.model = model 
+# class Boat:
+#     def __init__(self, brand, model):
+#         self.brand = brand
+#         self.model = model 
         
-    def move(self):
-        print("Sail!")
+#     def move(self):
+#         print("Sail!")
         
-class Plane:
-    def __init__(self, brand, model):
-        self.brand = brand
-        self.model = model
+# class Plane:
+#     def __init__(self, brand, model):
+#         self.brand = brand
+#         self.model = model
     
-    def move(self):
-        print("Fly!")
+#     def move(self):
+#         print("Fly!")
     
-car1 = Car("Ford", "Mustang")           # Create a car class
-boat1 = Boat("Ibiza", "Touring 20")     # Create a Boat class
-plane1 = Plane("Boing", "747")          # Create a Plane class
+# car1 = Car("Ford", "Mustang")           # Create a car class
+# boat1 = Boat("Ibiza", "Touring 20")     # Create a Boat class
+# plane1 = Plane("Boing", "747")          # Create a Plane class
 
-for x in (car1, boat1, plane1):
-    x.move()
+# for x in (car1, boat1, plane1):
+#     x.move()
 
-# Look at the for loop at the end. Because of polimorphism we can execute the same method for all three clesses
-# And this is Polimorphism
+# # Look at the for loop at the end. Because of polimorphism we can execute the same method for all three clesses
+# # And this is Polimorphism
 
-#------------------------------------------------------------------------------
-# Create a Class called Vehicle and make Car, Boat, Plane child classes of Vehicle
+# #------------------------------------------------------------------------------
+# # Create a Class called Vehicle and make Car, Boat, Plane child classes of Vehicle
 
-class Vehicle:
-    def __init__(self, brand, model):
-        self.brand = brand
-        self.model = model,
+# class Vehicle:
+#     def __init__(self, brand, model):
+#         self.brand = brand
+#         self.model = model,
         
-    def move(self):
-        print("Move")
+#     def move(self):
+#         print("Move")
         
-class Car(Vehicle):
-    pass
+# class Car(Vehicle):
+#     pass
 
-class Boat(Vehicle):
-    def move(self):
-        print("Fly")
+# class Boat(Vehicle):
+#     def move(self):
+#         print("Fly")
         
-class Plane(Vehicle):
-    def move(self):
-        print("Fly")
+# class Plane(Vehicle):
+#     def move(self):
+#         print("Fly")
 
-car1 = Car("Ford", "Mustang")           # Create a Car object
-boat1 = Boat("Ibiza", "Touring 20")     # Creat a Boat object
-plane1 = Plane("Boing", "747")          # Create a Plane pbject
+# car1 = Car("Ford", "Mustang")           # Create a Car object
+# boat1 = Boat("Ibiza", "Touring 20")     # Creat a Boat object
+# plane1 = Plane("Boing", "747")          # Create a Plane pbject
 
-for x in (car1, boat1, plane1):
-    print(x.brand)
-    print(x.model)
-    x.move()
+# for x in (car1, boat1, plane1):
+#     print(x.brand)
+#     print(x.model)
+#     x.move()
 
-# Child Classes inherits the propert,es and methods from the parent class
-# In the example above you can see that the Car class is empty, but it inherits 
-# brand, model, and move() from Vehicle
+# # Child Classes inherits the propert,es and methods from the parent class
+# # In the example above you can see that the Car class is empty, but it inherits 
+# # brand, model, and move() from Vehicle
 
-# The Boat and Plane classes also inherit brand, model, and move() from Vehicle
-# but they boyh override the move method()
+# # The Boat and Plane classes also inherit brand, model, and move() from Vehicle
+# # but they boyh override the move method()
 
-# Because of polymorphism we can execute the same method for all classes 
+# # Because of polymorphism we can execute the same method for all classes 
 
-#------------------------------------------------------------------------------
-# Python Scope 
-# A variable is only available from inside the region it is created. This is called scope
+# #------------------------------------------------------------------------------
+# # Python Scope 
+# # A variable is only available from inside the region it is created. This is called scope
 
-# A variable created inside a function is available inside that function 
-def myfunc():
-    x = 300         # Now, x is a local variable and can anly be used inside this (myfunc()) function 
-    print(x)
+# # A variable created inside a function is available inside that function 
+# def myfunc():
+#     x = 300         # Now, x is a local variable and can anly be used inside this (myfunc()) function 
+#     print(x)
 
-myfunc()
+# myfunc()
 
-#------------------------------------------------------------------------------
-# Function inside a Function 
-# As explained in the example above, the variable x is not available outside the function,
-# but it is available for any function inside the function 
+# #------------------------------------------------------------------------------
+# # Function inside a Function 
+# # As explained in the example above, the variable x is not available outside the function,
+# # but it is available for any function inside the function 
 
-def myfunc():
-    x = 300
-    def myinnerfunc():
-        print(x)
-    myinnerfunc()
+# def myfunc():
+#     x = 300
+#     def myinnerfunc():
+#         print(x)
+#     myinnerfunc()
 
-myfunc()
+# myfunc()
 
-#------------------------------------------------------------------------------
-# Global Scope
-# A variable created in the main body of the python Code is a global variable and 
-# belongs to the global scope.
+# #------------------------------------------------------------------------------
+# # Global Scope
+# # A variable created in the main body of the python Code is a global variable and 
+# # belongs to the global scope.
 
-x = 500     #♥ Global Variable
+# x = 500     #♥ Global Variable
 
-def myfunc():
-    print(x)
+# def myfunc():
+#     print(x)
 
-myfunc()
-print(x)
-
-#------------------------------------------------------------------------------
-x = 1000
-
-def myfunc():
-    x = 800
-    print(x)
-    
-myfunc()
-print(x)
-
-#------------------------------------------------------------------------------
-def myfunc():
-    global x 
-    x = 50
-    
-myfunc()
-print(x)
-
-#------------------------------------------------------------------------------
-# Also, use the global keyword if you want to make a change to a global variable inside a function 
-# To change the value of a global variable inside a functioni refer to the variable by using the global keyword
-
-x = 9500
-t = 450
-
-def myfunc():
-    global x
-    global t
-    x = 650
-    t = 90    
-    
-myfunc()
-
-print(x)
-print(t)
-
-
-#------------------------------------------------------------------------------
-# The Nonlocal keyword is used to work with variables inside nested functions 
-# If you use the nonlocal keyword, the variable will belong to the outer function
-
-def myfunc1():
-    x = "Jane"
-    def myfunc2():
-        nonlocal x 
-        x = "hello"
-    myfunc2()
-    return x
-
-print(myfunc1())
-
-#------------------------------------------------------------------------------
-# What is a Module?
-
-# Consider a module to be the same as a code library
-# A file containing a set of functions you want to include in your application 
-import mymodule
-import carsname
-
-# mymodule.greeting("Metehan")
-# x = mymodule.calculator(100, 11)
+# myfunc()
 # print(x)
 
-# carsname.cars()
+# #------------------------------------------------------------------------------
+# x = 1000
 
-#------------------------------------------------------------------------------
-#  When using a function from a module, use the syntax : modulu_name.function_name
+# def myfunc():
+#     x = 800
+#     print(x)
+    
+# myfunc()
+# print(x)
 
-a = mymodule.person1["age"]
-print(a)
-print(mymodule.person1["name"])
+# #------------------------------------------------------------------------------
+# def myfunc():
+#     global x 
+#     x = 50
+    
+# myfunc()
+# print(x)
 
-#------------------------------------------------------------------------------
-import mymodule as mx
-a = mx.person1["age"]
-print(a)
-print(mx.person1["name"])
-print(mx.person1["country"])
+# #------------------------------------------------------------------------------
+# # Also, use the global keyword if you want to make a change to a global variable inside a function 
+# # To change the value of a global variable inside a functioni refer to the variable by using the global keyword
 
-#------------------------------------------------------------------------------
-# There are several built-in modules in Python, which you can import whenever you like:
+# x = 9500
+# t = 450
 
-# import and use the platform module 
+# def myfunc():
+#     global x
+#     global t
+#     x = 650
+#     t = 90    
+    
+# myfunc()
 
-import platform
+# print(x)
+# print(t)
 
-x = platform.system()
-print(x)
 
-#------------------------------------------------------------------------------
-# There is a built-in function to list all the function names (or variable names) in a module. 
-# The dir() function
+# #------------------------------------------------------------------------------
+# # The Nonlocal keyword is used to work with variables inside nested functions 
+# # If you use the nonlocal keyword, the variable will belong to the outer function
 
-x = dir(platform)
-print(x)
+# def myfunc1():
+#     x = "Jane"
+#     def myfunc2():
+#         nonlocal x 
+#         x = "hello"
+#     myfunc2()
+#     return x
 
-print(platform.sys)
-print(platform.release())
+# print(myfunc1())
 
-print(dir(mymodule))
-print(dir(carsname))
+# #------------------------------------------------------------------------------
+# # What is a Module?
 
-#------------------------------------------------------------------------------
-# The dir() function can be used on all modules, also the ones create yourself 
+# # Consider a module to be the same as a code library
+# # A file containing a set of functions you want to include in your application 
+# import mymodule
+# import carsname
 
-#------------------------------------------------------------------------------
+# # mymodule.greeting("Metehan")
+# # x = mymodule.calculator(100, 11)
+# # print(x)
 
-# You can choose to import only parts from a module, by using the from keyword
-# The module named mymodule has one function one dictionary
+# # carsname.cars()
 
-# Import only the person1 dictionary from the module 
-# from mymodule import greeting
+# #------------------------------------------------------------------------------
+# #  When using a function from a module, use the syntax : modulu_name.function_name
 
-# print(person1["age"])
-# print(person1["name"])
+# a = mymodule.person1["age"]
+# print(a)
+# print(mymodule.person1["name"])
+
+# #------------------------------------------------------------------------------
+# import mymodule as mx
+# a = mx.person1["age"]
+# print(a)
+# print(mx.person1["name"])
+# print(mx.person1["country"])
+
+# #------------------------------------------------------------------------------
+# # There are several built-in modules in Python, which you can import whenever you like:
+
+# # import and use the platform module 
+
+# import platform
+
+# x = platform.system()
+# print(x)
+
+# #------------------------------------------------------------------------------
+# # There is a built-in function to list all the function names (or variable names) in a module. 
+# # The dir() function
+
+# x = dir(platform)
+# print(x)
+
+# print(platform.sys)
+# print(platform.release())
+
 # print(dir(mymodule))
+# print(dir(carsname))
 
-# print(greeting("MetehanGENCER"))
+# #------------------------------------------------------------------------------
+# # The dir() function can be used on all modules, also the ones create yourself 
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
+
+# # You can choose to import only parts from a module, by using the from keyword
+# # The module named mymodule has one function one dictionary
+
+# # Import only the person1 dictionary from the module 
+# # from mymodule import greeting
+
+# # print(person1["age"])
+# # print(person1["name"])
+# # print(dir(mymodule))
+
+# # print(greeting("MetehanGENCER"))
+
+# #------------------------------------------------------------------------------
+# # import datetime
+
+# # x = datetime.datetime.now()
+
+# # print(x.year)
+# # print(x.strftime("%A"))
+
+# # x = datetime.datetime(2020, 5, 17)
+# # print(x)
+
 # import datetime
 
-# x = datetime.datetime.now()
+# x = datetime.datetime(2018, 10, 10)
 
-# print(x.year)
-# print(x.strftime("%A"))
+# print(x.strftime("%V"))
 
-# x = datetime.datetime(2020, 5, 17)
-# print(x)
-
-import datetime
-
-x = datetime.datetime(2018, 10, 10)
-
-print(x.strftime("%V"))
-
-#------------------------------------------------------------------------------
-x = min(5,10,25)
-y = max(5, 10, 25)
-
-print(x)
-print(y)
-
-x = abs(-7.25)
-print(x)
-
-#------------------------------------------------------------------------------
-x = pow(4, 3)
-print(x)
-
-#------------------------------------------------------------------------------
-# import math
-
-# x = math.sqrt(64)
-# print(x)
-# print(dir(math))
-
-#------------------------------------------------------------------------------
-# import math
-
-# x = math.ceil(1.4)
-# y = math.floor(1.4)
+# #------------------------------------------------------------------------------
+# x = min(5,10,25)
+# y = max(5, 10, 25)
 
 # print(x)
 # print(y)
 
-#------------------------------------------------------------------------------
-import math
+# x = abs(-7.25)
+# print(x)
 
-x = math.pi
+# #------------------------------------------------------------------------------
+# x = pow(4, 3)
+# print(x)
 
-print(x)
-print(math.pi)
+# #------------------------------------------------------------------------------
+# # import math
 
-#------------------------------------------------------------------------------
-#------------------------------------------------------------------------------
+# # x = math.sqrt(64)
+# # print(x)
+# # print(dir(math))
 
-# Python JSON
+# #------------------------------------------------------------------------------
+# # import math
 
-# JSON is a syntax for storing and exchanging data
-# JSON is text, written with JavaScript object notation
+# # x = math.ceil(1.4)
+# # y = math.floor(1.4)
 
-# Python has a built-in package called json, which can be used to work with JSON data
+# # print(x)
+# # print(y)
+
+# #------------------------------------------------------------------------------
+# import math
+
+# x = math.pi
+
+# print(x)
+# print(math.pi)
+
+# #------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
+
+# # Python JSON
+
+# # JSON is a syntax for storing and exchanging data
+# # JSON is text, written with JavaScript object notation
+
+# # Python has a built-in package called json, which can be used to work with JSON data
 
   
-# NOTE: The result will be a Python Dictionary
+# # NOTE: The result will be a Python Dictionary
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-# Convert from JSON to Python 
+# # Convert from JSON to Python 
 
-import json 
-
-# some JSON:
-x = '{"name": "Mete", "age": 30, "city": "New York"}'
-
-# parse x:
-y = json.loads(x)
-
-# the result a Python Dictionary 
-print(y["age"])
-print(y["name"])
-print(y["city"])
-
-#------------------------------------------------------------------------------
-# Convert from Python to JSON
-# If you have a Python object, you can convert it into a JSON string by using the json.dumps() methos
-
-import json 
-
-# a Python object (dict)
-
-x = {
-     "name": "Mete",
-     "age": 100,
-     "city": "New York"
-}
-
-# convert into JSON 
-y = json.dumps(x)
-
-# the result is a JSON string
-print(y)
-
-
-#------------------------------------------------------------------------------
-
-# # Convert from Python to JSON using with dumps() method
 # import json 
 
-# print(json.dumps({"name": "Mete", "age": 30}))
-# print(json.dumps(["apple", "banana"]))
-# print(json.dumps(("apple", "banana")))
-# print(json.dumps("hello"))
-# print(json.dumps(42))
-# print(json.dumps(31.76))
-# print(json.dumps(True))
-# print(json.dumps(False))
-# print(json.dumps(None))
+# # some JSON:
+# x = '{"name": "Mete", "age": 30, "city": "New York"}'
 
-# Convert a Python object containing all the legal data types
+# # parse x:
+# y = json.loads(x)
 
-import json
+# # the result a Python Dictionary 
+# print(y["age"])
+# print(y["name"])
+# print(y["city"])
 
-# Format The result
+# #------------------------------------------------------------------------------
+# # Convert from Python to JSON
+# # If you have a Python object, you can convert it into a JSON string by using the json.dumps() methos
 
-x = {
-    "name": "Mete",
-    "age": 100,
-    "married": True,
-    "divorced": False,
-    "children": ("Ann", "Billy"),
-    "pets": None,
-    "cars": [
-        {"model": "BMW 230", "mpg": 27.5},
-        {"model": "Ford Edge", "mpg": 24.1}
-    ]    
-}
+# import json 
 
-# use . and a space to separate objects, and a space, a = and a space to 
-# separate keys from their values  
+# # a Python object (dict)
 
-print(json.dumps(x, indent = 4, separators=(". ", " = ")))
+# x = {
+#      "name": "Mete",
+#      "age": 100,
+#      "city": "New York"
+# }
 
-#------------------------------------------------------------------------------
-# The json.dumps() method has parameter to order the keys in the result
+# # convert into JSON 
+# y = json.dumps(x)
 
-import json
+# # the result is a JSON string
+# print(y)
 
-# Format The result
 
-x = {
-    "name": "Mete",
-    "age": 100,
-    "married": True,
-    "divorced": False,
-    "children": ("Ann", "Billy"),
-    "pets": None,
-    "cars": [
-        {"model": "BMW 230", "mpg": 27.5},
-        {"model": "Ford Edge", "mpg": 24.1}
-    ]    
-}
+# #------------------------------------------------------------------------------
 
-# sort the result alphabetically by keys
+# # # Convert from Python to JSON using with dumps() method
+# # import json 
 
-print("-----------------------------------------------------------------------")
-print(json.dumps(x, indent = 4, sort_keys= True))
+# # print(json.dumps({"name": "Mete", "age": 30}))
+# # print(json.dumps(["apple", "banana"]))
+# # print(json.dumps(("apple", "banana")))
+# # print(json.dumps("hello"))
+# # print(json.dumps(42))
+# # print(json.dumps(31.76))
+# # print(json.dumps(True))
+# # print(json.dumps(False))
+# # print(json.dumps(None))
 
-#---------------------------------------------------------------------------------------------
+# # Convert a Python object containing all the legal data types
 
-# A RegEx, or Regular Expression, is a sequence of characters that forms a search pattern.
-# RegEx can be used to check if a string contains the specified search pattern
+# import json
 
-# Python has a built-in package called re, which can used to work with Regular Expressions
+# # Format The result
 
-# import the re module 
+# x = {
+#     "name": "Mete",
+#     "age": 100,
+#     "married": True,
+#     "divorced": False,
+#     "children": ("Ann", "Billy"),
+#     "pets": None,
+#     "cars": [
+#         {"model": "BMW 230", "mpg": 27.5},
+#         {"model": "Ford Edge", "mpg": 24.1}
+#     ]    
+# }
 
-import re
+# # use . and a space to separate objects, and a space, a = and a space to 
+# # separate keys from their values  
+
+# print(json.dumps(x, indent = 4, separators=(". ", " = ")))
+
+# #------------------------------------------------------------------------------
+# # The json.dumps() method has parameter to order the keys in the result
+
+# import json
+
+# # Format The result
+
+# x = {
+#     "name": "Mete",
+#     "age": 100,
+#     "married": True,
+#     "divorced": False,
+#     "children": ("Ann", "Billy"),
+#     "pets": None,
+#     "cars": [
+#         {"model": "BMW 230", "mpg": 27.5},
+#         {"model": "Ford Edge", "mpg": 24.1}
+#     ]    
+# }
+
+# # sort the result alphabetically by keys
+
+# print("-----------------------------------------------------------------------")
+# print(json.dumps(x, indent = 4, sort_keys= True))
+
+# #---------------------------------------------------------------------------------------------
+
+# # A RegEx, or Regular Expression, is a sequence of characters that forms a search pattern.
+# # RegEx can be used to check if a string contains the specified search pattern
+
+# # Python has a built-in package called re, which can used to work with Regular Expressions
+
+# # import the re module 
+
+# import re
  
-# When you have imported the re modulei you can start using regular expression 
-# Search the string to see if it starts with "The" and ends with "Spain"
+# # When you have imported the re modulei you can start using regular expression 
+# # Search the string to see if it starts with "The" and ends with "Spain"
 
-# Check if the string starts with "The" and ends with "Spain"
+# # Check if the string starts with "The" and ends with "Spain"
 
-txt = "The rain in Spain"
+# txt = "The rain in Spain"
 
-x = re.search("^The.*Spain$", txt)
+# x = re.search("^The.*Spain$", txt)
 
-if x:
-    print("Yes, WE have a match")
-else:
-    print("No match")
+# if x:
+#     print("Yes, WE have a match")
+# else:
+#     print("No match")
 
-#---------------------------------------------------------------------------------------------
-# Metacharacters are characters with a special meaning 
+# #---------------------------------------------------------------------------------------------
+# # Metacharacters are characters with a special meaning 
 
-import re 
+# import re 
 
-txt = "The rain in Spain"
+# txt = "The rain in Spain"
 
-# Find all lower case characters alphabetically between "a" and "m"
+# # Find all lower case characters alphabetically between "a" and "m"
 
-x = re.findall("[a-m]", txt)
-print(x)
+# x = re.findall("[a-m]", txt)
+# print(x)
 
-#---------------------------------------------------------------------------------------------
-import re 
-string = "That will be 0059 dollars"
+# #---------------------------------------------------------------------------------------------
+# import re 
+# string = "That will be 0059 dollars"
 
-# Find all digit characters
+# # Find all digit characters
 
-x = re.findall("\d", string)
-print(x)
+# x = re.findall("\d", string)
+# print(x)
 
-#---------------------------------------------------------------------------------------------
-import re
+# #---------------------------------------------------------------------------------------------
+# import re
 
-string = "hello planet"
+# string = "hello planet"
 
-# Search for a sequence that starts with "he", followed by two (any) characters, and an "o"
+# # Search for a sequence that starts with "he", followed by two (any) characters, and an "o"
 
-x = re.findall("he..o", string)
-print(x)
+# x = re.findall("he..o", string)
+# print(x)
 
-#---------------------------------------------------------------------------------------------
-import re 
-string = "helldo planet"
+# #---------------------------------------------------------------------------------------------
+# import re 
+# string = "helldo planet"
 
-# Check if the string starts with 'hello'
-x = re.findall("^hello", string)
+# # Check if the string starts with 'hello'
+# x = re.findall("^hello", string)
 
-if x:
-    print("Yes, the string starts with hello")
-else:
-    print("no match")
+# if x:
+#     print("Yes, the string starts with hello")
+# else:
+#     print("no match")
 
-#---------------------------------------------------------------------------------------------
-import re
+# #---------------------------------------------------------------------------------------------
+# import re
 
-string = "hello planet"
+# string = "hello planet"
 
-# Check if the string ends with 'planet'
+# # Check if the string ends with 'planet'
 
-x = re.findall("planet$", string)
-if x:
-    print("yes, the stirng ends with planet")
-else:
-    print("no match")
+# x = re.findall("planet$", string)
+# if x:
+#     print("yes, the stirng ends with planet")
+# else:
+#     print("no match")
 
-#---------------------------------------------------------------------------------------------
+# #---------------------------------------------------------------------------------------------
 
-import re
-string = "hello planet"
+# import re
+# string = "hello planet"
 
-# Search for a sequence that starts with "he", followed by 0 or more (any) characters, and an "o"
+# # Search for a sequence that starts with "he", followed by 0 or more (any) characters, and an "o"
 
-x = re.findall("he.*o", string)
-print(x)
+# x = re.findall("he.*o", string)
+# print(x)
 
-if x: 
-    print("Yes")
-else:
-    print("no")
+# if x: 
+#     print("Yes")
+# else:
+#     print("no")
 
-#---------------------------------------------------------------------------------------------
-import re 
+# #---------------------------------------------------------------------------------------------
+# import re 
 
-string = "hello planet"
+# string = "hello planet"
 
-# Search for a sequence that starts with "he", followed by 1 or more (any) characters, and an "o"
+# # Search for a sequence that starts with "he", followed by 1 or more (any) characters, and an "o"
 
-x = re.findall("he.+o", string)
-print(x)
+# x = re.findall("he.+o", string)
+# print(x)
 
-#---------------------------------------------------------------------------------------------
-import re 
+# #---------------------------------------------------------------------------------------------
+# import re 
 
-string = "hello planet"
+# string = "hello planet"
 
-# Search for a sequence that starts with "he", followed by 0 or 1 (any), characters, and an "o"
+# # Search for a sequence that starts with "he", followed by 0 or 1 (any), characters, and an "o"
 
-x = re.findall("he.?o", string)
+# x = re.findall("he.?o", string)
 
-print(x)
+# print(x)
 
-# This time we got no match, because there were not zreo, not one, but two characters between "he" and the "o"
+# # This time we got no match, because there were not zreo, not one, but two characters between "he" and the "o"
 
-#---------------------------------------------------------------------------------------------
+# #---------------------------------------------------------------------------------------------
 
-import re 
-string = "hello planet"
+# import re 
+# string = "hello planet"
 
-# search for a sequence that starts with "he", followed exactly 2 (any) charactersi and an "o"
+# # search for a sequence that starts with "he", followed exactly 2 (any) charactersi and an "o"
 
-x = re.findall("he.{2}o", string)
-print(x)
+# x = re.findall("he.{2}o", string)
+# print(x)
 
-#---------------------------------------------------------------------------------------------
+# #---------------------------------------------------------------------------------------------
 
-import re
+# import re
 
-string = "The rain in Spain falls  stays mainly in the plain!"
+# string = "The rain in Spain falls  stays mainly in the plain!"
 
-# Check if the string contains either "falls" or "stays"
+# # Check if the string contains either "falls" or "stays"
 
-x = re.findall("falls|stays", string)
+# x = re.findall("falls|stays", string)
 
-print(x)
+# print(x)
 
-if x:
-    print("Yes, there is at least one match !")
-else:
-    print("no match")
+# if x:
+#     print("Yes, there is at least one match !")
+# else:
+#     print("no match")
 
-#---------------------------------------------------------------------------------------------
-import re  
-string = "dgfda rain in Spain"
+# #---------------------------------------------------------------------------------------------
+# import re  
+# string = "dgfda rain in Spain"
 
-# Check if the string starts with "The"
+# # Check if the string starts with "The"
 
-x = re.findall("\Adgf", string)
+# x = re.findall("\Adgf", string)
 
-print(x)
+# print(x)
 
-if x: 
-    print("Yes, there is a match")
-else:
-    print("no match")
+# if x: 
+#     print("Yes, there is a match")
+# else:
+#     print("no match")
 
-#---------------------------------------------------------------------------------------------
-import re 
-string = "The bain in Spain"
+# #---------------------------------------------------------------------------------------------
+# import re 
+# string = "The bain in Spain"
 
-# Check if "ain" is present at the beggining or a EORD
+# # Check if "ain" is present at the beggining or a EORD
 
-x = re.findall(r"ain\b"	, string)
+# x = re.findall(r"ain\b"	, string)
 
-print(x)
+# print(x)
 
-if x:
-    print("Yes, there is at least one match")
-else:
-    print("no match")
+# if x:
+#     print("Yes, there is at least one match")
+# else:
+#     print("no match")
 
-#---------------------------------------------------------------------------------------------
-import re 
+# #---------------------------------------------------------------------------------------------
+# import re 
 
-string = "The  rain  in  Spain"
+# string = "The  rain  in  Spain"
 
-# Check if the string contains any digits (numbers from 0-9)
+# # Check if the string contains any digits (numbers from 0-9)
 
-x = re.findall("\D", string)
+# x = re.findall("\D", string)
 
-print(x)
+# print(x)
 
-if x:
-    print("Yes, there is at least one match")
-else:
-    print("no match")
+# if x:
+#     print("Yes, there is at least one match")
+# else:
+#     print("no match")
 
-#---------------------------------------------------------------------------------------------
-import re
+# #---------------------------------------------------------------------------------------------
+# import re
 
-string = "The rain in Spain"
+# string = "The rain in Spain"
 
-# Return a match at every white-space scaracters
+# # Return a match at every white-space scaracters
 
-x = re.findall("\S", string)
+# x = re.findall("\S", string)
 
-print(x)
+# print(x)
 
-if x: 
-    print("Yes there is at least one match")
-else:
-    print("no match")
+# if x: 
+#     print("Yes there is at least one match")
+# else:
+#     print("no match")
 
-#---------------------------------------------------------------------------------------------
-import re 
-string = "The rain in Spain"
+# #---------------------------------------------------------------------------------------------
+# import re 
+# string = "The rain in Spain"
 
-# Return a match at every eord character (characters from a to Z, digits from 0-9, and underscore _ character)
+# # Return a match at every eord character (characters from a to Z, digits from 0-9, and underscore _ character)
 
-x = re.findall("Spain\Z", string)
+# x = re.findall("Spain\Z", string)
 
-print(x)
+# print(x)
 
-if x: 
-    print("Yes, there is at least one match")
-else:
-    print("no match")
+# if x: 
+#     print("Yes, there is at least one match")
+# else:
+#     print("no match")
 
-#---------------------------------------------------------------------------------------------
+# #---------------------------------------------------------------------------------------------
 
-import re
+# import re
 
-string = "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyayyyy"
+# string = "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyayyyy"
 
-# Check if the string has any a, r, or n characters
+# # Check if the string has any a, r, or n characters
 
-x = re.findall("[arn]", string)
+# x = re.findall("[arn]", string)
 
-print(x)
+# print(x)
 
-if x:
-    print("Yesi theere is at least one match")
-else:
-    print("No match")
+# if x:
+#     print("Yesi theere is at least one match")
+# else:
+#     print("No match")
 
-#---------------------------------------------------------------------------------------------
-import re
+# #---------------------------------------------------------------------------------------------
+# import re
 
-string = "The rain in Spain"
+# string = "The rain in Spain"
 
-# Check if the string has any characters between a and n
+# # Check if the string has any characters between a and n
 
-x = re.findall("[a-n]", string)
+# x = re.findall("[a-n]", string)
 
-print(x)
+# print(x)
 
-if x:
-    print("yes, there is at least one match")
-else:
-    print("no match")
+# if x:
+#     print("yes, there is at least one match")
+# else:
+#     print("no match")
 
-#---------------------------------------------------------------------------------------------
-import re
+# #---------------------------------------------------------------------------------------------
+# import re
 
-string = "8"
+# string = "8"
 
-# Check if the string has any characters from a to z lower case, and A to Z upper case
-x = re.findall("[a-zA-Z]", string)
+# # Check if the string has any characters from a to z lower case, and A to Z upper case
+# x = re.findall("[a-zA-Z]", string)
 
-print(x)
+# print(x)
 
-if x:
-    print("yes, there is at least one match")
-else:
-    print("no match")
+# if x:
+#     print("yes, there is at least one match")
+# else:
+#     print("no match")
 
-#---------------------------------------------------------------------------------------------
-import re 
+# #---------------------------------------------------------------------------------------------
+# import re 
 
-string = "8 times before+ 11:45 AM"
+# string = "8 times before+ 11:45 AM"
 
-# Chack if the string has any + characters
+# # Chack if the string has any + characters
 
-x = re.findall("[+]", string)
+# x = re.findall("[+]", string)
 
-print(x)
+# print(x)
 
-if x:
-    print("yes, there is at least one match")
-else:
-    print("no match")
+# if x:
+#     print("yes, there is at least one match")
+# else:
+#     print("no match")
 
-#---------------------------------------------------------------------------------------------
-# The findall() function returns a list containing all matches 
+# #---------------------------------------------------------------------------------------------
+# # The findall() function returns a list containing all matches 
 
-import re
+# import re
 
-# Return a list containig every occurrence of "ai"
-# The list contains the matches in the order they are found
-# If no matches are found, an empty list is returned 
-string = "The rain in Spain"
+# # Return a list containig every occurrence of "ai"
+# # The list contains the matches in the order they are found
+# # If no matches are found, an empty list is returned 
+# string = "The rain in Spain"
 
-x = re.findall("ai", string)
+# x = re.findall("ai", string)
 
-print(x)
+# print(x)
 
-# Return an empty list if no match is found
+# # Return an empty list if no match is found
 
-import re
+# import re
 
-string = "The rain in Spain"
+# string = "The rain in Spain"
 
-x = re.findall("Portugal", string)
+# x = re.findall("Portugal", string)
 
-print(x)
+# print(x)
 
-if x:
-    print("yes, there is at least one match")
-else:
-    print("No match ")
+# if x:
+#     print("yes, there is at least one match")
+# else:
+#     print("No match ")
 
-#---------------------------------------------------------------------------------------------
-# The search() function
-# The search() function searches the string fo a match, and returns a Match object if there is a match
-# If there is more that one match, only the first occurrence of the match will returned 
+# #---------------------------------------------------------------------------------------------
+# # The search() function
+# # The search() function searches the string fo a match, and returns a Match object if there is a match
+# # If there is more that one match, only the first occurrence of the match will returned 
 
-# Search for the first white-space characters in the string
+# # Search for the first white-space characters in the string
 
-import re
+# import re
 
-string = "Therain in Spain"
+# string = "Therain in Spain"
 
-x = re.search("\s", string)
+# x = re.search("\s", string)
 
-print("The first white-space characters is located in position:", x.start())
+# print("The first white-space characters is located in position:", x.start())
 
-# if no matches are found, the value none is returned 
+# # if no matches are found, the value none is returned 
 
-# Make a search that returns no match
-import re
+# # Make a search that returns no match
+# import re
 
-string = "The rain in Spain"
+# string = "The rain in Spain"
 
-x = re.search("Portugal", string)
+# x = re.search("Portugal", string)
 
-print(x)
+# print(x)
 
-#--------------------------------------------------------------------------------------
-# The split() function returns a list where the strin has been split at each öatch
-# Split at each white-space character 
+# #--------------------------------------------------------------------------------------
+# # The split() function returns a list where the strin has been split at each öatch
+# # Split at each white-space character 
 
-import re
+# import re
 
-string = "The rain in Spain"
-txt = "MEtehan GEncer is am Embedded System Engineer"
-x = re.split("\s", string)
-y = re.split("\s", txt)
-print(x)
-print(y)
+# string = "The rain in Spain"
+# txt = "MEtehan GEncer is am Embedded System Engineer"
+# x = re.split("\s", string)
+# y = re.split("\s", txt)
+# print(x)
+# print(y)
 
-#---------------------------------------------------------------------------------------------
-# You can control the number of occurrence by specifying the maxsplit parameter 
-# Split the string only at the first occurrence 
+# #---------------------------------------------------------------------------------------------
+# # You can control the number of occurrence by specifying the maxsplit parameter 
+# # Split the string only at the first occurrence 
 
-import re
+# import re
 
-string = "The rain in Spain"
+# string = "The rain in Spain"
 
-x = re.split("\s", string, 3)
-print(x)
+# x = re.split("\s", string, 3)
+# print(x)
+
+# #------------------------------------------------------------------------------
+# # the Sub() Function 
+
+# # The sub() function repalces the matches eith the taxt of your chooice 
+# # Replace every white-space character with the number 9
+
+# import re
+
+# message = "The rain in Spain"
+
+# x = re.sub("\s", "->>", message)
+
+# print(x)
+
+# # You can control the number of replacements by specifying the count paremeter 
+# # Replace the first two occurrences
+
+# import re 
+
+# string = "The rain in Spain"
+
+# x = re.sub("\s", "9", string, 2)
+# print(x)
+
+# #------------------------------------------------------------------------------
+# # The match Object
+# # A match object is an object containing information about the search and result 
+# # NOTE: If three is no match, the value None will be returned, instead of match object
+
+# # Do a search that will return a Match Object
+
+# import re
+
+# string = "The rain in Spain"
+
+# a = re.search("ai", string)
+# print(a)    # This will print an object
+
+# # The match object has properties and methods used to retrieve information about the search, and the result
+
+# # .span() returns a tuple containing the start-, and end position of the match
+# # .string returns the string passed into the function 
+# # .group() returns the part of the string where there was a match
+
+# # Print the position (start- and end-position) of the first match occurrence 
+# # The regular ecpression looks for any words that start with an uppercase "S"
+
+# import re
+# string = " hello planet"
+
+# # Search for a sequence that starts with "he", followed by two (any) characters, and an "o"
+
+# x = re.findall("he..o", string)
+# print(x)
+
+# # Print the string passed into the function 
+
+# #-----------------------------------------------------------------------------
+# import re
+
+# # Search for an upper case "S" character in the beginning of a word, and print its position
+# string = "The rain in Spain"
+# x = re.search(r"\bS\w+", string)
+
+# print(x.span())
+
+# #-----------------------------------------------------------------------------
+# import re 
+
+# # The string property returns the search string 
+
+# string = "The rain in Spain"
+
+# x = re.search(r"\bS\w+", string)
+# print(x.string)
+
+# #-----------------------------------------------------------------------------
+# # Print the part og the string where there was a match
+# # The regular expression look for any words that with an upper case "S"
+
+# import re 
+
+# # Search for an upper case "S" characer in the beggining of the word, and print the word
+# string = "khe rain in Tpain"
+
+# x = re.search(r"\bT\w+", string)
+# print(x.group())
+
+#-----------------------------------------------------------------------------
+# What is Package?
+
+# A package contains all the files you need for a module 
+# Modules are Python code libraries you can include in your project
+# Once a Package is installed, it is ready to use
+# Import the "camelcase" package into ypur project
+
+# import camelcase
+# c = camelcase.CamelCase()
+# txt = "hello world"
+# print(c.hump(txt))
+# print("metehan ")
+
+#-----------------------------------------------------------------------------
+# The try block lets you test a block of code for errors
+# the except block lets you handle the error 
+# The else clock lets you execute code when there is no error 
+# The finally block lets you execute code, regardless of the result of the try- and except blocks
+
+# The try block will generate an error, because x is not defined
+
+# NOTE: Since the try block raises an error, the exception blcok will be executed
+# Without the try block, the program will crash and raise an error:
+    
+# try:
+#     print(x)
+# except:
+#     print("An exception occured")
+
+# This will raise an exceptioni because x is not defined 
+
+# print(x)
+
+# try:
+#     print("Hello")
+# except NameError:
+#     print("Variable x is not defined")
+# else:
+#     print("Nothing went wrong")
+
+# try:
+#   print(x)
+# except NameError:
+#   print("Variable x is not defined")
+# except:
+#   print("Something else went wrong")
 
 #------------------------------------------------------------------------------
-# the Sub() Function 
+# Finally block, if specified, will be executed regardless if the try block raises an error or not 
+# This can be useful to close object and clean up recources 
 
-# The sub() function repalces the matches eith the taxt of your chooice 
-# Replace every white-space character with the number 9
+# try:
+#     print(x)
+# except:
+#     print("Something went wronh")
+# finally:
+#     print("The 'try except' is finished")
 
-import re
-
-message = "The rain in Spain"
-
-x = re.sub("\s", "->>", message)
-
-print(x)
-
-# You can control the number of replacements by specifying the count paremeter 
-# Replace the first two occurrences
-
-import re 
-
-string = "The rain in Spain"
-
-x = re.sub("\s", "9", string, 2)
-print(x)
+# # Try to open and write to a file that is no writable
+# The try block will raise an error when trying to write to a read-only file 
+# The Program can continue, without leaving the file object open  
+try:
+    f = open("demolife.txt")
+    try:
+        f.write("Lorum Ipsum")
+    except:
+        print("Something went wrong when writing to the file")
+    finally:
+        f.close()
+except:
+    print("Something went wrong when opening the file")
 
 #------------------------------------------------------------------------------
-# The match Object
-# A match object is an object containing information about the search and result 
-# NOTE: If three is no match, the value None will be returned, instead of match object
+# As a python developer you can choose to throw an exception is a condition occurs
+# To throw (or raise) an exception, use the raise keyword
+# Raise an error ans stop the program is x is lower than 0
 
-# Do a search that will return a Match Object
+# x = -1
 
-import re
+# if x < 0:
+#    raise Exception("Sorry, no numbers below zero")
 
-string = "The rain in Spain"
+# The raise keyword is used to raise an exception 
+# You can define ehat kind of error to raise, and the text to print to the user
 
-a = re.search("ai", string)
-print(a)    # This will print an object
+# Raise a TypeError if x is not an integer
 
-# The match object has properties and methods used to retrieve information about the search, and the result
+x = 10
 
-# .span() returns a tuple containing the start-, and end position of the match
-# .string returns the string passed into the function 
-# .group() returns the part of the string where there was a match
+if not type(x) is int:
+    raise TypeError("Only integers are allowed")
+else:
+    print(x)
 
-# Print the position (start- and end-position) of the first match occurrence 
-# The regular ecpression looks for any words that start with an uppercase "S"
+y = "10"
 
-import re
-string = " hello planet"
+if not type(y) is str:
+    raise TypeError("Only strings are allowed")
+    
+mete = 100
 
-# Search for a sequence that starts with "he", followed by two (any) characters, and an "o"
+if not type(mete) is int: 
+    raise TypeError("Only integers are allowed")
+else:
+    print("Everything is OK")
+    print(mete)
+#------------------------------------------------------------------------------
 
-x = re.findall("he..o", string)
-print(x)
+# username = input("Enter username: ")
+# print("Username is: " + username)
 
-# Print the string passed into the function 
+# username = input("Enter username: ")
+# print("USer name is: " + username)
+
+#- Python stops executing when it comes to the input() function, and continues when the user has given some input
+price = 15
+txt = f"The price is {price} dollars"
+print(txt)
+
+# Placeholder and Modifiers
+# {} is a placeholder
+
+# Add a placeholder for the price variable 
+price = 100
+txt = f"The price is {price} dollars"
+print(txt)
+
+#------------------------------------------------------------------------------
+price = 59.1
+txt = f"The price is {price:.3f} dollars"
+print(txt)
+
+
+#------------------------------------------------------------------------------
+txt = f"The price is {95:.2f} dollars"
+print(txt)
+
+message_is = f"The new price is {100:.2f} Turkish liras"
+print(message_is)
+
+txt = f"the price is {20 * 10} dollars"
+print(txt)
+
+price = 59
+tax = 0.25
+
+txt = f"The price is {price + (price * tax)} dellars"
+print(txt)
+
+price = 100 
+txt = f"It is very {'Expensive' if price > 50 else 'Cheap'}"
+print(txt)
+
+price = 100
+txt = f"it is very {'EXPENSIVE' if price > 100 else 'CHEAP'}"
+
+#------------------------------------------------------------------------------
+fruits = "apples"
+txt = f"I love {fruits.upper()}"
+print(txt)
+
+mete = "banana and apple"
+txt = f"I love {mete.upper()}"
+print(txt)
+
+metehan = "I LOVE APPLE AND BANANA"
+txt = f"I love {metehan.lower()}"
+print(txt)
 
 #-----------------------------------------------------------------------------
-import re
+def myconverter(x):
+    return x * 0.3048
 
-# Search for an upper case "S" character in the beginning of a word, and print its position
-string = "The rain in Spain"
-x = re.search(r"\bS\w+", string)
+txt = f"The plane is flying at a {myconverter(30000)} meter altitude"
+print(txt)
 
-print(x.span())
+#------------------------------------------------------------------------------
+price = 59000
+txt = f"The price is {price:,} dollars"
+print(txt)
+
+#------------------------------------------------------------------------------
+# To demonstrate, we insert the number 8 to set the available space for the value to 8 characters
+
+# use "<" to left-align the value
+
+txt = f"We have {49:^8} chickens."
+print(txt)
+
+
+txt = f"The temperature is {-5:=8} degrees celsius."
+
+print(txt)
+txt = f"The temperature is between {-3:+} and {7:+} degrees celsius."
+
+print(txt)
+
+txt = f"The temperature is between {-3:-} and {7:-} degrees celsius."
+
+print(txt)
+txt = f"The temperature is between {-3: } and {7: } degrees celsius."
+
+print(txt)
+
+txt = f"The universe is {13800000000:,} years old."
+
+print(txt)
+
+txt = f"The universe is {13800000000:_} years old."
+
+print(txt)
+
+#------------------------------------------------------------------------------
+# Use "b" to convert the number ,nto binary format
+txt = f"The binary version of 1 is {3:b}"
+print(txt)
+
+#------------------------------------------------------------------------------
+txt = f"We have {5:E} chickens"
+print(txt)
+
+txt = f"The price is {45:.2f} dollars."
+print(txt)
+
+txt = f"The price is {45:f} dollars."
+print(txt)
+
+#------------------------------------------------------------------------------
+
+#Use "F" to convert a number into a fixed point number, but display inf and nan as INF and NAN:
+
+x = float('inf')
+
+txt = f"The price is {x:F} dollars."
+print(txt)
+
+#same example, but with a lower case f:
+
+txt = f"The price is {x:f} dollars."
+print(txt)
+
+#Use "o" to convert the number into octal format:
+
+txt = f"The octal version of 10 is {10:o}"
+
+print(txt)
+
+txt = f"The Hexadecimal version of 255 is {255:X}"
+
+print(txt)
+
+txt = f"You scored {0.25:%}"
+print(txt)
+
+#Or, without any decimals:
+
+txt = f"You scored {0.25:.0%}"
+print(txt)
 
 #-----------------------------------------------------------------------------
-import re 
+price = 15
 
-# The string property returns the search string 
-
-string = "The rain in Spain"
-
-x = re.search(r"\bS\w+", string)
-print(x.string)
+txt = "The price is {:.2f} dollars"
+print(txt.format(price))
 
 #-----------------------------------------------------------------------------
-# Print the part og the string where there was a match
-# The regular expression look for any words that with an upper case "S"
+quantity = 3
+itemno = 564
+price = 49
 
-import re 
+myorder = "I want {0} pices of item number {1} for {2:.2f} dollars"
+print(myorder.format(quantity, itemno, price))
 
-# Search for an upper case "S" characer in the beggining of the word, and print the word
-string = "khe rain in Tpain"
+#-----------------------------------------------------------------------------
+age = 36
+name = "Mete"
+txt = "His name is {1}. {1} is {0} years old"
+print(txt.format(age, name))
+#-----------------------------------------------------------------------------
 
-x = re.search(r"\bT\w+", string)
-print(x.group())
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+myorder = "I have a {carname}, it is a {model}"
+print(myorder.format(carname = "Ford", model = "Mustang"))
 
 
 
@@ -5599,6 +5860,70 @@ print(x.group())
 
 
   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
