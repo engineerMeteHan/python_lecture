@@ -24,9 +24,9 @@ previous_crash =
 window/statusbar = True
 interface_language = en
 custom_cursor_blinking = 1060
-prev_high_dpi_custom_scale_factors = 1.0
+prev_high_dpi_custom_scale_factors = 1
 last_inapp_appeal = 2024-09-12
-spyder_runs_for_appeal = 3
+spyder_runs_for_appeal = 4
 
 [update_manager]
 check_updates_on_startup = True
@@ -128,7 +128,7 @@ pdb_use_exclamation_mark = True
 pdb_stop_first_line = True
 editor_debugger_panel = True
 breakpoints_table_visible = False
-breakpoints = {}
+breakpoints = {'c:\\users\\user\\.spyder-py3\\temp.py': []}
 first_time = False
 enable = True
 undocked_on_window_close = False
@@ -332,7 +332,7 @@ console/use_cwd = True
 console/use_fixed_directory = False
 startup/use_project_or_home_directory = True
 startup/use_fixed_directory = False
-history = ['c:\\users\\user\\.spyder-py3', 'C:\\Users\\User', 'C:\\Users\\User\\.spyder-py3', 'C:\\Users\\User\\AppData\\Local\\Programs\\Spyder\\pkgs\\jedi\\third_party\\typeshed\\stdlib\\3']
+history = ['C:\\Users\\User', 'c:\\users\\user\\.spyder-py3', 'c:\\users\\user\\appdata\\local\\spyder-6\\envs\\spyder-runtime\\lib\\site-packages\\spyder_kernels\\customize', 'C:\\Users\\User\\.spyder-py3', 'C:\\Users\\User\\AppData\\Local\\Programs\\Spyder\\pkgs\\jedi\\third_party\\typeshed\\stdlib\\3']
 
 [tours]
 enable = True

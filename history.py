@@ -160,3 +160,7 @@ python.exe -m pip install --upgrade pip
 %runfile C:/Users/User/.spyder-py3/temp.py --wdir
 10
 %runfile C:/Users/User/.spyder-py3/temp.py --wdir
+
+## ---(Sat Sep 14 19:29:43 2024)---
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir
+%debugfile C:/Users/User/.spyder-py3/temp.py --wdir

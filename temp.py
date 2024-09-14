@@ -5145,9 +5145,626 @@ thisList = ["apple", "banana", "cherry"]
 # myorder = "I have a {carname}, it is a {model}"
 # print(myorder.format(carname = "Ford", model = "Mustang"))
 
+# #------------------------------------------------------------------------------
+# f = open("demofile.txt", "r")
+# print(f.read())
+
+# #------------------------------------------------------------------------------
+# f = open("demofile.txt", "r")
+# print(f.read(50))
+
 #------------------------------------------------------------------------------
-f = open("demofile.txt", "r")
-print(f.read())
+# f = open("demofile.txt", "r")
+# print(f.readline())
+# print(f.readline())
+# print(f.readline())
+# print(f.readline())
+# print(f.readline())
+
+# print(f.readline())
+
+#------------------------------------------------------------------------------
+# f = open("demofile.txt", "r")
+# for x in f:
+#     print(x)
+
+#------------------------------------------------------------------------------
+# f = open("demofile.txt", "r")
+# # print(f.readline())
+
+# for x in f:
+#     print(x)
+# f.close()
+
+#------------------------------------------------------------------------------
+
+# f = open("demofile2.txt", "a")
+# f.write("Now the file has more content!")
+# f.close()
+
+# # Open and read the file arter the appending
+# f = open("demofile2.txt", "r")
+# print(f.read())
+
+#------------------------------------------------------------------------------
+# f = open("demofile3.txt", "w")
+# f.write("Woops! I have deleted the content!")
+# f.close()
+
+# # Open and read thr file after the overwriting
+# f = open("demofile3.txt", "r")
+# print(f.read())
+
+# f = open("demofile3.txt", "w")
+# f.write("Metehan GENCER!")
+# f.close()
+
+# # Open and read thr file after the overwriting
+# f = open("demofile3.txt", "r")
+# print(f.read())
+
+# f = open("demofile3.txt", "a")
+# f.write("Metehan GENCER loves embedded system engineer!")
+# f.close()
+
+# f = open("demofile3.txt", "a")
+# f.write("Now the file has more content")
+# f.close()
+
+# # open and read the fie after the appending
+# f = open("demofile3.txt")
+# print(f.read())
+
+# f = open("demofile3.txt", "w")
+# f.write("I have deleted the content")
+# f.close()
+
+# # open and read the file after the overwriting
+# f = open("demofile3.txt", "r")
+# print(f.read())
+
+# f = open("demofile3.txt", "w")
+# f.write("metehan gencer")
+# f.close()
+
+# # open and read the file after the overwriting
+# f = open("demofile3.txt", "r")
+# print(f.read())
+
+#------------------------------------------------------------------------------
+# delete a File 
+# To delete a file, you must import the OS module, and run its os.remove() function 
+
+# import os 
+
+# # os.remove("demofile3.txt")
+
+# if os.path.exists("demefile3.txt"):
+#     os.remove("demofile3.txt")
+# else:
+#     print("the file does not exist")
+
+# import os 
+
+# if os.path.exists("demofile3.txt"):
+#     os.remove("demofile3.txt")
+# else:
+#     print("The file does not exist")
+#-----------------------------------------------------------------------------
+# PYTHON MODULES
+
+# NumPy Tutorial
+
+"""
+    NumPy is a Python library 
+    NumPy is used fır working with arrays 
+    NumPy is short for "Numerical Python"
+"""
+
+# import numpy
+
+# arr = numpy.array([1, 2, 3, 4, 5])
+
+# print(arr)
+
+# import numpy as np
+
+# arr = np.array([1,2,3,4,5])
+
+# print(arr)
+
+# #-----------------------------------------------------------------------------
+# import numpy as np
+
+# print(np.__version__)
+
+# #-----------------------------------------------------------------------------
+# NumPy is used to work with arrays. The array object in NumPy as called ndarray
+
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5])
+
+print(type(arr))
+
+# #-----------------------------------------------------------------------------
+
+import numpy as np
+
+arr = np.array((1, 2 , 3 , 4 ,5 ))
+
+print(arr)
+
+# #-----------------------------------------------------------------------------
+# Create a 0-D array with value 42
+# import numpy as np
+
+# arr = np.array(42)
+
+# print(arr)
+
+#-----------------------------------------------------------------------------
+# 1-D array
+# import numpy as np
+
+# arr = np.array([1, 2, 3, 4, 5])
+
+# print(arr)
+
+#-----------------------------------------------------------------------------
+# 2-D arrays
+
+# Create a 2-D array containing two arrays with the values 1,2,3 and 4,5;6
+
+# import numpy as np
+
+# arr = np.array([[1, 2, 3], [4, 5, 6]])
+# print(arr)
+
+#------------------------------------------------------------------------------
+# import numpy as np
+
+# arr = np.array([[[1 , 2, 3] , [4, 5 , 6]], [[1, 2, 3], [4, 5, 6]]])
+# print(arr)
+
+#-----------------------------------------------------------------------------
+# Check how many dimensions the arrays have
+
+# import numpy as np
+
+# a = np.array(42)
+# b = np.array([1,2,3,4,5])
+# c = np.array([[1,2,3], [4,5,6]])
+# d = np.array([[[1,2,3], [4,5,6]], [[1,2,3], [4,5,6]]])
+
+# print(a.ndim)
+# print(b.ndim)
+# print(c.ndim)
+# print(d.ndim)
+
+# print(d)
+
+#-----------------------------------------------------------------------------
+
+import numpy as np
+
+arr = np.array([1,2,3,4], ndmin = 15)
+
+print(arr)
+print("number of dimension : ", arr.ndim )
+
+import numpy as np 
+
+arr = np.array([4,5,6,7], ndmin = 4)
+
+print(arr)
+print("NUMBER OF DIMENSION: ", arr.ndim)
+
+#-----------------------------------------------------------------------------
+# NumPy array indexing
+# Get the first element f"rom the following array 
+# "import numpy as np 
+
+# arr = np.array([1,2,30,40])
+
+# print(arr[0])
+# print(arr[1])
+# print(arr[2])
+# print(arr[3])
+
+# print(arr[2] + arr[3])
+
+# # Access the element on the first row, second column
+
+# import numpy as np
+
+# arr = np.array([[1,2,3,4,5],[6,7,8,9,10]])
+
+# print("2nd element on 1st row: ", arr[1, 4])
+
+# dF = np.array([[[1, 2, 3], [4, 5, 60]], [[10, 20, 30], [40, 50, 600]]])
+# print(dF)
+
+# print(dF[1, 1, 2])
+# print(arr[1, -1])
+
+# d = np.array([[[1, 2, 3], [4, 5, 6]], [[1, 2, 3], [4, 5, 6]]])
+
+#-----------------------------------------------------------------------------
+# import numpy as np
+
+# arr = np.array([1,2,3,4,5,6,7])
+# print(arr[1:5])
+
+# arrNew = np.array([10,20,30,40,50,60,70,80,90,100,150,620,1520])
+
+# # The result includes the start index, but excludes rhe end index
+# print(arrNew[4:11])
+
+# # Slice elements from index 4 to the end of the array 
+# print(arr[4:])
+
+# #-----------------------------------------------------------------------------
+# # Slice elements from rhe begining to index 4 (not included)
+
+# print(arr[:4])
+# print(arr[-3:-1])
+
+# import numpy as np
+
+# arr = np.array([1,2,3,4,5,6,7])
+
+# print(arr[::2])
+
+#-----------------------------------------------------------------------------
+# import numpy as np
+
+# arr = np.array([[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]])
+
+# print(arr[0:2, 4])
+
+#-----------------------------------------------------------------------------
+
+# import numpy as np 
+
+# arr = np.array([[1,2,3,4,5], [6,7,8,9,10]])
+# print(arr[0:2, 1:4])
+
+# #-----------------------------------------------------------------------------
+# import numpy as np
+
+# arr = np.array([1,2,3,4])
+
+# print(arr.dtype)
+
+# a = ("apple", "banana")
+# b = {"apple", "banana"}
+
+# # This is the data type of the int64 
+
+# # Get the data type pf an array containing strings
+
+# import numpy as np
+
+# arr = np.array(["apple", "banana", "cherry"])
+
+# print(arr.dtype)
+
+#-----------------------------------------------------------------------------
+
+import numpy as np
+
+arr = np.array([1,2,3,4], dtype = 'S')
+print(arr)
+print(arr.dtype)
+
+import numpy as np 
+
+arr = np.array([1,2,3,4], dtype = 'i4')
+
+print(arr)
+print(arr.dtype)
+
+import numpy as np 
+
+# A non integer string like 'a' can not be converted to integer (w,ll raise an error )
+try:
+    arr = np.array(['a', '2', '3'], dtype = 'i')
+except:
+    print("A non integer string can not be converted to integer -- will raise an error --> Please Check yourCode  ")
+
+# Converting data type on existing arrays 
+
+import numpy as np
+
+arr = np.array([1.1, 2.1, 3.1]) 
+
+print(arr)
+print(arr.dtype)
+
+newarr = arr.astype('i')
+
+print(newarr)
+print(newarr.dtype)
+
+# Change data tyoe from float to int by using as parameter value
+
+import numpy as np
+
+arr = np.array([1.1, 2.1, 3.1])
+
+newarr = arr.astype(int)
+
+print(newarr)
+print(newarr.dtype)
+
+# Change data type from integer to boolean 
+
+import numpy as np
+
+arr = np.array([1, 0, 3])
+
+newarr = arr.astype(bool)
+
+print(newarr)
+print(newarr.dtype)
+#-----------------------------------------------------------------------------
+
+# Make a copy, change the original array, and display the both array
+import numpy as np 
+
+# arr = np.array([1,2,3,4,5])
+
+# x = arr.copy()
+# arr[0] = 42
+
+# print(arr)
+# print(x)
+
+## The copy should not be affected by the changes made to the orginal array 
+
+# Make a view, change the original array, and display the both arrays 
+
+import numpy as np 
+
+arr = np.array([1,2,3,4,5])
+x = arr.view()
+arr[0] = 42
+
+print(arr)
+print(x)
+
+# The view should be affected by the changes made to the original array
+# make a view, change the view, and display the both arrays 
+
+import numpy as np
+
+arr = np.array([1,2,3,4,5])
+x = arr.view()
+
+x[0] = 31 
+
+print(arr)
+print(x)
+
+# the original array should be affected by the changes made to the view 
+
+# Print the value of the base attribute to check if an array owns it's data or not
+
+import numpy as np 
+
+arr = np.array([1,2,3,4,5])
+
+x = arr.copy()
+y = arr.view()
+
+print(x.base)
+print(y.base)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
