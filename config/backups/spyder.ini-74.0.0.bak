@@ -25,6 +25,9 @@ previous_crash =
 window/statusbar = False
 interface_language = en
 custom_cursor_blinking = 1060
+prev_high_dpi_custom_scale_factors = 1
+last_inapp_appeal = 2024-09-12
+spyder_runs_for_appeal = 5
 
 [toolbar]
 enable = True
@@ -53,8 +56,8 @@ first_time = False
 enable = True
 
 [main_interpreter]
-default = True
-custom = False
+default = False
+custom = True
 umr/enabled = True
 umr/verbose = True
 umr/namelist = []
@@ -302,7 +305,7 @@ console/use_cwd = True
 console/use_fixed_directory = False
 startup/use_project_or_home_directory = True
 startup/use_fixed_directory = False
-history = ['C:\\Users\\User\\.spyder-py3', 'C:\\Users\\User']
+history = ['c:\\users\\user\\.spyder-py3', 'C:\\Users\\User', 'c:\\users\\user\\appdata\\local\\spyder-6\\envs\\spyder-runtime\\lib\\site-packages\\spyder_kernels\\customize', 'C:\\Users\\User\\.spyder-py3', 'C:\\Users\\User\\AppData\\Local\\Programs\\Spyder\\pkgs\\jedi\\third_party\\typeshed\\stdlib\\3']
 
 [tours]
 enable = True
@@ -469,9 +472,18 @@ _/restart in debug mode =
 _/switch to internal_console = 
 profiler/profile_current_filename_action = 
 shortcuts/show_shortcut_summary_action = 
+debugger/inspect = 
+debugger/enter_debug = 
+debugger/interrupt_and_debug = 
+debugger/go to editor = 
+editor/autoformating = 
+editor/indent_action = 
+editor/unindent_action = 
+debugger/run cell in debugger = 
+debugger/run selection in debugger = 
 
 [appearance]
-css_path = C:\Users\User\AppData\Local\Programs\Spyder\pkgs\spyder\plugins\help\utils\static\dark_css
+css_path = C:\Users\User\anaconda3\Lib\site-packages\spyder\plugins\help\utils\static\dark_css
 icon_theme = spyder 3
 font/family = ['Monospace', 'DejaVu Sans Mono', 'Consolas', 'Bitstream Vera Sans Mono', 'Andale Mono', 'Liberation Mono', 'Courier New', 'Courier', 'monospace', 'Fixed', 'Terminal']
 font/size = 10
@@ -864,6 +876,13 @@ vibrant-ink/number = ('#477488', False, False)
 vibrant-ink/instance = ('#357a8f', False, False)
 custom_names = []
 
+[debugger]
+breakpoints = {'c:\\users\\user\\.spyder-py3\\temp.py': []}
+first_time = False
+enable = True
+undocked_on_window_close = False
+startup/pdb_run_lines = 
+
 [run]
 history = 20
 default/interpreter/current = True
@@ -879,4 +898,14 @@ open_on_firstrun = False
 open_at_least_once = False
 enable = True
 default/interpreter/dedicated = False
+
+[remoteclient]
+servers = {}
+enable = True
+
+[external_terminal]
+enable = True
+
+[switcher]
+enable = True
 

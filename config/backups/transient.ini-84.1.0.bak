@@ -1,0 +1,131 @@
+[main]
+completion/size = (300, 180)
+window/position = (1365, -8)
+window/size = (1920, 1009)
+version = 84.1.0
+current_version = 6.0.0
+historylog_filename = C:\Users\User\.spyder-py3\history.log
+window/state = 000000ff00000003fd00000001000000000000078000000394fc0100000004fb0000003000500072006f006a006500630074004500780070006c006f007200650072005700690064006700650074005f006400770000000000000000010000000000000000fb000000120045006400690074006f0072005f006400770100000000000003bd000000e900fffffffb00000030004f00750074006c0069006e0065004500780070006c006f007200650072005700690064006700650074005f006400770000000000000000010000000000000000fc000003c4000003bc0000007900000079fc0200000002fc00000044000001c80000001600000016fa000000020200000009fb0000001a00480065006c0070005700690064006700650074005f006400770100000000ffffffff0000000000000000fb00000032005600610072006900610062006c0065004500780070006c006f007200650072005700690064006700650074005f006400770100000000ffffffff0000000000000000fb0000001c0050006c006f00740073005700690064006700650074005f006400770100000000ffffffff0000000000000000fb0000001e005000790064006f006300420072006f0077007300650072005f006400770000000000ffffffff0000000000000000fb00000022004500780070006c006f007200650072005700690064006700650074005f006400770100000000ffffffff0000000000000000fb0000002800460069006e00640049006e00460069006c00650073005700690064006700650074005f006400770000000000ffffffff0000000000000000fb0000002200500072006f00660069006c00650072005700690064006700650074005f006400770000000000ffffffff0000000000000000fb000000260042007200650061006b0070006f0069006e0074005700690064006700650074005f006400770000000000ffffffff0000000000000000fb0000001e00500079006c0069006e0074005700690064006700650074005f006400770000000000ffffffff0000000000000000fc00000213000001c50000001600000016fa000000000200000003fb0000002e00490050007900740068006f006e0043006f006e0073006f006c0065005700690064006700650074005f006400770100000000ffffffff0000000000000000fb000000200048006900730074006f00720079005700690064006700650074005f006400770100000000ffffffff0000000000000000fb000000200043006f006e0073006f006c0065005700690064006700650074005f006400770000000000ffffffff0000000000000000000000000000039400000004000000040000000800000008fc0000000100000002000000050000001800660069006c0065005f0074006f006f006c0062006100720000000000ffffffff00000000000000000000001600720075006e005f0074006f006f006c00620061007200000000b0ffffffff00000000000000000000001a00640065006200750067005f0074006f006f006c0062006100720000000160ffffffff000000000000000000000018006d00610069006e005f0074006f006f006c0062006100720000000268ffffffff0000000000000000000000320077006f0072006b0069006e0067005f006400690072006500630074006f00720079005f0074006f006f006c00620061007200000002ecffffffff0000000000000000
+
+[toolbar]
+last_visible_toolbars = ['file_toolbar', 'run_toolbar', 'debug_toolbar', 'main_toolbar', 'working_directory_toolbar']
+
+[main_interpreter]
+custom_interpreters_list = ['C:\\Users\\User\\anaconda3\\python.exe', 'C:\\Users\\User\\AppData\\Local\\Programs\\Spyder\\Python\\python.exe', 'C:\\Users\\User\\miniconda3\\python.exe']
+custom_interpreter = C:\Users\User\AppData\Local\Programs\Spyder\Python\python.exe
+last_envs = {}
+executable = C:\Users\User\AppData\Local\Programs\Spyder\Python\python.exe
+
+[onlinehelp]
+zoom_factor = 0.8
+
+[preferences]
+dialog_size = (900, 670)
+
+[project_explorer]
+max_recent_projects = 10
+recent_projects = []
+current_project_path = None
+scrollbar_position = (0, 0)
+expanded_state = None
+
+[pythonpath_manager]
+spyder_pythonpath = []
+system_path = ()
+paths_in_conf_files = False
+path = ()
+not_active_path = ()
+enable = True
+
+[quick_layouts]
+place_holder = 
+names = ['Spyder Default Layout', 'Rstudio layout', 'Matlab layout', 'Horizontal split', 'Vertical split']
+order = ['Spyder Default Layout', 'Rstudio layout', 'Matlab layout', 'Horizontal split', 'Vertical split']
+active = ['Spyder Default Layout', 'Rstudio layout', 'Matlab layout', 'Horizontal split', 'Vertical split']
+ui_names = ['Default layout', 'Rstudio layout', 'Matlab layout', 'Horizontal split', 'Vertical split']
+layout_0/size = (1260, 740)
+layout_0/prefs_dialog_size = (1050, 530)
+layout_0/is_maximized = True
+layout_0/is_fullscreen = False
+layout_0/position = (10, 10)
+layout_0/state = None
+layout_0/statusbar = False
+layout_1/size = (1260, 740)
+layout_1/prefs_dialog_size = (1050, 530)
+layout_1/is_maximized = True
+layout_1/is_fullscreen = False
+layout_1/position = (10, 10)
+layout_1/state = None
+layout_1/statusbar = False
+layout_2/size = (1260, 740)
+layout_2/prefs_dialog_size = (1050, 530)
+layout_2/is_maximized = True
+layout_2/is_fullscreen = False
+layout_2/position = (10, 10)
+layout_2/state = None
+layout_2/statusbar = False
+layout_3/size = (1260, 740)
+layout_3/prefs_dialog_size = (1050, 530)
+layout_3/is_maximized = True
+layout_3/is_fullscreen = False
+layout_3/position = (10, 10)
+layout_3/state = None
+layout_3/statusbar = False
+layout_4/size = (1260, 740)
+layout_4/prefs_dialog_size = (1050, 530)
+layout_4/is_maximized = True
+layout_4/is_fullscreen = False
+layout_4/position = (10, 10)
+layout_4/state = None
+layout_4/statusbar = False
+layout_default/size = (1260, 740)
+layout_default/prefs_dialog_size = (1050, 530)
+layout_default/is_maximized = True
+layout_default/is_fullscreen = False
+layout_default/position = (10, 10)
+layout_default/state = None
+layout_default/statusbar = False
+internal_dockable_plugins = ['breakpoints', 'internal_console', 'editor', 'explorer', 'find_in_files', 'help', 'historylog', 'ipython_console', 'onlinehelp', 'outline_explorer', 'plots', 'profiler', 'project_explorer', 'pylint', 'variable_explorer']
+last_visible_plugins = ['ipython_console', 'plots', 'editor']
+window_state_version = 3
+layout_current_temp/size = (1366, 697)
+layout_current_temp/prefs_dialog_size = (1050, 530)
+layout_current_temp/is_maximized = True
+layout_current_temp/is_fullscreen = False
+layout_current_temp/position = (-1, -8)
+layout_current_temp/state = 000000ff00000003fd0000000100000000000005560000025cfc0100000004fb0000003000500072006f006a006500630074004500780070006c006f007200650072005700690064006700650074005f00640077000000000000000001000000c800fffffffb000000120045006400690074006f0072005f006400770100000000000002f5000000e900fffffffb00000030004f00750074006c0069006e0065004500780070006c006f007200650072005700690064006700650074005f006400770000000000000000010000008a00fffffffc000002fc0000025a000000d700fffffffc0200000003fc000000440000010f0000008701000015fa000000010200000009fb0000001a00480065006c0070005700690064006700650074005f006400770100000000ffffffff0000007000fffffffb00000032005600610072006900610062006c0065004500780070006c006f007200650072005700690064006700650074005f006400770100000000ffffffff0000007100fffffffb0000001c0050006c006f00740073005700690064006700650074005f006400770100000000ffffffff0000007000fffffffb0000001e005000790064006f006300420072006f0077007300650072005f006400770000000000ffffffff0000002800fffffffb00000022004500780070006c006f007200650072005700690064006700650074005f006400770100000000ffffffff0000007000fffffffb0000002800460069006e00640049006e00460069006c00650073005700690064006700650074005f006400770000000000ffffffff0000008600fffffffb0000002200500072006f00660069006c00650072005700690064006700650074005f006400770000000000ffffffff0000009400fffffffb0000001e00500079006c0069006e0074005700690064006700650074005f006400770000000000ffffffff0000009400fffffffb000000260042007200650061006b0070006f0069006e0074005700690064006700650074005f006400770000000000ffffffff0000007000fffffffb0000002e00490050007900740068006f006e0043006f006e0073006f006c0065005700690064006700650074005f00640077010000015a000001460000007600fffffffc000002240000007c0000000000fffffffaffffffff0200000002fb000000200048006900730074006f00720079005700690064006700650074005f006400770000000000ffffffff0000007600fffffffb000000200043006f006e0073006f006c0065005700690064006700650074005f006400770000000000ffffffff0000007000ffffff000000000000025c00000004000000040000000800000008fc0000000100000002000000050000001800660069006c0065005f0074006f006f006c0062006100720100000000ffffffff00000000000000000000001600720075006e005f0074006f006f006c00620061007201000000b0ffffffff00000000000000000000001a00640065006200750067005f0074006f006f006c0062006100720100000160ffffffff000000000000000000000018006d00610069006e005f0074006f006f006c0062006100720100000268ffffffff0000000000000000000000320077006f0072006b0069006e0067005f006400690072006500630074006f00720079005f0074006f006f006c00620061007201000002ecffffffff0000000000000000
+layout_current_temp/statusbar = True
+
+[pylint]
+history_filenames = []
+
+[find_in_files]
+exclude_index = 0
+search_in_index = 0
+
+[editor]
+splitter_state = 000000ff00000001000000010000048d01ffffffff010000000100
+recent_files = ['C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\matplotlib\\__init__.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\matplotlib\\pyplot.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\functools.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\numpy\\lib\\_shape_base_impl.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\numpy\\_globals.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\warnings.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\jedi\\third_party\\typeshed\\stdlib\\3\\sys.pyi', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\os.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\numpy\\__init__.py', 'C:\\Users\\User\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\camelcase\\__init__.py', 'C:\\Users\\User\\AppData\\Local\\Programs\\Spyder\\pkgs\\jedi\\third_party\\typeshed\\stdlib\\3\\builtins.pyi', 'C:\\Users\\User\\.spyder-py3\\mymodule.py', 'C:\\Users\\User\\.spyder-py3\\carsname.py', 'C:\\Users\\User\\.spyder-py3\\temp.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\spyder_kernels\\customize\\utils.py', 'C:\\Users\\User\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\djangorestframework_camel_case\\parser.py', 'C:\\Users\\User\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\djangorestframework_camel_case\\util.py', 'C:\\Users\\User\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\djangorestframework_camel_case\\render.py', 'C:\\Users\\User\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\djangorestframework_camel_case\\settings.py', 'C:\\Users\\User\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\djangorestframework_camel_case\\__init__.py']
+filenames = ['C:\\Users\\User\\AppData\\Local\\Programs\\Spyder\\pkgs\\jedi\\third_party\\typeshed\\stdlib\\3\\builtins.pyi', 'C:\\Users\\User\\.spyder-py3\\mymodule.py', 'C:\\Users\\User\\.spyder-py3\\carsname.py', 'C:\\Users\\User\\.spyder-py3\\temp.py', 'C:\\Users\\User\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\camelcase\\__init__.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\numpy\\__init__.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\os.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\jedi\\third_party\\typeshed\\stdlib\\3\\sys.pyi', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\warnings.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\numpy\\_globals.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\numpy\\lib\\_shape_base_impl.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\functools.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\matplotlib\\pyplot.py', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\matplotlib\\__init__.py']
+bookmarks = {}
+layout_settings = {'hexstate': '000000ff0000000100000001000003b700ffffffff010000000100', 'sizes': [957], 'splitsettings': [(False, 'C:\\Users\\User\\.spyder-py3\\temp.py', [178, 15, 14, 6207, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])]}
+file_uuids = {'C:\\Users\\User\\.spyder-py3\\temp.py': '58ab79d6-92d8-4930-97aa-75afbab5a518', 'C:\\Users\\User\\.spyder-py3\\carsname.py': 'c02f3697-8be6-47ed-be3c-9209623d77dc', 'C:\\Users\\User\\.spyder-py3\\mymodule.py': '84da5252-5b1d-4e8a-abbc-c472672d73c4', 'C:\\Users\\User\\.spyder-py3\\get-pip.py': '91c628a0-97fa-4ce7-a6d9-4e5dcec33314', 'C:\\Users\\User\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\camelcase\\__init__.py': '134336e9-da53-494b-b047-87a703d3486a', 'C:\\Users\\User\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\camelcase\\main.py': '6397e481-b9d4-49ea-98dd-d091237c29eb', 'C:\\Users\\User\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\djangorestframework_camel_case\\middleware.py': '5151de23-2d6b-480f-992a-8a83047481ad', 'C:\\Users\\User\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\djangorestframework_camel_case\\__init__.py': '4bf2b4bc-8f8c-4efe-9bdf-8065d08aca00', 'C:\\Users\\User\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\djangorestframework_camel_case\\settings.py': 'b8482a67-178c-4c3c-bb1b-02fed8b86c60', 'C:\\Users\\User\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\djangorestframework_camel_case\\render.py': '16b82b41-1908-4a34-9919-a0d7c1c4f249', 'C:\\Users\\User\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\djangorestframework_camel_case\\util.py': '7a12014e-d776-4b4d-b4a1-1ecdffacda4e', 'C:\\Users\\User\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\djangorestframework_camel_case\\parser.py': 'e72bb43d-4a19-423f-8858-144e6ea539a8', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\spyder_kernels\\customize\\utils.py': '69fb7d53-004d-4013-bc00-06f907621578', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\numpy\\__init__.py': '50912769-bed1-417c-8957-c12e4da3df4a', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\os.py': 'bf7af6b7-a9ba-4b3e-ab46-955dee9d32a0', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\warnings.py': '8fd064b3-0cdc-4fd1-8484-0e821859a88c', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\numpy\\_globals.py': 'a2eca984-9876-44ac-b78f-915985af64f7', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\numpy\\lib\\_shape_base_impl.py': '1b8fa607-29d9-455c-9be5-c19db3d9aa6d', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\functools.py': '01cdae5b-3303-48c2-9815-16d1f3bcf8ce', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\matplotlib\\pyplot.py': 'a00822c7-a673-40fd-b265-8370dbf52298', 'C:\\Users\\User\\AppData\\Local\\spyder-6\\envs\\spyder-runtime\\Lib\\site-packages\\matplotlib\\__init__.py': 'ebceedb5-5128-4aff-887d-8aa9b29f1b95'}
+
+[outline_explorer]
+scrollbar_position = None
+
+[run]
+breakpoints = {'c:\\users\\user\\.spyder-py3\\temp.py': []}
+configurations = [('C:\\Users\\User\\.spyder-py3\\temp.py', {'default': True, 'args/enabled': False, 'args': '', 'workdir/enabled': None, 'workdir': None, 'current': True, 'systerm': False, 'interact': False, 'post_mortem': False, 'python_args/enabled': False, 'python_args': '', 'clear_namespace': False, 'console_namespace': False, 'file_dir': True, 'cw_dir': False, 'fixed_dir': False, 'dir': ''})]
+defaultconfiguration = {}
+default/wdir/fixed_directory = C:\Users\User\.spyder-py3
+parameters = {'debugger': {('py', 'file'): {'params': {'0bd8ecc7-a739-46be-a693-18178fc2c8c2': {'uuid': '0bd8ecc7-a739-46be-a693-18178fc2c8c2', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {'current': True, 'post_mortem': False, 'python_args_enabled': False, 'python_args': '', 'clear_namespace': False, 'console_namespace': False}}, 'file_uuid': None, 'default': True}}}, ('ipy', 'file'): {'params': {'8bf1eab3-bd8f-4abc-9366-e84c229b28f3': {'uuid': '8bf1eab3-bd8f-4abc-9366-e84c229b28f3', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {'current': True, 'post_mortem': False, 'python_args_enabled': False, 'python_args': '', 'clear_namespace': False, 'console_namespace': False}}, 'file_uuid': None, 'default': True}}}, ('py', 'cell'): {'params': {'a4dbce12-bf63-459b-972f-4dfd5c870161': {'uuid': 'a4dbce12-bf63-459b-972f-4dfd5c870161', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {}}, 'file_uuid': None, 'default': True}}}, ('ipy', 'cell'): {'params': {'fbf32bb7-bfcf-41dc-a9c6-2bf56f4813dc': {'uuid': 'fbf32bb7-bfcf-41dc-a9c6-2bf56f4813dc', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {}}, 'file_uuid': None, 'default': True}}}, ('py', 'selection'): {'params': {'32efae0d-5c68-4de5-a73c-6caa768f1c43': {'uuid': '32efae0d-5c68-4de5-a73c-6caa768f1c43', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {}}, 'file_uuid': None, 'default': True}}}, ('ipy', 'selection'): {'params': {'ef5c5729-9b86-4d3d-a22f-ef1066d75c13': {'uuid': 'ef5c5729-9b86-4d3d-a22f-ef1066d75c13', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {}}, 'file_uuid': None, 'default': True}}}}, 'external_terminal': {('py', 'file'): {'params': {'3304b241-2b8f-4eeb-8a53-57a4a73acf96': {'uuid': '3304b241-2b8f-4eeb-8a53-57a4a73acf96', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {'args_enabled': False, 'args': '', 'interact': True, 'python_args_enabled': False, 'python_args': ''}}, 'file_uuid': None, 'default': True}}}, ('bat', 'file'): {'params': {'a85db40a-1837-478b-9614-9a93779b1c04': {'uuid': 'a85db40a-1837-478b-9614-9a93779b1c04', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {'interpreter': 'cmd.exe', 'interpreter_opts_enabled': True, 'interpreter_opts': '/K', 'script_opts_enabled': False, 'script_opts': '', 'close_after_exec': False}}, 'file_uuid': None, 'default': True}}}, ('bat', 'selection'): {'params': {'ff138d70-77fb-499c-9157-82e7e5510f2b': {'uuid': 'ff138d70-77fb-499c-9157-82e7e5510f2b', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {'interpreter': 'cmd.exe', 'interpreter_opts_enabled': True, 'interpreter_opts': '/K', 'script_opts_enabled': False, 'script_opts': '', 'close_after_exec': False}}, 'file_uuid': None, 'default': True}}}, ('ps1', 'file'): {'params': {'c29b138f-06c0-4d07-8c49-c2e51cfbcc91': {'uuid': 'c29b138f-06c0-4d07-8c49-c2e51cfbcc91', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {'interpreter': 'powershell.exe', 'interpreter_opts_enabled': False, 'interpreter_opts': '', 'script_opts_enabled': False, 'script_opts': '', 'close_after_exec': False}}, 'file_uuid': None, 'default': True}}}, ('ps1', 'selection'): {'params': {'1b8b8d4c-9d24-48f6-86f4-fa016807fe26': {'uuid': '1b8b8d4c-9d24-48f6-86f4-fa016807fe26', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {'interpreter': 'powershell.exe', 'interpreter_opts_enabled': False, 'interpreter_opts': '', 'script_opts_enabled': False, 'script_opts': '', 'close_after_exec': False}}, 'file_uuid': None, 'default': True}}}}, 'profiler': {('py', 'file'): {'params': {'c67230db-75f7-4b29-bad2-ceb838f59eff': {'uuid': 'c67230db-75f7-4b29-bad2-ceb838f59eff', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {'args_enabled': False, 'args': ''}}, 'file_uuid': None, 'default': True}}}, ('ipy', 'file'): {'params': {'5d2aabdd-9ac6-4a40-8ca7-37031c79afb0': {'uuid': '5d2aabdd-9ac6-4a40-8ca7-37031c79afb0', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {'args_enabled': False, 'args': ''}}, 'file_uuid': None, 'default': True}}}}, 'pylint': {('py', 'file'): {'params': {'0bbe8a9a-4951-407c-98ba-a7b2a0dcc5b7': {'uuid': '0bbe8a9a-4951-407c-98ba-a7b2a0dcc5b7', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {}}, 'file_uuid': None, 'default': True}}}}, 'ipython_console': {('py', 'file'): {'params': {'b76aae8b-034e-42f7-b69d-a3e502f052ef': {'uuid': 'b76aae8b-034e-42f7-b69d-a3e502f052ef', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {'current': True, 'post_mortem': False, 'python_args_enabled': False, 'python_args': '', 'clear_namespace': False, 'console_namespace': False}}, 'file_uuid': None, 'default': True}}}, ('ipy', 'file'): {'params': {'51b10b58-022f-4262-a1cf-67a1789e7481': {'uuid': '51b10b58-022f-4262-a1cf-67a1789e7481', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {'current': True, 'post_mortem': False, 'python_args_enabled': False, 'python_args': '', 'clear_namespace': False, 'console_namespace': False}}, 'file_uuid': None, 'default': True}}}, ('py', 'cell'): {'params': {'bddc73ee-b3f1-45be-a19d-784d1d75d060': {'uuid': 'bddc73ee-b3f1-45be-a19d-784d1d75d060', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {}}, 'file_uuid': None, 'default': True}}}, ('ipy', 'cell'): {'params': {'d70857fd-39da-473e-bf18-4613df447ee6': {'uuid': 'd70857fd-39da-473e-bf18-4613df447ee6', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {}}, 'file_uuid': None, 'default': True}}}, ('py', 'selection'): {'params': {'da13da10-2dc8-4124-b57c-4aaa5a81514a': {'uuid': 'da13da10-2dc8-4124-b57c-4aaa5a81514a', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {}}, 'file_uuid': None, 'default': True}}}, ('ipy', 'selection'): {'params': {'26d72b6c-c6d3-4e44-ad66-90e18aa0d81c': {'uuid': '26d72b6c-c6d3-4e44-ad66-90e18aa0d81c', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {}}, 'file_uuid': None, 'default': True}}}, ('pyx', 'file'): {'params': {'11868b06-c0a9-4129-919a-450280f23e2f': {'uuid': '11868b06-c0a9-4129-919a-450280f23e2f', 'name': 'Default', 'params': {'working_dir': {'source': 0, 'path': None}, 'executor_params': {'current': True, 'post_mortem': False, 'python_args_enabled': False, 'python_args': '', 'clear_namespace': False, 'console_namespace': False}}, 'file_uuid': None, 'default': True}}}}}
+last_used_parameters = {'58ab79d6-92d8-4930-97aa-75afbab5a518': {'executor': 'ipython_console', 'selected': 'b76aae8b-034e-42f7-b69d-a3e502f052ef'}, '69fb7d53-004d-4013-bc00-06f907621578': {'executor': 'ipython_console', 'selected': 'b76aae8b-034e-42f7-b69d-a3e502f052ef'}}
+
+[explorer]
+file_associations = {}
+
+[workingdir]
+startup/fixed_directory = C:\Users\User\.spyder-py3
+console/fixed_directory = C:\Users\User\.spyder-py3
+

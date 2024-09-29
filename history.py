@@ -164,3 +164,63 @@ python.exe -m pip install --upgrade pip
 ## ---(Sat Sep 14 19:29:43 2024)---
 %runfile C:/Users/User/.spyder-py3/temp.py --wdir
 %debugfile C:/Users/User/.spyder-py3/temp.py --wdir
+
+## ---(Sun Sep 15 10:09:16 2024)---
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir
+%debugfile C:/Users/User/.spyder-py3/temp.py --wdir
+clear
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir
+clear
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir
+
+## ---(Mon Sep 16 11:30:48 2024)---
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir
+clear
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir
+4+4
+12*12
+125+125
+12/0
+clear
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir
+
+## ---(Mon Sep 16 13:23:13 2024)---
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir
+import sys
+print(sys.executable)
+pip show seaborn 
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir
+
+## ---(Mon Sep 16 14:57:57 2024)---
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir
+
+## ---(Mon Sep 16 15:21:28 2024)---
+%runfile C:/Users/User/.spyder-py3/temp.py --wdir
+
+## ---(Mon Sep 16 17:27:08 2024)---
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+
+## ---(Mon Sep 16 17:30:14 2024)---
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+
+## ---(Mon Sep 16 17:32:55 2024)---
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+
+## ---(Sun Sep 22 12:13:43 2024)---
+pip show seaborn
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+clear
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+pip show pandas
+pip install pandas
+
+## ---(Wed Sep 25 22:16:11 2024)---
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+
+## ---(Sat Sep 28 12:25:24 2024)---
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+runcell(0, 'C:/Users/User/.spyder-py3/temp.py')
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+
+## ---(Sun Sep 29 08:43:48 2024)---
+pip show numpy 

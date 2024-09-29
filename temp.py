@@ -5281,19 +5281,19 @@ thisList = ["apple", "banana", "cherry"]
 # #-----------------------------------------------------------------------------
 # NumPy is used to work with arrays. The array object in NumPy as called ndarray
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([1, 2, 3, 4, 5])
+# arr = np.array([1, 2, 3, 4, 5])
 
-print(type(arr))
+# print(type(arr))
 
-# #-----------------------------------------------------------------------------
+# # #-----------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-arr = np.array((1, 2 , 3 , 4 ,5 ))
+# arr = np.array((1, 2 , 3 , 4 ,5 ))
 
-print(arr)
+# print(arr)
 
 # #-----------------------------------------------------------------------------
 # Create a 0-D array with value 42
@@ -5346,19 +5346,19 @@ print(arr)
 
 #-----------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([1,2,3,4], ndmin = 15)
+# arr = np.array([1,2,3,4], ndmin = 15)
 
-print(arr)
-print("number of dimension : ", arr.ndim )
+# print(arr)
+# print("number of dimension : ", arr.ndim )
 
-import numpy as np 
+# import numpy as np 
 
-arr = np.array([4,5,6,7], ndmin = 4)
+# arr = np.array([4,5,6,7], ndmin = 4)
 
-print(arr)
-print("NUMBER OF DIMENSION: ", arr.ndim)
+# print(arr)
+# print("NUMBER OF DIMENSION: ", arr.ndim)
 
 #-----------------------------------------------------------------------------
 # NumPy array indexing
@@ -5452,66 +5452,66 @@ print("NUMBER OF DIMENSION: ", arr.ndim)
 
 #-----------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([1,2,3,4], dtype = 'S')
-print(arr)
-print(arr.dtype)
+# arr = np.array([1,2,3,4], dtype = 'S')
+# print(arr)
+# print(arr.dtype)
 
-import numpy as np 
+# import numpy as np 
 
-arr = np.array([1,2,3,4], dtype = 'i4')
+# arr = np.array([1,2,3,4], dtype = 'i4')
 
-print(arr)
-print(arr.dtype)
+# print(arr)
+# print(arr.dtype)
 
-import numpy as np 
+# import numpy as np 
 
-# A non integer string like 'a' can not be converted to integer (w,ll raise an error )
-try:
-    arr = np.array(['a', '2', '3'], dtype = 'i')
-except:
-    print("A non integer string can not be converted to integer -- will raise an error --> Please Check yourCode  ")
+# # A non integer string like 'a' can not be converted to integer (w,ll raise an error )
+# try:
+#     arr = np.array(['a', '2', '3'], dtype = 'i')
+# except:
+#     print("A non integer string can not be converted to integer -- will raise an error --> Please Check yourCode  ")
 
-# Converting data type on existing arrays 
+# # Converting data type on existing arrays 
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([1.1, 2.1, 3.1]) 
+# arr = np.array([1.1, 2.1, 3.1]) 
 
-print(arr)
-print(arr.dtype)
+# print(arr)
+# print(arr.dtype)
 
-newarr = arr.astype('i')
+# newarr = arr.astype('i')
 
-print(newarr)
-print(newarr.dtype)
+# print(newarr)
+# print(newarr.dtype)
 
-# Change data tyoe from float to int by using as parameter value
+# # Change data tyoe from float to int by using as parameter value
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([1.1, 2.1, 3.1])
+# arr = np.array([1.1, 2.1, 3.1])
 
-newarr = arr.astype(int)
+# newarr = arr.astype(int)
 
-print(newarr)
-print(newarr.dtype)
+# print(newarr)
+# print(newarr.dtype)
 
-# Change data type from integer to boolean 
+# # Change data type from integer to boolean 
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([1, 0, 3])
+# arr = np.array([1, 0, 3])
 
-newarr = arr.astype(bool)
+# newarr = arr.astype(bool)
 
-print(newarr)
-print(newarr.dtype)
-#-----------------------------------------------------------------------------
+# print(newarr)
+# print(newarr.dtype)
+# #-----------------------------------------------------------------------------
 
-# Make a copy, change the original array, and display the both array
-import numpy as np 
+# # Make a copy, change the original array, and display the both array
+# import numpy as np 
 
 # arr = np.array([1,2,3,4,5])
 
@@ -5525,41 +5525,1392 @@ import numpy as np
 
 # Make a view, change the original array, and display the both arrays 
 
-import numpy as np 
+# import numpy as np 
 
-arr = np.array([1,2,3,4,5])
-x = arr.view()
-arr[0] = 42
+# arr = np.array([1,2,3,4,5])
+# x = arr.view()
+# arr[0] = 42
 
-print(arr)
-print(x)
+# print(arr)
+# print(x)
 
-# The view should be affected by the changes made to the original array
-# make a view, change the view, and display the both arrays 
+# # The view should be affected by the changes made to the original array
+# # make a view, change the view, and display the both arrays 
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([1,2,3,4,5])
-x = arr.view()
+# arr = np.array([1,2,3,4,5])
+# x = arr.view()
 
-x[0] = 31 
+# x[0] = 31 
 
-print(arr)
-print(x)
+# print(arr)
+# print(x)
 
 # the original array should be affected by the changes made to the view 
 
 # Print the value of the base attribute to check if an array owns it's data or not
 
+# import numpy as np 
+
+# arr = np.array([1,2,3,4,5])
+
+# x = arr.copy()
+# y = arr.view()
+
+# print(x.base)
+# print(y.base)
+
+# import numpy as np
+# arr = np.array([[1,2,3,4,5,9],[5,6,7,8,10,1]])
+# print(arr.shape)
+
+# arr = np.array([1,2,3,4], ndmin = 5)
+
+# print(arr)
+# print("Shape of array : ", arr.shape)
+
+# Convert the following 1-D array with 12 elements into a 2-D array
+# The outrtmost dimension w,ll have 4 arrays, each with 3 elements 
+
+# import numpy as np 
+
+# arr = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])
+
+# newarr = arr.reshape(4, 3)
+# print(newarr)
+
+# arr = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15])
+
+# newarr = arr.reshape(5, 3)
+# print(newarr)
+
+# import numpy as np 
+
+# arr = np.array([1,2,3,4,5,6,7,8,9,10,11,12])
+
+# newarr = arr.reshape(2, 3, 2)
+
+# print(newarr)
+
+# import numpy as np
+
+# arr = np.array([1,2,3,4,5,6,7,8])
+
+
+# try:
+#     newarr = arr.reshape(3, 3)
+#     print(newarr)
+# except:
+#     print("an error occurred")
+
+# import numpy as np 
+
+# arr = np.array([1,2,3,4,5,6,7,8])
+
+# newarr = arr.reshape(2, 2, -1)
+
+# print(newarr)
+
+# Convert 1D array with 8 elements to 3D array w,th 2x2 elements 
+
+# We can not pass -1 to more than one dimension
+
+# Flattening array means converting a multidimensional array into a 1D array
+# import numpy as np
+
+# arr = np.array([[1,2,3], [4,5,6]])
+
+# newarr = arr.reshape(-1)
+# print(newarr)
+
+# arr = np.array([[[1,2,3],[4,5,6]], [[7,8,9],[10,11,12]]])
+# print(arr)
+
+# newarr = arr.reshape(-1)
+
+# print(newarr)
+"""
+        Iterating arrays : Iterating means going through elements one by one.
+        As we deal with multi-dimensional arrays in numpy, we can do this using basic for loop of python
+        If we iterate on a 1-D array it will go through each element ono by one 
+"""
+
+# import numpy as np
+
+# arr = np.array([1, 2, 3])
+
+# for x in arr:
+#     print(x)
+
+# arr = np.array([1,2,3,4,5,6,78,9,110])
+
+# for i in arr:
+#     print(i)
+
+# import numpy as np
+
+# arr = np.array([[1, 2, 3], [4, 5, 6]])
+
+# for x in arr:
+#     print(x)
+
+# arrnew = np.array([[[1,2,3],[4,5,6]], [[7,8,9],[10,11,12]]])
+
+# for x in arrnew:
+#     print(x)
+
+# import numpy as np
+
+# arr = np.array([[1,2,3], [4,5,6]])
+
+# Iterate on each scalar elements of the 2-D array 
+# for x in arr:
+#     for y in x:
+#         print(y)
+
+# arr = np.array([[[1,2,3,4,5],[6,7,8,9,10]], [[11,12,13,14,15],[16,17,18,19,20]]])
+
+# for x in arr:
+#     for y in x:
+#         for z in y:
+#             print(z)
+
+
+# In a 3-D array it will go through all the 2-D arrays
+# Iterate on the elements of the following 3-D array
+
+# import numpy as np
+# arr = np.array([[[1,2,3],[4,5,6]], [[7,8,9],[10,11,12]]])
+
+# for x in arr:
+#     print(x)
+
+# To return the actual values, the scalars, we have to iterate the arrays in each dimension
+
+# for x in arr:
+#     for y in x:
+#         for z in y:
+#             print(z)
+
+#------------------------------------------------------------------------------
+# import numpy as np
+
+# arr = np.array([[[1,2],[3,4]], [[5,6],[7,8]]])
+
+# for x in np.nditer(arr):
+#     print(x)
+
+# new_arr = np.array([[[1, 2],[2,7]], [[85,96],[12,65]]])
+
+# for x in np.nditer(new_arr):
+#     print(x)
+
+# Iterate through the array as a string
+# import numpy as np
+
+# arr = np.array([1,2,3])
+
+# for x in np.nditer(arr, flags = ['buffered'], op_dtypes = ['S']):
+#     print(x)
+
+# import numpy as np 
+
+
+# We can use filtering and followed by iteration 
+# Iterate through every scalar element of the 2D array skipping 1 element
+
+# arr = np.array([[1, 2, 3, 4], [5, 6, 7, 8]])
+
+# for c in np.nditer(arr[:, ::2]):
+#     print(c)
+    
+#------------------------------------------------------------------------------
+# Enumeration means mentioning sequence number of something one by one
+
+# import numpy as np
+
+# arr = np.array([1, 2, 3])   # 1-D Array
+
+# for idx, x in np.ndenumerate(arr):
+#     print(idx, x)
+
+
+# newarr = np.array([[[1, 2, 3, 3,34,34],[4, 5, 6, 4,34,34]], [[7, 8, 9, 5,34,34], [10, 11, 12, 7,34,34]]])
+
+# for idx, x in np.ndenumerate(newarr):
+#     print(idx, x)
+
+# import numpy as np
+
+# arr = np.array([[1,2,3,4], [5,6,7,8]])
+
+# for idx, x in np.ndenumerate(arr):
+#     print(idx, x)
+    
+#------------------------------------------------------------------------------
+"""
+    Joining NumPy array 
+    - Joining means putting contents of two or more arrays in a single array 
+    - In SQL we join tables based on a key, whereas in NumPy we join arrays by axes.
+    - 
+"""
+# import numpy as np 
+
+# arr1 = np.array([1, 2, 3])
+
+# arr2 = np.array([4, 5, 6])
+
+# arr = np.concatenate((arr1, arr2))
+    
+# print(arr)
+    
+#------------------------------------------------------------------------------
+
+# import numpy as np
+
+# arr1 = np.array([[1, 2],[3, 4]])
+
+# arr2 = np.array([[5, 6],[7, 8]])    
+    
+# arr = np.concatenate((arr1, arr2), axis = 1)
+
+# print(arr)    
+    
+#------------------------------------------------------------------------------
+# Joining Arrays Using Stack Function 
+
+# Stacking is same as concatenation, the only difference is that stacking is done along a new axis. 
+
+# import numpy as np
+
+# arr1 = np.array([1, 2, 3])
+ 
+# arr2 = np.array([4, 5, 6])
+
+# arr = np.stack((arr1, arr2), axis = 1)
+    
+# # print(arr)
+
+# #------------------------------------------------------------------------------
+
+# import numpy as np
+
+# arr1 = np.array([1, 2, 3])
+# arr2 = np.array([4, 5, 6])
+# arr3 = np.array([10, 20, 30])
+
+# arr = np.hstack((arr1, arr2, arr3))
+
+# print(arr)
+
+"""
+    NOTE: hstack() to stack along rows
+          vstack() to stack along columns
+          dstack() to stack along height, which is the same as depth
+"""
+
+# import numpy as np
+
+# arr1 = np.array([1, 2, 3])
+# arr2 = np.array([4, 5, 6])
+# arr3 = np.array([10, 20, 30])
+
+# arr = np.vstack((arr1, arr2, arr3))
+
+# print(arr)
+
+#------------------------------------------------------------------------------
+# import numpy as np
+
+# arr = np.array([1,2,3,4,5,6])
+
+# newarr = np.array_split(arr, 3)
+# print(newarr)
+
+# # NOTE : The return value is a list containing three arrays 
+
+# import numpy as np
+
+# arr = np.array([1,2,3,4,5,6])
+
+# newarr = np.array_split(arr, 4)
+# print(newarr)
+
+#------------------------------------------------------------------------------
+# Split into arrays 
+
+# import numpy as np
+
+# arr = np.array([1,2,3,4,5,6])
+
+# newarr = np.array_split(arr, 3)
+
+# print(newarr[0])
+# print(newarr[1])
+# print(newarr[2])
+
+#------------------------------------------------------------------------------
+
+# import numpy as np
+
+# # arr = np.array([[1, 2], [3, 4], [5, 6], [7, 8], [9, 10], [11, 12]])
+
+# # newarr = np.array_split(arr, 3)
+
+# arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9], [10, 11, 12], [13,14,15], [16, 17, 18]])
+
+# newarr = np.hsplit(arr, 3)
+
+# print(newarr)
+
+# print(newarr[0])
+# print(newarr[1])
+# print(newarr[2])
+
+# #------------------------------------------------------------------------------
+# # Find the indexes where the value is 4:
+
+# import numpy as np
+
+# arr = np.array([1, 2, 3, 4, 5, 4, 4])
+
+# x = np.where(arr == 1)
+
+# print(x)
+
+# print(type(x))
+
+# # The example above will return a tuple, which means that the value 4 is present
+# # at index 3, 5, and 6
+
+# # Find the indexes where the values are even:
+    
+# import numpy as np
+
+# arr = np.array([1,2,3,4,5,6,7,8])
+
+# x = np.where(arr % 2 == 1)
+
+# print(x)
+
+# #------------------------------------------------------------------------------
+
+# # Find the indexes where the value 7 should be inserted
+
+# import numpy as np
+
+# arr = np.array([6, 7, 8, 9])
+
+# x = np.searchsorted(arr, 9)
+
+# print(x)
+
+# # Find the indexes where the value 7 should be inserted, starting from right 
+
+# import numpy as np
+
+# arr = np.array([6, 7, 8, 9])
+
+# x = np.searchsorted(arr, 7, side= 'right')
+
+# print(x)
+# #------------------------------------------------------------------------------
+
+# import numpy as np
+
+# arr = np.array([1, 3, 5, 7])
+
+# x = np.searchsorted(arr, [2, 4, 6])
+
+# print(x)
+
+# #------------------------------------------------------------------------------
+# # Sorting arrays 
+
+# # Sorting means putting elements in an ordered sequence 
+
+# import numpy as np
+
+# arr = np.array([3, 2, 0, 1])
+
+# print(np.sort(arr))
+
+# # Note: This method returns a copy of the array, leaving the original array unchanged.
+
+# #------------------------------------------------------------------------------
+
+# # You can also sort arrays of strings, or any other data type 
+
+# # Sort the array alphabetically 
+
+# import numpy as np 
+
+# arr = np.array(["banana", "cherry", "apple"])
+
+# print(np.sort(arr))
+
+# arr_new = np.array([True, False, True])
+
+# print(np.sort(arr_new))
+
+# arr = np.array([[3, 2, 4], [5, 0, 1]])
+
+# print(np.sort(arr))
+
+# #------------------------------------------------------------------------------
+# # NumPy Filter Array
+
+# # Create an array from the elements on index 0 and 2
+
+# import numpy as np
+
+# arr = np.array([41, 42, 43, 44])
+
+# x = [False, False, False, False]
+
+# newarr = arr[x]
+# print(newarr)
+
+# Create a filter array that will return only values higher than 42:
+    
+# import numpy as np
+
+# arr = np.array([10, 10, 4, 4])
+
+# # Create an empty list
+# filter_arr = []
+
+# # go through each element in array
+# for element in arr:
+#     # if the element is higher than 42, set the value is True, otherwise False
+#     if element > 42:
+#         filter_arr.append(True)
+#     else:
+#         filter_arr.append(False) 
+        
+# newarr = arr[filter_arr]
+
+# print(filter_arr)
+# print(newarr)
+
+
+# arr_new = np.array([150, 200, 250, 300, 400])
+
+# # Create an empty list 
+# filter_arr = []
+
+# # go through each element in arrat
+# for element in arr_new:
+#     # If the elements is higher than 200, set the value is True, otherwise False 
+#     if element > 200:
+#         filter_arr.append(True)
+#     else: 
+#         filter_arr.append(False)
+        
+# newarr = arr_new[filter_arr]
+
+# print(filter_arr)
+# print(newarr)
+
+# #------------------------------------------------------------------------------
+# # Create a filter array that will return only even elements from the original array:
+
+# import numpy as np
+
+# arr = np.array([1, 2, 3, 4, 5, 6, 7])
+
+# # Create an empry list 
+# filter_arr = []
+
+# # go through each element in arr
+# for element in arr:
+#     # If the element is completely divisible by 2, set the value to True, otherwise False 
+#     if element % 2 == 0:
+#         filter_arr.append(True)
+#     else:
+#         filter_arr.append(False)
+
+# newarr = arr[filter_arr]
+
+# print(filter_arr)
+# print(newarr)
+
+# #------------------------------------------------------------------------------
+# import numpy as np
+
+# arr = np.array([1, 2, 3, 4, 5, 6, 7])
+
+# # Create an empty list
+# filter_arr = []
+
+# # go through each element in arr
+# for element in arr:
+#   # if the element is completely divisble by 2, set the value to True, otherwise False
+#   if element % 2 != 0:
+#     filter_arr.append(True)
+#   else:
+#     filter_arr.append(False)
+
+# print("The array is: ", arr)
+
+# newarr = arr[filter_arr]
+
+# print(filter_arr)
+# print("The numbers are odd: ", newarr)
+
+#------------------------------------------------------------------------------
+# Generate a random integer from 0 to 100
+
+# from numpy import random
+
+# x = random.randint(100)
+
+# print(x)
+
+# i = 0
+
+# while(i < 100):
+#     x = random.randint(10000)
+#     print(x)
+#     i += 1
+
+#------------------------------------------------------------------------------
+# Pseude Random Numbers
+# Generate Random Float
+
+# The random module's rand() method returns a random float between 0 and 1
+# from numpy import random 
+
+# i = 0
+# while(i < 100):
+#     x = random.rand()
+#     print(x)
+#     i += 1 
+
+#------------------------------------------------------------------------------
+# In numpy we work with arrays, and you can use the two methods from the above examples to make random arrays 
+
+# Integers : The randint() method takes a size parameter where you can specify the shape of an array
+
+# Generate a 1D array containing 5 random integers from 0 to 100
+
+# from numpy import random 
+
+# x = random.randint(1000, size = (5))
+
+# print(x)
+
+# from numpy import random 
+
+# y = random.randint(1000, size = (100))
+
+# print(y)
+
+#------------------------------------------------------------------------------
+# Generate a 2D array with 3 rows, each row containing 5 random integers from 0 to 100
+
+# from numpy import random 
+
+# x = random.randint(100, size = (3, 5))
+
+# print(x)
+
+#------------------------------------------------------------------------------
+# The rand() method also allows you to specify the shape of the array
+
+# Generate a 1D array containing 5 random float 
+
+# from numpy import random 
+
+# x = random.rand(5)
+
+# print(x)
+
+# y = random.rand(100)
+# print(y)
+
+#------------------------------------------------------------------------------
+# Generate a 2D array eith 3 rows, each row containing 5 random numbers
+
+# from numpy import random 
+# y = random.rand(3 ,5)
+# print(y)
+# z = random.rand(3, 6)
+# print(z)
+
+#------------------------------------------------------------------------------
+# Generate Random number from array 
+
+# Return one of the values in an array 
+
+# from numpy import random 
+# x = random.choice([3,5,7,9])
+# print(x)
+# x = random.choice([78,595,632,1000,12524])
+# print(x)
+
+#------------------------------------------------------------------------------
+# The choice() method also allows you to return an array of values 
+# Add a size parameter to specify the shape pf the array
+
+# Generate a 2D array that consists of the values in the array parameter (3,5,7, and 9)
+
+# from numpy import random 
+# x =random.choice([30,50,70,90], size = (3, 5))
+# print(x)
+
+# #------------------------------------------------------------------------------
+# from numpy import random 
+# x = random.choice([3,5,7,9], p = [0.0, 0.0, 0.0, 1.0], size = (100))
+# print(x)
+
+# # The sum of all probability numbers should be 1
+# from numpy import random 
+# x = random.choice([3,5,7,9], p =[0.1, 0.3, 0.6, 0.0], size = (3,5))
+# print(x)
+
+#------------------------------------------------------------------------------
+# Randomly suffle elements of following array
+
+# from numpy import random
+# import numpy as np
+
+# arr = np.array([1, 2, 3, 4, 5])
+# random.shuffle(arr) 
+# print(arr)
+# The shuffle() method makes changes to the original array
+#------------------------------------------------------------------------------
+# Generate a random permutation of elements of following array
+
+# from numpy import random 
+# import numpy as np
+
+# arr = np.array([1,2,3,4,5])
+# print(random.permutation(arr))
+
+#------------------------------------------------------------------------------
+# import matplotlib.pyplot as plt
+# import seaborn as sns
+
+# sns.distplot([0, 10, 20, 30, 40, 50])
+
+# plt.show()
+
+#------------------------------------------------------------------------------
+
+# import matplotlib.pyplot as plt 
+# import seaborn as sns 
+
+# arr = [10, 20, 30, 40, 50, 60]
+# sns.distplot(arr, hist = False)
+# plt.show()
+
+#------------------------------------------------------------------------------
+# Generate a random normal distribution of size 2x3
+
+# from numpy import random
+
+# x = random.normal(size = (2, 3))
+
+# print(x)
+
+#------------------------------------------------------------------------------
+# Generate a random normal distribution of size 2 x 3 with mean at 1 and standard deviation of 2
+
+# from numpy import random
+
+# x = random.normal(loc = 1, scale = 2, size = (2, 3))
+
+# print(x)
+
+#------------------------------------------------------------------------------
+
+# from numpy import random 
+# import matplotlib.pyplot as plt
+# import seaborn as sns 
+
+# sns.distplot(random.normal(size = 50), hist=False)
+# plt.show()
+
+#------------------------------------------------------------------------------
+# Given 10 trials for coins toss generate 10 data points 
+
+# from numpy import random 
+# import matplotlib.pyplot as plt
+# import seaborn as sns 
+ 
+# sns.distplot(random.binomial(n = 10, p = 0.5, size = 2000), hist=True, kde=False)
+# plt.show()
+
+#------------------------------------------------------------------------------
+# from numpy import random
+# import matplotlib.pyplot as plt
+# import seaborn as sns 
+
+# sns.distplot(random.normal(loc = 50, scale = 5, size = 1000), hist=False, label='normal')
+# sns.distplot(random.binomial(n = 100, p = 0.5, size = 1000), hist=False, label='binomial')
+# plt.show()
+
+#------------------------------------------------------------------------------
+# from numpy import random
+# import matplotlib.pyplot as plt
+# import seaborn as sns
+
+# sns.distplot(random.normal(loc=50, scale=5, size=1000), hist=False, label='normal')
+# sns.distplot(random.binomial(n=100, p=0.5, size=1000), hist=False, label='binomial')
+# plt.show()
+
+#------------------------------------------------------------------------------
+# from numpy import random
+# import matplotlib.pyplot as plt
+# import seaborn as sns 
+ 
+# sns.distplot(random.poisson(lam=2, size=1000), kde=False)
+# plt.show()
+
+#------------------------------------------------------------------------------
+
+# from numpy import random 
+# import matplotlib.pyplot as plt 
+# import seaborn as sns 
+
+# sns.distplot(random.normal(loc = 50, scale = 7, size = 1000), hist = False, label='normal')
+# sns.distplot(random.poisson(lam = 50, size = 1000), hist=False, label='poisson')
+# plt.show()
+
+#------------------------------------------------------------------------------
+
+# from numpy import random 
+# import matplotlib.pyplot as plt
+# import seaborn as sns
+
+# sns.distplot(random.binomial(n = 1000, p = 0.01, size = 1000), hist=False, label='binomial')
+# sns.distplot(random.poisson(lam = 10, size = 1000), hist=False, label='poisson')
+# plt.show()
+
+#------------------------------------------------------------------------------
+
+# from numpy import random 
+
+# x = random.uniform(size=(2, 3))
+# print(x)
+
+# #------------------------------------------------------------------------------
+# # Visualization of Uniform Distribution 
+
+# from numpy import random 
+# import matplotlib.pyplot as plt 
+# import seaborn as sns 
+
+# sns.distplot(random.uniform(size = 1000), hist = False)
+# plt.show()
+
+#------------------------------------------------------------------------------
+
+# # Draw 2x3 samples from a logistic distribution with mean at 1 and stddev 2.0
+# from numpy import random
+
+# x = random.logistic(loc = 1, scale = 2, size =(2,3))
+# print(x)
+
+# Visualization of logistic distribution 
+
+# from numpy import random
+# import matplotlib.pyplot as plt
+# import seaborn as sns 
+
+# sns.distplot(random.logistic(size = 1000), hist= True)
+# plt.show()
+
+#------------------------------------------------------------------------------
+
+# from numpy import random
+# import matplotlib.pyplot as plt 
+# import seaborn as sns 
+
+# sns.distplot(random.normal(scale = 2, size = 1000), hist= True, label='normal')
+# sns.distplot(random.logistic(size = 1000), hist= True, label='logistic')
+# plt.show()
+
+#------------------------------------------------------------------------------
+# Draw out a sample for dice roll 
+
+# from numpy import random 
+
+# x = random.multinomial(n = 6, pvals = [1/6, 1/6, 1/6, 1/6, 1/6, 1/6])
+# print(x)
+
+# #------------------------------------------------------------------------------
+
+# from numpy import random 
+
+# x = random.exponential(scale = 2, size = (5, 5))
+# print(x)
+
+#------------------------------------------------------------------------------
+# Visualization of Exponential Distribution 
+
+# from numpy import random
+# import matplotlib.pyplot as plt
+# import seaborn as sns 
+
+# sns.distplot(random.exponential(size = 1000), hist= True)
+# plt.show()
+
+#------------------------------------------------------------------------------
+
+# I am in The Chi Square Distribution 
+
+# Draw out a sample for chi squared distribution with digree of freedom 2 with size 2x3
+
+# from numpy import random
+
+# x = random.chisquare(df = 2, size = (2, 3))
+# print(x)
+
+# #------------------------------------------------------------------------------
+
+# # Visualization of Chi Square Distribution 
+
+# from numpy import random 
+# import matplotlib.pyplot as plt
+# import seaborn as sns 
+
+# sns.distplot(random.chisquare(df = 1, size = 1), hist=False)
+# plt.show()
+
+#------------------------------------------------------------------------------
+
+# Rayleigh distribution is used in signal processing 
+# It has two parameters: -Scale: (Standart Deviation) decide how flat the distribution will be default 1.0
+# Size : The shape of the returned array
+
+# from numpy import random 
+# import matplotlib.pyplot as plt 
+# import seaborn as sns 
+  
+# sns.distplot(random.rayleigh(size = 1000), hist=True)
+# plt.show()
+
+#------------------------------------------------------------------------------
+# Pareto Distribution 
+
+# from numpy import random
+
+# x = random.pareto(a =  2, size = (3, 3))
+# print(x)
+
+# Visualization of Pareto Distribution 
+
+# from numpy import random
+# import matplotlib.pyplot as plt 
+# import seaborn as sns 
+
+# sns.distplot(random.pareto(a=2, size=1000), kde=False)
+# plt.show()
+
+#------------------------------------------------------------------------------
+# from numpy import random 
+
+# x = random.zipf(a = 2, size = (3, 3))
+# print(x)
+
+#------------------------------------------------------------------------------
+# # Sample 1000 points but plotting only ones with value < 10 for more meaningful chart
+
+# from numpy import random 
+# import matplotlib.pyplot as plt
+# import seaborn as sns 
+
+# x = random.zipf(a = 2, size = 10000)
+# sns.distplot(x[x < 10], kde = False)
+# plt.show()
+
+#------------------------------------------------------------------------------
+# Without ufunc, we can use Python's built-in zip() method:
+    
+# x = [10, 2, 3, 4]
+# y = [4, 5, 6, 7]
+# z = []
+
+# for i, j in zip(x, y):
+#     z.append(i + j)
+# print(z)
+
+# x = [10, 20, 30, 40]
+# y = [100, 100, 100, 100]
+# z = []
+
+# for i, j in zip(x, y):
+#     z.append(i + j)
+# print(z)
+
+# # Numpy has a ufunc for this, called add(x, y) that will produce the same result 
+
+# import numpy as np
+
+# x = [10, 2, 3, 4]
+# y = [40, 5, 6, 7]
+# z = np.add(x, y)
+# print(z)
+
+#------------------------------------------------------------------------------
+
 import numpy as np 
 
+def myadd(x, y):
+    return x + y
+
+myadd = np.frompyfunc(myadd, 2, 1)
+print(myadd([1, 2, 3, 4], [5, 6, 7, 8]))
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+
+def myadd(a, b):
+    return a + b
+
+myadd = np.frompyfunc(myadd, 2, 1)
+print(myadd([10, 20, 30, 40], [50, 60, 70, 80]))
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+
+print(type(np.add))
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+print(type(np.concatenate))
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+
+if type(np.add) == np.ufunc:
+    print('add is ufunc')
+else:
+    print('add is not ufunc')
+
+if type(np.concatenate) == np.ufunc:
+    print('concatenate is ufunc')
+else:
+    print("concatenate is not ufunc")
+
+#------------------------------------------------------------------------------
+import numpy as np
+
+arr1 = np.array([10, 11, 12, 13, 14, 15])
+arr2 = np.array([20, 21, 22, 23, 24, 25])
+
+newarr = np.add(arr1, arr2)
+print(newarr)
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+
+arr1 = np.array([10, 20, 30, 40, 50, 60])
+arr2 = np.array([20, 21, 22, 23, 24, 25])
+
+newarr = np.subtract(arr1, arr2)
+print(newarr)
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+
+arr1 = np.array([10, 20, 30, 40, 50, 60])
+arr2 = np.array([20, 21, 22, 23, 24, 25])
+newarr = np.multiply(arr1, arr2)
+print(newarr)
+
+#------------------------------------------------------------------------------
+
+import numpy as np 
+
+arr1 = np.array([10, 20, 30, 40, 50, 60])
+arr2 = np.array([3, 5, 10, 8, 2, 33])
+
+newarr = np.divide(arr1, arr2)
+print(newarr)
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+
+arr1 = np.array([10, 20, 30, 40, 50, 60])
+arr2 = np.array([3, 5, 6, 8, 2, 33])
+newarr = np.power(arr1, arr2)
+print(newarr)
+
+#------------------------------------------------------------------------------
+
+import numpy as np 
+
+arr1 = np.array([10, 20, 30, 40, 50, 60])
+arr2 = np.array([3, 7, 9, 8, 2, 33])
+newarr = np.remainder(arr1, arr2)
+print(newarr)
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+
+arr1 = np.array([10, 20, 30, 40, 50, 60])
+arr2 = np.array([3,7,9,8,2,33])
+
+newarr = np.divmod(arr1, arr2)
+print(newarr)
+
+#------------------------------------------------------------------------------
+# Absolute values 
+
+import numpy as np
+
+arr = np.array([-1, -2, 1, 2, 3, -4])
+newarr = np.absolute(arr)
+print(newarr)
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+
+arr = np.fix([-3.1666, 3.6667])
+print(arr)
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+
+arr = np.around(3.1666, 1)
+print(arr)
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+
+arr = np.floor([-4.9, 3.6667])
+print(arr)
+
+#------------------------------------------------------------------------------
+import numpy as np
+
+arr = np.ceil([-3.1666, 3.6667])
+print(arr)
+
+#------------------------------------------------------------------------------
+# Log at Base 2
+
+# import numpy as np
+
+# arr = np.arange(1, 100)
+# print(np.log2(arr))
+
+#------------------------------------------------------------------------------
+# Log at Base 10
+
+import numpy as np
+
+arr = np.arange(1, 1000)
+print(np.log10(arr))
+
+#------------------------------------------------------------------------------
+# Natural Log, or Log at Base e
+
+import numpy as np
+
+arr = np.arange(1, 10)
+print(np.log(arr))
+
+#------------------------------------------------------------------------------
+# Log at Any Base 
+
+from math import log
+import numpy as np
+
+nplog = np.frompyfunc(log, 2, 1)
+print(nplog(100, 15))
+
+#------------------------------------------------------------------------------
+import numpy as np
+
+arr1 = np.array([1,2,3])
+arr2 = np.array([1,2,3])
+
+newarr = np.add(arr1,arr2)
+print(newarr)
+
+#------------------------------------------------------------------------------
+
+import numpy as np 
+
+arr1 = np.array([1,2,3])
+arr2 = np.array([1,2,3])
+
+newarr = np.sum([arr1, arr2])
+print(newarr)
+
+#------------------------------------------------------------------------------
+
+# Summation over an Axis 
+
+import numpy as np
+
+arr1 = np.array([10,20,30])
+arr2 = np.array([1,2,3])
+
+newarr = np.sum([arr1, arr2], axis=1)
+print(newarr)
+
+#------------------------------------------------------------------------------
+# Cummulative Sum 
+
+import numpy as np
+
+arr = np.array([1,2,3])
+newarr = np.cumsum(arr)
+
+print(newarr)
+
+arrnew = np.array([1,2,3,4,5,6])
+newarr = np.cumsum(arrnew)
+print(newarr)
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+
 arr = np.array([1,2,3,4,5])
+x = np.prod(arr)
+print(x)
 
-x = arr.copy()
-y = arr.view()
+# 1*2*3*4 = 24
 
-print(x.base)
-print(y.base)
+# Find the product of the elements of two array 
+
+import numpy as np
+
+arr1 = np.array([1,2,3,4])
+arr2 = np.array([5,6,7,8])
+
+x = np.prod([arr1, arr2], axis=1)
+print(x)
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+
+arr = np.array([5,6,7,8])
+
+newarr = np.cumprod(arr)
+print(newarr)
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+
+arr = np.array([10, 15, 25, 5])
+
+newarr = np.diff(arr)
+print(newarr)
+
+#------------------------------------------------------------------------------
+import numpy as np
+
+arr = np.array([10, 15,25,5])
+newarr = np.diff(arr, n=2)
+print(newarr)
+
+#------------------------------------------------------------------------------
+# LCM (Lowest Common Multiple)
+
+import numpy as np
+
+num1 = 4
+num2 = 5
+
+x = np.lcm(num1, num2)
+print(x)
+
+#------------------------------------------------------------------------------
+# Finding LCM in Arrays
+
+import numpy as np
+
+arr = np.array([3,6,9])
+
+x = np.lcm.reduce(arr)
+print(x)
+
+#------------------------------------------------------------------------------
+
+# GCD (Greatest Common Denominator)
+
+import numpy as np
+
+num1 = 6
+num2 = 9
+
+x = np.gcd(num1, num2)
+print(x)
+
+#------------------------------------------------------------------------------
+import numpy as np
+
+arr = np.array([20, 8, 32, 36, 16])
+
+x = np.gcd.reduce(arr)
+print(x)
+
+#------------------------------------------------------------------------------
+# Trigonometric Functions 
+
+import numpy as np
+
+x = np.sin(np.pi/2)
+print(x)
+
+arr = np.array([np.pi/2, np.pi/3, np.pi/4, np.pi/5])
+
+x = np.sin(arr)
+print(x)
+
+print(np.pi)
+
+#------------------------------------------------------------------------------
+
+# Convert Degrees into radians
+
+import numpy as np
+
+arr = np.array([90, 180, 270, 360])
+x = np.deg2rad(arr)
+print(x)
+
+# Convert Degrees into radians 
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+
+arr = np.array([np.pi/2, np.pi, 1.5*np.pi, 2*np.pi])
+x = np.rad2deg(arr)
+print(x)
+
+#------------------------------------------------------------------------------
+
+# Find the angle of 1.0
+
+import numpy as np 
+
+x = np.arcsin(1.0)
+print(x)
+
+#------------------------------------------------------------------------------
+x = np.rad2deg(1.0)
+print(x)
+#------------------------------------------------------------------------------
+# Angles of each value in arrays 
+
+import numpy as np
+
+arr = np.array([1, -1, 0.1])
+
+x = np.arcsin(arr)
+print(x)
+#------------------------------------------------------------------------------
+
+import numpy as np 
+
+base = 3 
+perp = 4
+
+x = np.hypot(base, perp)
+print(x)
+#------------------------------------------------------------------------------
+
+import numpy as np
+
+x = np.sinh(np.pi/2)
+print(x)
+
+#------------------------------------------------------------------------------
+# Find cosh values for all of the values in arr
+
+import numpy as np
+
+arr = np.array([np.pi/2, np.pi/3, np.pi/4, np.pi/5])
+x = np.cosh(arr)
+print(x)
+
+#------------------------------------------------------------------------------
+ 
+import numpy as np
+
+x = np.arcsinh(1.0) 
+print(x)
+
+#------------------------------------------------------------------------------
+# Find the Each Value in Array 
+
+import numpy as np
+
+arr = np.array([0.1, 0.2, 0.5])
+x = np.arctanh(arr)
+print(x)
+
+#------------------------------------------------------------------------------
+import numpy as np
+
+arr = np.array([1, 1, 1, 2, 3, 4, 5, 5, 6, 7])
+a = np.unique(arr)
+print(a)
+
+#------------------------------------------------------------------------------
+
+import numpy as np 
+
+arr1 = np.array([1,2,3,4])
+arr2 = np.array([3,4,5,6])
+
+newarr = np.union1d(arr1, arr2)
+print(newarr)
+
+#------------------------------------------------------------------------------
+# Finding Intersection 
+
+import numpy as np
+
+arr1 = np.array([1, 2, 3, 4])
+arr2 = np.array([3, 4, 5, 6])
+
+newarr = np.intersect1d(arr1, arr2, assume_unique=True)
+print(newarr)
+
+#------------------------------------------------------------------------------
+
+import numpy as np
+
+set1 = np.array([1,2,3,4])
+set2 = np.array([3,4,5,6])
+
+newarr = np.setdiff1d(set1, set2, assume_unique=True)
+print(newarr)
+
+#------------------------------------------------------------------------------
+import numpy as np 
+
+set1 = np.array([1,2,3,4])
+set2 = np.array([3,4,5,6])
+
+newarr = np.setxor1d(set1, set2, assume_unique=True)
+print(newarr)
+
+#------------------------------------------------------------------------------
 
 
 
@@ -5583,40 +6934,92 @@ print(y.base)
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
 
 
