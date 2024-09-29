@@ -7112,49 +7112,70 @@ print(np.sum(stats, axis=0))
     
 # Reorganizing arrays 
 
-before = np.array([[1,2,3,4],[5,6,7,8]])
-print(before)
+# before = np.array([[1,2,3,4],[5,6,7,8]])
+# print(before)
 
-after = before.reshape((4, 2))
-print(after)
+# after = before.reshape((2, 3))
+# print(after)
     
+# Vertically stacking vectors
+
+v1 = np.array([1,2,3,4])
+v2 = np.array([5,6,7,8])
+
+newarr = np.vstack([v1, v2,v2,v2,v1])    
+print(newarr)
+
+# Horizontal stacks are pretty similar 
+
+h1 = np.ones((2,4))
+h2 = np.zeros((2,2))    
+   
+print(h1) 
+print(h2)
     
-    
-    
-    
-    
-    
-    
-    
-    
+horizontalStack = np.hstack((h1,h2))
+print(horizontalStack)
 
+#-----------------------------------------------------------------------------
+# Load data from file 
+# Miscellaneous
+ 
+# print(np.genfromtxt(r'C:\Users\User\Desktop\data.txt', delimiter=','))
 
+fileData = np.genfromtxt(r'C:\Users\User\Desktop\data.txt', delimiter=',')
+print(fileData.astype('int32'))
+fileData = fileData.astype('int32')
+# print(fileData)
 
+## Boolean Masking and Advanced indexing 
 
+# print(fileData > 50)
+# print(fileData[fileData > 50])
 
+# You can index eith a list in Python 
 
+# a = np.array([1,2,3,4,5,6,7,8,9])
+# print(a[[1,2,8]])
 
+# print(np.all (fileData > 50, axis=1))
+ 
+print((~ (fileData > 50) & (fileData < 100)))
 
+custom_matrix = np.array([[1, 2, 3, 4, 5],
+                          [6, 7, 8, 9, 10],
+                          [11,12,13,14,15],
+                          [16,17,18,19,20],
+                          [21,22,23,24,25],
+                          [26,27,28,29,30]])
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+print(custom_matrix)
+b = custom_matrix[2:4, 0:2]
+print(b)
+c = custom_matrix[[0,1,2,3], [1,2,3,4]]
+print(c)
+d = custom_matrix[[0,4,5], 3:]
+print(d)
 
 
 
