@@ -6457,150 +6457,150 @@ thisList = ["apple", "banana", "cherry"]
 
 #------------------------------------------------------------------------------
 
-import numpy as np 
+# import numpy as np 
 
-def myadd(x, y):
-    return x + y
+# def myadd(x, y):
+#     return x + y
 
-myadd = np.frompyfunc(myadd, 2, 1)
-print(myadd([1, 2, 3, 4], [5, 6, 7, 8]))
+# myadd = np.frompyfunc(myadd, 2, 1)
+# print(myadd([1, 2, 3, 4], [5, 6, 7, 8]))
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-def myadd(a, b):
-    return a + b
+# def myadd(a, b):
+#     return a + b
 
-myadd = np.frompyfunc(myadd, 2, 1)
-print(myadd([10, 20, 30, 40], [50, 60, 70, 80]))
+# myadd = np.frompyfunc(myadd, 2, 1)
+# print(myadd([10, 20, 30, 40], [50, 60, 70, 80]))
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-print(type(np.add))
+# print(type(np.add))
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np
-print(type(np.concatenate))
+# import numpy as np
+# print(type(np.concatenate))
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-if type(np.add) == np.ufunc:
-    print('add is ufunc')
-else:
-    print('add is not ufunc')
+# if type(np.add) == np.ufunc:
+#     print('add is ufunc')
+# else:
+#     print('add is not ufunc')
 
-if type(np.concatenate) == np.ufunc:
-    print('concatenate is ufunc')
-else:
-    print("concatenate is not ufunc")
+# if type(np.concatenate) == np.ufunc:
+#     print('concatenate is ufunc')
+# else:
+#     print("concatenate is not ufunc")
 
-#------------------------------------------------------------------------------
-import numpy as np
+# #------------------------------------------------------------------------------
+# import numpy as np
 
-arr1 = np.array([10, 11, 12, 13, 14, 15])
-arr2 = np.array([20, 21, 22, 23, 24, 25])
+# arr1 = np.array([10, 11, 12, 13, 14, 15])
+# arr2 = np.array([20, 21, 22, 23, 24, 25])
 
-newarr = np.add(arr1, arr2)
-print(newarr)
+# newarr = np.add(arr1, arr2)
+# print(newarr)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-arr1 = np.array([10, 20, 30, 40, 50, 60])
-arr2 = np.array([20, 21, 22, 23, 24, 25])
+# arr1 = np.array([10, 20, 30, 40, 50, 60])
+# arr2 = np.array([20, 21, 22, 23, 24, 25])
 
-newarr = np.subtract(arr1, arr2)
-print(newarr)
+# newarr = np.subtract(arr1, arr2)
+# print(newarr)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-arr1 = np.array([10, 20, 30, 40, 50, 60])
-arr2 = np.array([20, 21, 22, 23, 24, 25])
-newarr = np.multiply(arr1, arr2)
-print(newarr)
+# arr1 = np.array([10, 20, 30, 40, 50, 60])
+# arr2 = np.array([20, 21, 22, 23, 24, 25])
+# newarr = np.multiply(arr1, arr2)
+# print(newarr)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np 
+# import numpy as np 
 
-arr1 = np.array([10, 20, 30, 40, 50, 60])
-arr2 = np.array([3, 5, 10, 8, 2, 33])
+# arr1 = np.array([10, 20, 30, 40, 50, 60])
+# arr2 = np.array([3, 5, 10, 8, 2, 33])
 
-newarr = np.divide(arr1, arr2)
-print(newarr)
+# newarr = np.divide(arr1, arr2)
+# print(newarr)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-arr1 = np.array([10, 20, 30, 40, 50, 60])
-arr2 = np.array([3, 5, 6, 8, 2, 33])
-newarr = np.power(arr1, arr2)
-print(newarr)
+# arr1 = np.array([10, 20, 30, 40, 50, 60])
+# arr2 = np.array([3, 5, 6, 8, 2, 33])
+# newarr = np.power(arr1, arr2)
+# print(newarr)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np 
+# import numpy as np 
 
-arr1 = np.array([10, 20, 30, 40, 50, 60])
-arr2 = np.array([3, 7, 9, 8, 2, 33])
-newarr = np.remainder(arr1, arr2)
-print(newarr)
+# arr1 = np.array([10, 20, 30, 40, 50, 60])
+# arr2 = np.array([3, 7, 9, 8, 2, 33])
+# newarr = np.remainder(arr1, arr2)
+# print(newarr)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-arr1 = np.array([10, 20, 30, 40, 50, 60])
-arr2 = np.array([3,7,9,8,2,33])
+# arr1 = np.array([10, 20, 30, 40, 50, 60])
+# arr2 = np.array([3,7,9,8,2,33])
 
-newarr = np.divmod(arr1, arr2)
-print(newarr)
+# newarr = np.divmod(arr1, arr2)
+# print(newarr)
 
-#------------------------------------------------------------------------------
-# Absolute values 
+# #------------------------------------------------------------------------------
+# # Absolute values 
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([-1, -2, 1, 2, 3, -4])
-newarr = np.absolute(arr)
-print(newarr)
+# arr = np.array([-1, -2, 1, 2, 3, -4])
+# newarr = np.absolute(arr)
+# print(newarr)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-arr = np.fix([-3.1666, 3.6667])
-print(arr)
+# arr = np.fix([-3.1666, 3.6667])
+# print(arr)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-arr = np.around(3.1666, 1)
-print(arr)
+# arr = np.around(3.1666, 1)
+# print(arr)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-arr = np.floor([-4.9, 3.6667])
-print(arr)
+# arr = np.floor([-4.9, 3.6667])
+# print(arr)
 
-#------------------------------------------------------------------------------
-import numpy as np
+# #------------------------------------------------------------------------------
+# import numpy as np
 
-arr = np.ceil([-3.1666, 3.6667])
-print(arr)
+# arr = np.ceil([-3.1666, 3.6667])
+# print(arr)
 
 #------------------------------------------------------------------------------
 # Log at Base 2
@@ -6613,403 +6613,510 @@ print(arr)
 #------------------------------------------------------------------------------
 # Log at Base 10
 
-import numpy as np
+# import numpy as np
 
-arr = np.arange(1, 1000)
-print(np.log10(arr))
+# arr = np.arange(1, 1000)
+# print(np.log10(arr))
 
-#------------------------------------------------------------------------------
-# Natural Log, or Log at Base e
+# #------------------------------------------------------------------------------
+# # Natural Log, or Log at Base e
 
-import numpy as np
+# import numpy as np
 
-arr = np.arange(1, 10)
-print(np.log(arr))
+# arr = np.arange(1, 10)
+# print(np.log(arr))
 
-#------------------------------------------------------------------------------
-# Log at Any Base 
+# #------------------------------------------------------------------------------
+# # Log at Any Base 
 
-from math import log
-import numpy as np
+# from math import log
+# import numpy as np
 
-nplog = np.frompyfunc(log, 2, 1)
-print(nplog(100, 15))
+# nplog = np.frompyfunc(log, 2, 1)
+# print(nplog(100, 15))
 
-#------------------------------------------------------------------------------
-import numpy as np
+# #------------------------------------------------------------------------------
+# import numpy as np
 
-arr1 = np.array([1,2,3])
-arr2 = np.array([1,2,3])
+# arr1 = np.array([1,2,3])
+# arr2 = np.array([1,2,3])
 
-newarr = np.add(arr1,arr2)
-print(newarr)
+# newarr = np.add(arr1,arr2)
+# print(newarr)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np 
+# import numpy as np 
 
-arr1 = np.array([1,2,3])
-arr2 = np.array([1,2,3])
+# arr1 = np.array([1,2,3])
+# arr2 = np.array([1,2,3])
 
-newarr = np.sum([arr1, arr2])
-print(newarr)
+# newarr = np.sum([arr1, arr2])
+# print(newarr)
 
 #------------------------------------------------------------------------------
 
 # Summation over an Axis 
 
-import numpy as np
+# import numpy as np
 
-arr1 = np.array([10,20,30])
-arr2 = np.array([1,2,3])
+# arr1 = np.array([10,20,30])
+# arr2 = np.array([1,2,3])
 
-newarr = np.sum([arr1, arr2], axis=1)
-print(newarr)
+# newarr = np.sum([arr1, arr2], axis=1)
+# print(newarr)
 
-#------------------------------------------------------------------------------
-# Cummulative Sum 
+# #------------------------------------------------------------------------------
+# # Cummulative Sum 
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([1,2,3])
-newarr = np.cumsum(arr)
+# arr = np.array([1,2,3])
+# newarr = np.cumsum(arr)
 
-print(newarr)
+# print(newarr)
 
-arrnew = np.array([1,2,3,4,5,6])
-newarr = np.cumsum(arrnew)
-print(newarr)
+# arrnew = np.array([1,2,3,4,5,6])
+# newarr = np.cumsum(arrnew)
+# print(newarr)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([1,2,3,4,5])
-x = np.prod(arr)
-print(x)
+# arr = np.array([1,2,3,4,5])
+# x = np.prod(arr)
+# print(x)
 
-# 1*2*3*4 = 24
+# # 1*2*3*4 = 24
 
-# Find the product of the elements of two array 
+# # Find the product of the elements of two array 
 
-import numpy as np
+# import numpy as np
 
-arr1 = np.array([1,2,3,4])
-arr2 = np.array([5,6,7,8])
+# arr1 = np.array([1,2,3,4])
+# arr2 = np.array([5,6,7,8])
 
-x = np.prod([arr1, arr2], axis=1)
-print(x)
+# x = np.prod([arr1, arr2], axis=1)
+# print(x)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([5,6,7,8])
+# arr = np.array([5,6,7,8])
 
-newarr = np.cumprod(arr)
-print(newarr)
+# newarr = np.cumprod(arr)
+# print(newarr)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([10, 15, 25, 5])
+# arr = np.array([10, 15, 25, 5])
 
-newarr = np.diff(arr)
-print(newarr)
+# newarr = np.diff(arr)
+# print(newarr)
 
-#------------------------------------------------------------------------------
-import numpy as np
+# #------------------------------------------------------------------------------
+# import numpy as np
 
-arr = np.array([10, 15,25,5])
-newarr = np.diff(arr, n=2)
-print(newarr)
+# arr = np.array([10, 15,25,5])
+# newarr = np.diff(arr, n=2)
+# print(newarr)
 
-#------------------------------------------------------------------------------
-# LCM (Lowest Common Multiple)
+# #------------------------------------------------------------------------------
+# # LCM (Lowest Common Multiple)
 
-import numpy as np
+# import numpy as np
 
-num1 = 4
-num2 = 5
+# num1 = 4
+# num2 = 5
 
-x = np.lcm(num1, num2)
-print(x)
+# x = np.lcm(num1, num2)
+# print(x)
 
-#------------------------------------------------------------------------------
-# Finding LCM in Arrays
+# #------------------------------------------------------------------------------
+# # Finding LCM in Arrays
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([3,6,9])
+# arr = np.array([3,6,9])
 
-x = np.lcm.reduce(arr)
-print(x)
+# x = np.lcm.reduce(arr)
+# print(x)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-# GCD (Greatest Common Denominator)
+# # GCD (Greatest Common Denominator)
 
-import numpy as np
+# import numpy as np
 
-num1 = 6
-num2 = 9
+# num1 = 6
+# num2 = 9
 
-x = np.gcd(num1, num2)
-print(x)
+# x = np.gcd(num1, num2)
+# print(x)
 
-#------------------------------------------------------------------------------
-import numpy as np
+# #------------------------------------------------------------------------------
+# import numpy as np
 
-arr = np.array([20, 8, 32, 36, 16])
+# arr = np.array([20, 8, 32, 36, 16])
 
-x = np.gcd.reduce(arr)
-print(x)
+# x = np.gcd.reduce(arr)
+# print(x)
 
-#------------------------------------------------------------------------------
-# Trigonometric Functions 
+# #------------------------------------------------------------------------------
+# # Trigonometric Functions 
 
-import numpy as np
+# import numpy as np
 
-x = np.sin(np.pi/2)
-print(x)
+# x = np.sin(np.pi/2)
+# print(x)
 
-arr = np.array([np.pi/2, np.pi/3, np.pi/4, np.pi/5])
+# arr = np.array([np.pi/2, np.pi/3, np.pi/4, np.pi/5])
 
-x = np.sin(arr)
-print(x)
+# x = np.sin(arr)
+# print(x)
 
-print(np.pi)
+# print(np.pi)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-# Convert Degrees into radians
+# # Convert Degrees into radians
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([90, 180, 270, 360])
-x = np.deg2rad(arr)
-print(x)
+# arr = np.array([90, 180, 270, 360])
+# x = np.deg2rad(arr)
+# print(x)
 
-# Convert Degrees into radians 
+# # Convert Degrees into radians 
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([np.pi/2, np.pi, 1.5*np.pi, 2*np.pi])
-x = np.rad2deg(arr)
-print(x)
+# arr = np.array([np.pi/2, np.pi, 1.5*np.pi, 2*np.pi])
+# x = np.rad2deg(arr)
+# print(x)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
 
-# Find the angle of 1.0
+# # Find the angle of 1.0
 
-import numpy as np 
+# import numpy as np 
 
-x = np.arcsin(1.0)
-print(x)
+# x = np.arcsin(1.0)
+# print(x)
 
-#------------------------------------------------------------------------------
-x = np.rad2deg(1.0)
-print(x)
-#------------------------------------------------------------------------------
-# Angles of each value in arrays 
+# #------------------------------------------------------------------------------
+# x = np.rad2deg(1.0)
+# print(x)
+# #------------------------------------------------------------------------------
+# # Angles of each value in arrays 
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([1, -1, 0.1])
+# arr = np.array([1, -1, 0.1])
 
-x = np.arcsin(arr)
-print(x)
-#------------------------------------------------------------------------------
+# x = np.arcsin(arr)
+# print(x)
+# #------------------------------------------------------------------------------
 
-import numpy as np 
+# import numpy as np 
 
-base = 3 
-perp = 4
+# base = 3 
+# perp = 4
 
-x = np.hypot(base, perp)
-print(x)
-#------------------------------------------------------------------------------
+# x = np.hypot(base, perp)
+# print(x)
+# #------------------------------------------------------------------------------
 
-import numpy as np
+# import numpy as np
 
-x = np.sinh(np.pi/2)
-print(x)
+# x = np.sinh(np.pi/2)
+# print(x)
 
-#------------------------------------------------------------------------------
-# Find cosh values for all of the values in arr
+# #------------------------------------------------------------------------------
+# # Find cosh values for all of the values in arr
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([np.pi/2, np.pi/3, np.pi/4, np.pi/5])
-x = np.cosh(arr)
-print(x)
+# arr = np.array([np.pi/2, np.pi/3, np.pi/4, np.pi/5])
+# x = np.cosh(arr)
+# print(x)
 
-#------------------------------------------------------------------------------
+# #------------------------------------------------------------------------------
  
-import numpy as np
+# import numpy as np
 
-x = np.arcsinh(1.0) 
-print(x)
+# x = np.arcsinh(1.0) 
+# print(x)
+
+# #------------------------------------------------------------------------------
+# # Find the Each Value in Array 
+
+# import numpy as np
+
+# arr = np.array([0.1, 0.2, 0.5])
+# x = np.arctanh(arr)
+# print(x)
+
+# #------------------------------------------------------------------------------
+# import numpy as np
+
+# arr = np.array([1, 1, 1, 2, 3, 4, 5, 5, 6, 7])
+# a = np.unique(arr)
+# print(a)
+
+# #------------------------------------------------------------------------------
+
+# import numpy as np 
+
+# arr1 = np.array([1,2,3,4])
+# arr2 = np.array([3,4,5,6])
+
+# newarr = np.union1d(arr1, arr2)
+# print(newarr)
+
+# #------------------------------------------------------------------------------
+# # Finding Intersection 
+
+# import numpy as np
+
+# arr1 = np.array([1, 2, 3, 4])
+# arr2 = np.array([3, 4, 5, 6])
+
+# newarr = np.intersect1d(arr1, arr2, assume_unique=True)
+# print(newarr)
+
+# #------------------------------------------------------------------------------
+
+# import numpy as np
+
+# set1 = np.array([1,2,3,4])
+# set2 = np.array([3,4,5,6])
+
+# newarr = np.setdiff1d(set1, set2, assume_unique=True)
+# print(newarr)
+
+# #------------------------------------------------------------------------------
+# import numpy as np 
+
+# set1 = np.array([1,2,3,4])
+# set2 = np.array([3,4,5,6])
+
+# newarr = np.setxor1d(set1, set2, assume_unique=True)
+# print(newarr)
 
 #------------------------------------------------------------------------------
-# Find the Each Value in Array 
+# NumPy Tutorial
 
 import numpy as np
 
-arr = np.array([0.1, 0.2, 0.5])
-x = np.arctanh(arr)
-print(x)
+a = np.array([1, 2, 3], dtype = 'int32')
+print(a)
+b = np.array([[9.0, 8.0, 7.0],[6.0, 5.0, 4.0]])
+print(b)
 
-#------------------------------------------------------------------------------
-import numpy as np
+# Get dimension 
+print(a.ndim)  
+print(b.ndim)
+print(a.shape)
+print(b.shape)
 
-arr = np.array([1, 1, 1, 2, 3, 4, 5, 5, 6, 7])
-a = np.unique(arr)
+# Get Type 
+print(a.dtype)
+print(b.dtype)
+
+# Get size
+print(a.itemsize)  # 4 Bytes
+print(b.itemsize)  # 8 Bytes
+
+# Get total size 
+print(a.nbytes) 
+print(b.size)
+
+a = np.array([[1,2,3,4,5,6,7],[8,9,10,11,12,13,14]])
+
 print(a)
 
+# I could prove that
+print(a.shape)
+    
+# Get a specific element [r, c]
+print(a[1,-1])
+
+# Get a specific row 
+print(a[0, :])    
+print(a[1, :])    
+
+# Get a specific column 
+print(a[:, 6])
+
+# Getting a little more fancy [startindex:endindex:stepsize]
+print(a[0, 1:-1:2])    
+
+a[0, 3] = 1000
+print(a)
+ 
+a[:,2] = 5   
+print(a)
+a[0:] = 100
+print(a)
+a[:,2] = 5   
+print(a)
+a[:,1] = 1   
+a[:,2] = 2   
+print(a)
+a[:,0] = 0   
+print(a)
+
+a[:,2] = [1,2]
+print(a)
+
+# 3D Example
+array_3D = np.array([[[1,2],[3,4]],[[5,6],[7,8]]]) 
+print(array_3D)
+
+# Get specific element (work outside in)
+
+print(array_3D[0,1,1])
+print(array_3D[0,0,0])
+print(array_3D[0,0,1])
+print(array_3D[0,1,0])
+print(array_3D[1,1,1])
+print(array_3D[1,0,1])
+
+# replace 
+print(array_3D[:,0,:])
+
+array_3D[:,1,:] = [[9,9],[8,8]]
+
+print(array_3D)
+
+# All 0s matrix
+print(np.zeros((2, 3, 3, 2)))
+
+# All 1s matrix
+all_1s = (np.ones((4,2,2), dtype='int32'))
+print(all_1s)
+print()
+
+# Anu another number 
+print(np.full((10, 10), 99, dtype='float32'))
+
+# Any other number (full_like)
+a = np.array([[1,2,3,4,5,6,7],[8,9,10,11,12,13,14]])
+print(np.full_like(a, 10))
+
+a = np.full_like(a, 150)
+print(a)
+
+print(np.random.rand(4,2,3))
+
+# Random decimal number 
+print(np.random.random_sample(a.shape))
+
+print(np.random.rand(4,2))
+
+# Random integer values     
+print(np.random.randint(100, size=(3,3)))
+print(np.random.randint(-500,1000, size=(10,10)))
+
+# the identity matrix -- In Turkish: Birim Matris
+print(np.identity(10))
+
+# Repeat an array
+arr = np.array([[1,2,3]])
+r1 = np.repeat(arr, 3, axis=0)
+print(r1)   
+    
+output = np.ones((5,5))    
+print(output)
+    
+z = np.zeros((3,3))
+z[1,1] = 9    
+print(z)
+output[1:-1,1:-1] = z    
+print(output)
+    
+# Be careful when copying arrays 
+a = np.array([1,2,3])
+b = a.copy()
+print(b)
+b[0] = 100
+print(b)    
+b[1] = 100
+b[2] = 100
+print('This is b: ', b)
+print("This is a: ", a)
+    
+arrayOne = np.array([1,2,3])    
+arrayTwo = arrayOne
+print('This is arrayTwo: ', arrayTwo)
+print('This is arrayOne: ', arrayOne)
+arrayTwo[0] = 1000     
+print('This is arrayTwo: ', arrayTwo)
+print('This is arrayOne: ', arrayOne)
+arrayOne = np.array([1,2,3])
+
+arrayTwo = arrayOne.copy()    
+arrayTwo[0] = 1000     
+print('This is arrayTwo: ', arrayTwo)
+print('This is arrayOne: ', arrayOne)
+
 #------------------------------------------------------------------------------
+# Mathematics
 
-import numpy as np 
+a = np.array([1,2,3,4])    
+print('This is a :', a)
+a = a / 2
+print('This is divided by two all elements in the array: ', a)    
+b = np.array([2, 2, 4, 4])     
+print(a + b)
+a = np.array([1,2,3,4])    
+print(a ** 2 )    
+print(a.dtype)    
 
-arr1 = np.array([1,2,3,4])
-arr2 = np.array([3,4,5,6])
+# Take the sin 
+print(np.tan(a))    
 
-newarr = np.union1d(arr1, arr2)
-print(newarr)
+a = np.ones((2,3))
+print(a)
+     
+b = np.full((3,2), 2)  
+print(b)   
 
+z = np.matmul(a,b)    
+print(z)
+    
+# Find determinand  
+c = np.identity(3)
+print(np.linalg.det(c))
+
+c = np.ones((3,3), dtype='int32')
+print(c)
+print(np.linalg.det(c))
+    
 #------------------------------------------------------------------------------
-# Finding Intersection 
+# Statistic
 
-import numpy as np
+stats = np.array([[10,20,30],[40,50,60]])
+print(stats)
 
-arr1 = np.array([1, 2, 3, 4])
-arr2 = np.array([3, 4, 5, 6])
+print(np.max(stats, axis=1))
+    
+print(np.sum(stats, axis=0))    
+    
+# Reorganizing arrays 
 
-newarr = np.intersect1d(arr1, arr2, assume_unique=True)
-print(newarr)
+before = np.array([[1,2,3,4],[5,6,7,8]])
+print(before)
 
-#------------------------------------------------------------------------------
-
-import numpy as np
-
-set1 = np.array([1,2,3,4])
-set2 = np.array([3,4,5,6])
-
-newarr = np.setdiff1d(set1, set2, assume_unique=True)
-print(newarr)
-
-#------------------------------------------------------------------------------
-import numpy as np 
-
-set1 = np.array([1,2,3,4])
-set2 = np.array([3,4,5,6])
-
-newarr = np.setxor1d(set1, set2, assume_unique=True)
-print(newarr)
-
-#------------------------------------------------------------------------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
+after = before.reshape((4, 2))
+print(after)
     
     
     
