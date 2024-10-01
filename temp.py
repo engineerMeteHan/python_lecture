@@ -6913,240 +6913,240 @@ thisList = ["apple", "banana", "cherry"]
 #------------------------------------------------------------------------------
 # NumPy Tutorial
 
-import numpy as np
+# import numpy as np
 
-a = np.array([1, 2, 3], dtype = 'int32')
-print(a)
-b = np.array([[9.0, 8.0, 7.0],[6.0, 5.0, 4.0]])
-print(b)
+# a = np.array([1, 2, 3], dtype = 'int32')
+# print(a)
+# b = np.array([[9.0, 8.0, 7.0],[6.0, 5.0, 4.0]])
+# print(b)
 
-# Get dimension 
-print(a.ndim)  
-print(b.ndim)
-print(a.shape)
-print(b.shape)
+# # Get dimension 
+# print(a.ndim)  
+# print(b.ndim)
+# print(a.shape)
+# print(b.shape)
 
-# Get Type 
-print(a.dtype)
-print(b.dtype)
+# # Get Type 
+# print(a.dtype)
+# print(b.dtype)
 
-# Get size
-print(a.itemsize)  # 4 Bytes
-print(b.itemsize)  # 8 Bytes
+# # Get size
+# print(a.itemsize)  # 4 Bytes
+# print(b.itemsize)  # 8 Bytes
 
-# Get total size 
-print(a.nbytes) 
-print(b.size)
+# # Get total size 
+# print(a.nbytes) 
+# print(b.size)
 
-a = np.array([[1,2,3,4,5,6,7],[8,9,10,11,12,13,14]])
+# a = np.array([[1,2,3,4,5,6,7],[8,9,10,11,12,13,14]])
 
-print(a)
+# print(a)
 
-# I could prove that
-print(a.shape)
+# # I could prove that
+# print(a.shape)
     
-# Get a specific element [r, c]
-print(a[1,-1])
+# # Get a specific element [r, c]
+# print(a[1,-1])
 
-# Get a specific row 
-print(a[0, :])    
-print(a[1, :])    
+# # Get a specific row 
+# print(a[0, :])    
+# print(a[1, :])    
 
-# Get a specific column 
-print(a[:, 6])
+# # Get a specific column 
+# print(a[:, 6])
 
-# Getting a little more fancy [startindex:endindex:stepsize]
-print(a[0, 1:-1:2])    
+# # Getting a little more fancy [startindex:endindex:stepsize]
+# print(a[0, 1:-1:2])    
 
-a[0, 3] = 1000
-print(a)
+# a[0, 3] = 1000
+# print(a)
  
-a[:,2] = 5   
-print(a)
-a[0:] = 100
-print(a)
-a[:,2] = 5   
-print(a)
-a[:,1] = 1   
-a[:,2] = 2   
-print(a)
-a[:,0] = 0   
-print(a)
+# a[:,2] = 5   
+# print(a)
+# a[0:] = 100
+# print(a)
+# a[:,2] = 5   
+# print(a)
+# a[:,1] = 1   
+# a[:,2] = 2   
+# print(a)
+# a[:,0] = 0   
+# print(a)
 
-a[:,2] = [1,2]
-print(a)
+# a[:,2] = [1,2]
+# print(a)
 
-# 3D Example
-array_3D = np.array([[[1,2],[3,4]],[[5,6],[7,8]]]) 
-print(array_3D)
+# # 3D Example
+# array_3D = np.array([[[1,2],[3,4]],[[5,6],[7,8]]]) 
+# print(array_3D)
 
-# Get specific element (work outside in)
+# # Get specific element (work outside in)
 
-print(array_3D[0,1,1])
-print(array_3D[0,0,0])
-print(array_3D[0,0,1])
-print(array_3D[0,1,0])
-print(array_3D[1,1,1])
-print(array_3D[1,0,1])
+# print(array_3D[0,1,1])
+# print(array_3D[0,0,0])
+# print(array_3D[0,0,1])
+# print(array_3D[0,1,0])
+# print(array_3D[1,1,1])
+# print(array_3D[1,0,1])
 
-# replace 
-print(array_3D[:,0,:])
+# # replace 
+# print(array_3D[:,0,:])
 
-array_3D[:,1,:] = [[9,9],[8,8]]
+# array_3D[:,1,:] = [[9,9],[8,8]]
 
-print(array_3D)
+# print(array_3D)
 
-# All 0s matrix
-print(np.zeros((2, 3, 3, 2)))
+# # All 0s matrix
+# print(np.zeros((2, 3, 3, 2)))
 
-# All 1s matrix
-all_1s = (np.ones((4,2,2), dtype='int32'))
-print(all_1s)
-print()
+# # All 1s matrix
+# all_1s = (np.ones((4,2,2), dtype='int32'))
+# print(all_1s)
+# print()
 
-# Anu another number 
-print(np.full((10, 10), 99, dtype='float32'))
+# # Anu another number 
+# print(np.full((10, 10), 99, dtype='float32'))
 
-# Any other number (full_like)
-a = np.array([[1,2,3,4,5,6,7],[8,9,10,11,12,13,14]])
-print(np.full_like(a, 10))
+# # Any other number (full_like)
+# a = np.array([[1,2,3,4,5,6,7],[8,9,10,11,12,13,14]])
+# print(np.full_like(a, 10))
 
-a = np.full_like(a, 150)
-print(a)
+# a = np.full_like(a, 150)
+# print(a)
 
-print(np.random.rand(4,2,3))
+# print(np.random.rand(4,2,3))
 
-# Random decimal number 
-print(np.random.random_sample(a.shape))
+# # Random decimal number 
+# print(np.random.random_sample(a.shape))
 
-print(np.random.rand(4,2))
+# print(np.random.rand(4,2))
 
-# Random integer values     
-print(np.random.randint(100, size=(3,3)))
-print(np.random.randint(-500,1000, size=(10,10)))
+# # Random integer values     
+# print(np.random.randint(100, size=(3,3)))
+# print(np.random.randint(-500,1000, size=(10,10)))
 
-# the identity matrix -- In Turkish: Birim Matris
-print(np.identity(10))
+# # the identity matrix -- In Turkish: Birim Matris
+# print(np.identity(10))
 
-# Repeat an array
-arr = np.array([[1,2,3]])
-r1 = np.repeat(arr, 3, axis=0)
-print(r1)   
+# # Repeat an array
+# arr = np.array([[1,2,3]])
+# r1 = np.repeat(arr, 3, axis=0)
+# print(r1)   
     
-output = np.ones((5,5))    
-print(output)
+# output = np.ones((5,5))    
+# print(output)
     
-z = np.zeros((3,3))
-z[1,1] = 9    
-print(z)
-output[1:-1,1:-1] = z    
-print(output)
+# z = np.zeros((3,3))
+# z[1,1] = 9    
+# print(z)
+# output[1:-1,1:-1] = z    
+# print(output)
     
-# Be careful when copying arrays 
-a = np.array([1,2,3])
-b = a.copy()
-print(b)
-b[0] = 100
-print(b)    
-b[1] = 100
-b[2] = 100
-print('This is b: ', b)
-print("This is a: ", a)
+# # Be careful when copying arrays 
+# a = np.array([1,2,3])
+# b = a.copy()
+# print(b)
+# b[0] = 100
+# print(b)    
+# b[1] = 100
+# b[2] = 100
+# print('This is b: ', b)
+# print("This is a: ", a)
     
-arrayOne = np.array([1,2,3])    
-arrayTwo = arrayOne
-print('This is arrayTwo: ', arrayTwo)
-print('This is arrayOne: ', arrayOne)
-arrayTwo[0] = 1000     
-print('This is arrayTwo: ', arrayTwo)
-print('This is arrayOne: ', arrayOne)
-arrayOne = np.array([1,2,3])
+# arrayOne = np.array([1,2,3])    
+# arrayTwo = arrayOne
+# print('This is arrayTwo: ', arrayTwo)
+# print('This is arrayOne: ', arrayOne)
+# arrayTwo[0] = 1000     
+# print('This is arrayTwo: ', arrayTwo)
+# print('This is arrayOne: ', arrayOne)
+# arrayOne = np.array([1,2,3])
 
-arrayTwo = arrayOne.copy()    
-arrayTwo[0] = 1000     
-print('This is arrayTwo: ', arrayTwo)
-print('This is arrayOne: ', arrayOne)
+# arrayTwo = arrayOne.copy()    
+# arrayTwo[0] = 1000     
+# print('This is arrayTwo: ', arrayTwo)
+# print('This is arrayOne: ', arrayOne)
 
-#------------------------------------------------------------------------------
-# Mathematics
+# #------------------------------------------------------------------------------
+# # Mathematics
 
-a = np.array([1,2,3,4])    
-print('This is a :', a)
-a = a / 2
-print('This is divided by two all elements in the array: ', a)    
-b = np.array([2, 2, 4, 4])     
-print(a + b)
-a = np.array([1,2,3,4])    
-print(a ** 2 )    
-print(a.dtype)    
+# a = np.array([1,2,3,4])    
+# print('This is a :', a)
+# a = a / 2
+# print('This is divided by two all elements in the array: ', a)    
+# b = np.array([2, 2, 4, 4])     
+# print(a + b)
+# a = np.array([1,2,3,4])    
+# print(a ** 2 )    
+# print(a.dtype)    
 
-# Take the sin 
-print(np.tan(a))    
+# # Take the sin 
+# print(np.tan(a))    
 
-a = np.ones((2,3))
-print(a)
+# a = np.ones((2,3))
+# print(a)
      
-b = np.full((3,2), 2)  
-print(b)   
+# b = np.full((3,2), 2)  
+# print(b)   
 
-z = np.matmul(a,b)    
-print(z)
+# z = np.matmul(a,b)    
+# print(z)
     
-# Find determinand  
-c = np.identity(3)
-print(np.linalg.det(c))
+# # Find determinand  
+# c = np.identity(3)
+# print(np.linalg.det(c))
 
-c = np.ones((3,3), dtype='int32')
-print(c)
-print(np.linalg.det(c))
+# c = np.ones((3,3), dtype='int32')
+# print(c)
+# print(np.linalg.det(c))
     
-#------------------------------------------------------------------------------
-# Statistic
+# #------------------------------------------------------------------------------
+# # Statistic
 
-stats = np.array([[10,20,30],[40,50,60]])
-print(stats)
+# stats = np.array([[10,20,30],[40,50,60]])
+# print(stats)
 
-print(np.max(stats, axis=1))
+# print(np.max(stats, axis=1))
     
-print(np.sum(stats, axis=0))    
+# print(np.sum(stats, axis=0))    
     
-# Reorganizing arrays 
+# # Reorganizing arrays 
 
-# before = np.array([[1,2,3,4],[5,6,7,8]])
-# print(before)
+# # before = np.array([[1,2,3,4],[5,6,7,8]])
+# # print(before)
 
-# after = before.reshape((2, 3))
-# print(after)
+# # after = before.reshape((2, 3))
+# # print(after)
     
-# Vertically stacking vectors
+# # Vertically stacking vectors
 
-v1 = np.array([1,2,3,4])
-v2 = np.array([5,6,7,8])
+# v1 = np.array([1,2,3,4])
+# v2 = np.array([5,6,7,8])
 
-newarr = np.vstack([v1, v2,v2,v2,v1])    
-print(newarr)
+# newarr = np.vstack([v1, v2,v2,v2,v1])    
+# print(newarr)
 
-# Horizontal stacks are pretty similar 
+# # Horizontal stacks are pretty similar 
 
-h1 = np.ones((2,4))
-h2 = np.zeros((2,2))    
+# h1 = np.ones((2,4))
+# h2 = np.zeros((2,2))    
    
-print(h1) 
-print(h2)
+# print(h1) 
+# print(h2)
     
-horizontalStack = np.hstack((h1,h2))
-print(horizontalStack)
+# horizontalStack = np.hstack((h1,h2))
+# print(horizontalStack)
 
-#-----------------------------------------------------------------------------
-# Load data from file 
-# Miscellaneous
+# #-----------------------------------------------------------------------------
+# # Load data from file 
+# # Miscellaneous
  
-# print(np.genfromtxt(r'C:\Users\User\Desktop\data.txt', delimiter=','))
+# # print(np.genfromtxt(r'C:\Users\User\Desktop\data.txt', delimiter=','))
 
-fileData = np.genfromtxt(r'C:\Users\User\Desktop\data.txt', delimiter=',')
-print(fileData.astype('int32'))
-fileData = fileData.astype('int32')
-# print(fileData)
+# fileData = np.genfromtxt(r'C:\Users\User\Desktop\data.txt', delimiter=',')
+# print(fileData.astype('int32'))
+# fileData = fileData.astype('int32')
+# # print(fileData)
 
 ## Boolean Masking and Advanced indexing 
 
@@ -7160,36 +7160,48 @@ fileData = fileData.astype('int32')
 
 # print(np.all (fileData > 50, axis=1))
  
-print((~ (fileData > 50) & (fileData < 100)))
+# print((~ (fileData > 50) & (fileData < 100)))
 
-custom_matrix = np.array([[1, 2, 3, 4, 5],
-                          [6, 7, 8, 9, 10],
-                          [11,12,13,14,15],
-                          [16,17,18,19,20],
-                          [21,22,23,24,25],
-                          [26,27,28,29,30]])
+# custom_matrix = np.array([[1, 2, 3, 4, 5],
+#                           [6, 7, 8, 9, 10],
+#                           [11,12,13,14,15],
+#                           [16,17,18,19,20],
+#                           [21,22,23,24,25],
+#                           [26,27,28,29,30]])
 
-print(custom_matrix)
-b = custom_matrix[2:4, 0:2]
-print(b)
-c = custom_matrix[[0,1,2,3], [1,2,3,4]]
-print(c)
-d = custom_matrix[[0,4,5], 3:]
-print(d)
+# print(custom_matrix)
+# b = custom_matrix[2:4, 0:2]
+# print(b)
+# c = custom_matrix[[0,1,2,3], [1,2,3,4]]
+# print(c)
+# d = custom_matrix[[0,4,5], 3:]
+# print(d)
 
+import numpy as np 
+  
+my_array = np.arange(8)
+print(my_array)
+print(type(my_array))
+my_array = np.arange(3, 8)
+print(my_array)
+my_array = np.arange(-1, 9.25, 0.5)
+print(my_array)
 
+# arrays from list 
 
+from_list = np.array([1,2,3], dtype = np.int8 )
+print(from_list)
+print(type(from_list))
+print(type(from_list[0]))
 
+# 2D array
 
+from_list = np.array([[1,2,3],[4,5,6]], dtype = np.int8)
+print(from_list)
+print(type(from_list))
 
-
-
-
-
-
-
-
-
+array_2d = np.array((np.arange(0, 8, 2), np.arange(1, 8, 2)))
+print(array_2d)
 
 
 
