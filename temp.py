@@ -7338,100 +7338,226 @@ thisList = ["apple", "banana", "cherry"]
 # # Lets move on to 2D array
 # arr2 = np.array([[1,2,3,4],[5,6,7,8]])
 # print('last element in second row :', arr2[0,1])
-# print('second element in second row :', arr2[1,1])
+# # print('second element in second row :', arr2[1,1])
 
-# # Let's move on 3D array
-# # Lemme just create a 3D arrat first 
-# print("last element in the second row is: ", arr2[-1,-1])
-# print(arr2)
-# print("last element in the second last element is: ", arr2[-2,-2])
+# # # Let's move on 3D array
+# # # Lemme just create a 3D arrat first 
+# # print("last element in the second row is: ", arr2[-1,-1])
+# # print(arr2)
+# # print("last element in the second last element is: ", arr2[-2,-2])
 
-# # This was all negative indexing 
-# # Create a 1D array and access the last element by using positive indexing
-# # negative indexing 
+# # # This was all negative indexing 
+# # # Create a 1D array and access the last element by using positive indexing
+# # # negative indexing 
+
+# # import numpy as np 
+
+# # arr0 = np.array(32)
+# # arr1 = np.array([1,2,3,4])    
+# # arr2 = np.array([[1,2,3,4],[2,3,4,1]])
+
+# # print("The dimeonsion of the first array:",arr0.ndim)
+# # print("The dimeonsion of the second array:",arr1.ndim)
+# # print("The dimeonsion of the third array:",arr2.ndim)
 
 # import numpy as np 
 
-# arr0 = np.array(32)
-# arr1 = np.array([1,2,3,4])    
-# arr2 = np.array([[1,2,3,4],[2,3,4,1]])
+# arr = np.array([1,2,3,4,5])
 
-# print("The dimeonsion of the first array:",arr0.ndim)
-# print("The dimeonsion of the second array:",arr1.ndim)
-# print("The dimeonsion of the third array:",arr2.ndim)
+# # Slice elements from index 1 to index 5 
 
-import numpy as np 
+# print(arr[1:4])
 
-arr = np.array([1,2,3,4,5])
+# # It has included the element at index 1 
+# # It does not include the element at index 4 
+# # so in general when we write arr[start:end]
+# # Start will be included in result while and wont be included in the results 
+# # Let's see what happens when we don't pass start 
+# print(arr)
+# print(arr[:2])
 
-# Slice elements from index 1 to index 5 
+# # Let's see what happends when we don't pass end 
+# print(arr[1:])
 
-print(arr[1:4])
+# # Here we did not pass the step size so bu default it is taken as 1 
+# # Now let's pass step size 
+# arr1 = np.array([1,2,3,4,5,6,7,8,9,0])
+# print(arr1)
+# print(arr1[0:4:1])
+# print(arr1[0:4:2])
+# print(arr1[0:8:2])
 
-# It has included the element at index 1 
-# It does not include the element at index 4 
-# so in general when we write arr[start:end]
-# Start will be included in result while and wont be included in the results 
-# Let's see what happens when we don't pass start 
-print(arr)
-print(arr[:2])
+# # here we return every other element from index 0 to 4 in array 1 and from 
+# # index 0 to 8 in array 2 
 
-# Let's see what happends when we don't pass end 
-print(arr[1:])
+# # now let's see how to return every other element in the entire array 
+# print(arr1[::2])
 
-# Here we did not pass the step size so bu default it is taken as 1 
-# Now let's pass step size 
-arr1 = np.array([1,2,3,4,5,6,7,8,9,0])
-print(arr1)
-print(arr1[0:4:1])
-print(arr1[0:4:2])
-print(arr1[0:8:2])
-
-# here we return every other element from index 0 to 4 in array 1 and from 
-# index 0 to 8 in array 2 
-
-# now let's see how to return every other element in the entire array 
-print(arr1[::2])
-
-# now let's start a 2D array:
-arr2 = np.array([[1.1,2,3,4],[5,6,7,8]])
-print(arr2)
+# # now let's start a 2D array:
+# arr2 = np.array([[1.1,2,3,4],[5,6,7,8]])
+# print(arr2)
  
-# slice elements from index 1 to index 3 (not included) in second row 
-print(arr2[1,1:3])
-print(arr2[0,1:3])
+# # slice elements from index 1 to index 3 (not included) in second row 
+# print(arr2[1,1:3])
+# print(arr2[0,1:3])
 
-# similarly we can slice 3D array 
-# assignment: create and slice a 3D array 
+# # similarly we can slice 3D array 
+# # assignment: create and slice a 3D array 
  
-# now can we slice with negative indexes?
-# sure we can 
-# I am just gonna print the existing array 
+# # now can we slice with negative indexes?
+# # sure we can 
+# # I am just gonna print the existing array 
 
-print(arr1)
+# print(arr1)
 
-# lets slice from index -3 to index -1
-print(arr1[-4:-1])
+# # lets slice from index -3 to index -1
+# print(arr1[-4:-1])
 
-print(arr2.dtype)
+# print(arr2.dtype)
 
-#------------------------------------------------------------------------------
+# # #------------------------------------------------------------------------------
+# # import numpy as np
+
+# # arr = np.array(["pen", "banana", "chalk"])
+# # print(arr.dtype)
+
+# # # lets take one more example
+
+# # arr1 = np.array([1,2,3,4], dtype='int64')
+# # print(arr1.dtype)
+
+# import numpy as np 
+
+# # lets create an array with data type 4 bytes integer 
+# arr = np.array([5,8,9,10], dtype = 'i8')  # 4bytes integer 
+# print(arr)
+# print(arr.dtype)
+
+# # now lets take one more example 
+# # lets create an array with data type string 
+# arrr2 = np.array([1,2,3,4] , dtype = 'S')
+# print(arrr2)
+# print(arrr2.dtype)
+
+# # now lets see what happens when datatype cant be converted 
+# arr1 = np.array([1, 2, 5], dtype = i4)
+
+# import numpy as np
+
+# arr = np.array([1.1, 2.1, 3.1])
+# new = arr.astype('i')
+# print("existing array is (float):", arr)
+# print("data type of existing array:",arr.dtype)
+# print("new array is (int):", new)
+# print("data type of new array:",new.dtype)
+
+# # now I am going to import numpy 
+
+# import numpy as np 
+
+# # now I am gonna create an array 
+# arr = np.array([1.2, 2.2, 7.3])
+# new = arr.astype(int)
+
+# print("The existing array (float): ", arr)
+# print("The existing arrays data type:", arr.dtype)
+# print("The new array (int):", new)
+# print("The new arrays data type:", new.dtype)
+
+# # change data type from integer to boolean 
+# import numpy as np
+
+# arr = np.array([10,14,14,11,2])
+# print(arr)
+# print(arr.dtype)
+
+# new = arr.astype(bool)
+
+# print(new.dtype)
+# print(new)
+
+# # these are boolean values
+
+# print()
+
 import numpy as np
 
-arr = np.array(["pen", "banana", "chalk"])
-print(arr.dtype)
+arr = np.array([1,2,3,4,5])
+x = arr.view()
+print(arr)
+print(x)
 
-# lets take one more example
+# now let's make a change to original array 
 
-arr1 = np.array([1,2,3,4], dtype='int64')
-print(arr1.dtype)
+arr[0] = 69
 
- 
+print(arr)
+print(x)
 
+# We can see that view is affected by the changes made to the original array 
+# now lets move on to copy 
 
+y = arr.copy()
+print(y)
+print(arr)
+print(x)
 
+# let's make change one more time 
+arr[2] = 100
+print(arr)
+print(y)
+print(x)
 
+# So The copy y is not affected by the changes while the view x is affected 
 
+# We know that copies own data 
+# and view does not own the data 
+
+# import numpy as np
+
+# arr = np.array([1,2,3,4,5,6])
+
+# x = arr.view()
+# y = arr.copy()
+
+# print(x.base)
+# print(y.base)
+
+# # so x.base returns us the original array.
+
+# # Array shape 
+
+import numpy as np
+
+# Starting with 0-D array 
+arr0 = np.array(19)        # 0-D array
+print(arr0)
+print(arr0.shape)
+
+# 1-D array
+arr1 = np.array([1,2,3,4,5,6,7,8,9])      # 1-D array
+print(arr1)
+print(arr1.shape)
+
+# 2-D array 
+arr2 = np.array([[1,2,3,4],[5,6,7,8]])
+print(arr2)
+print("The shape of the arr2 (2 rows and 4 columns: (2x4)): ",arr2.shape)
+
+# 4-D array 
+arr3 = np.array([[[[1,2,3,8,56,45,1525,1254,254,2,54,2,454,2],
+                   [10,20,30,80,5600,450,15250,12504,2054,2,54,2,454,2]]],
+                 [[[1,2,3,8,56,45,1525,1254,254,2,54,2,454,2],
+                   [1,2,3,8,56,45,1525,1254,254,2,540,20,454,2]]]])
+print(arr3)
+print(arr3.shape)
+
+# 4-D array 
+arr4 = np.array([[[[1,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4],[1,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4]]],
+                 [[[1,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4],[1,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4]]]])
+
+print(arr4)
+print(arr4.shape)
 
 
 
