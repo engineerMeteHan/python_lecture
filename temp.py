@@ -7384,36 +7384,49 @@ print(arr[1:])
 arr1 = np.array([1,2,3,4,5,6,7,8,9,0])
 print(arr1)
 print(arr1[0:4:1])
+print(arr1[0:4:2])
+print(arr1[0:8:2])
 
+# here we return every other element from index 0 to 4 in array 1 and from 
+# index 0 to 8 in array 2 
 
+# now let's see how to return every other element in the entire array 
+print(arr1[::2])
 
+# now let's start a 2D array:
+arr2 = np.array([[1.1,2,3,4],[5,6,7,8]])
+print(arr2)
+ 
+# slice elements from index 1 to index 3 (not included) in second row 
+print(arr2[1,1:3])
+print(arr2[0,1:3])
 
+# similarly we can slice 3D array 
+# assignment: create and slice a 3D array 
+ 
+# now can we slice with negative indexes?
+# sure we can 
+# I am just gonna print the existing array 
 
+print(arr1)
 
+# lets slice from index -3 to index -1
+print(arr1[-4:-1])
 
+print(arr2.dtype)
 
+#------------------------------------------------------------------------------
+import numpy as np
 
+arr = np.array(["pen", "banana", "chalk"])
+print(arr.dtype)
 
+# lets take one more example
 
+arr1 = np.array([1,2,3,4], dtype='int64')
+print(arr1.dtype)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+ 
 
 
 
