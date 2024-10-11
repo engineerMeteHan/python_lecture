@@ -227,3 +227,14 @@ pip show numpy
 runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
 pip show numpy 
 runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+pip show numpy 
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+runcell(0, 'C:/Users/User/.spyder-py3/temp.py')
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+pip show numpy 
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+
+## ---(Tue Oct  8 20:24:02 2024)---
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')
+runcell(0, 'C:/Users/User/.spyder-py3/temp.py')
+runfile('C:/Users/User/.spyder-py3/temp.py', wdir='C:/Users/User/.spyder-py3')

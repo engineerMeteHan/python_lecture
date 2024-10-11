@@ -7089,7 +7089,7 @@ thisList = ["apple", "banana", "cherry"]
 # b = np.full((3,2), 2)  
 # print(b)   
 
-# z = np.matmul(a,b)    
+# z = np.  (a,b)    
 # print(z)
     
 # # Find determinand  
@@ -7177,217 +7177,213 @@ thisList = ["apple", "banana", "cherry"]
 # d = custom_matrix[[0,4,5], 3:]
 # print(d)
 
+# import numpy as np 
+  
+# my_array = np.arange(8)
+# print(my_array)
+# print(type(my_array))
+# my_array = np.arange(3, 8)
+# print(my_array)
+# my_array = np.arange(-1, 9.25, 0.5)
+# print(my_array)
+
+# # arrays from list 
+
+# from_list = np.array([1,2,3], dtype = np.int8 )
+# print(from_list)
+# print(type(from_list))
+# print(type(from_list[0]))
+
+# # 2D array
+
+# from_list = np.array([[1,2,3],[4,5,6]], dtype = np.int8)
+# print(from_list)
+# print(type(from_list))
+
+# array_2d = np.array((np.arange(0, 8, 2), np.arange(1, 8, 2)))
+# array_2d = array_2d.reshape((2, 2, 2))
+
+# print(array_2d)
+# #print("1D shape: ", my_array.shape)
+# print("2D shape: ", array_2d.shape)
+
+# # Empty arrays 
+# # empty_array = np.zeros((2,2))
+# # empty_array = np.ones((2,2))
+
+# # empty_array = np.empty((2,2,2))
+# # print(empty_array)
+
+
+# eye_array = np.eye(3 )
+# eye_array[eye_array == 0] = 2
+# eye_array[eye_array < 2] = 9
+# eye_array[2:] = 3
+# eye_array[1:, :2] = 4
+# print(eye_array, "\n\n")
+
+# sorted_array = np.sort(eye_array, axis=0, kind="heapsort")
+# print(sorted_array)
+
+# # copy arrays 
+# my_view = sorted_array.view()  # In this situation, the original value of sorted array is effected
+# my_copy = sorted_array.copy()  # In this situation, the original value of sorted array is not effected 
+
+# my_view = my_view.reshape((3,3,1))
+# print(my_view, "\n")
+# print(sorted_array)
+
+#------------------------------------------------------------------------------
+
+# NEW NUMPY COURSE
+
+# d = {'1', 'A'}
+
+# a = np.array([1,2,3,4,5])
+# print(a)
+# print(a[1])
+# print(a[1:])
+# print(a[:-2])
+
+# a[0] = 110
+# a[2] = 110
+# a[3] = 1100
+# a[4] = 11000
+
+# print(a)
+
+# # multi-dimentional arrays 
+
+# a_mul = np.array([[[1,2,3,1],
+#                    [4,5,6,1],
+#                    [7,8,9,1]],
+#                   [[1,1,1,1],
+#                    [1,1,1,1],
+#                    [1,1,1,1]]])
+
+# print(a_mul.shape)      # (2, 3, 4) = 24  
+# print(a_mul.ndim)       # 3 will give us number of dimensions 
+# print(a_mul.size)       # 24, the size of whole array, this will give us the amount of elements 
+# print(a_mul.dtype)
+
+# a = np.array([[1, 2, 3],
+#               [4, d, 6],
+#               [7, 8, 9]], dtype = "<U7")
+
+# print(a.dtype)
+# print(type(a[1][0]))
+
+# a = np.full((10,10,10,10 ), 10)
+# print(a)
+
+# a = np.zeros((10,5,2))
+# print(a)
+
+# a = np.ones((10,5,2))
+# print(a)
+
+# a = np.empty((5,5,5))
+# print(a)
+
+# x_values = np.arange(0, 1005, 5)
+# print(x_values)
+
+# x_values = np.linspace(0, 1000, 1001)
+# print(x_values)
+
+
+# print(np.nan)
+# print(np.inf)
+
+# print(np.sqrt(-1))
+# print(np.array([10]) / 0)
+
+# a = np.array([[10,20,30,40,50,60],
+#               [70,80,90,100,110,120],
+#               [130,140,150,160,170,180],
+#               [180,190,200,210,220,230]])
+
+# try:
+#     np.savetxt(r"C:\Users\User\Desktop\data.txt", a, delimiter=',')
+# except:
+#     print("This is an Error")
+
+# a = np.array([[0,1,2,34,56,8],
+#               [12,10,12,141,52,63]])
+
+# # print(a)
+# np.savetxt(r"C:\Users\User\Desktop\data.txt", a, delimiter=",")
+
+# a = np.loadtxt(r"C:\Users\User\Desktop\data.txt", delimiter=',')
+# print(a) 
+ 
+#------------------------------------------------------------------------------
+# Another numpy Course 
+ 
+# INDEXING
+
+# import numpy as np
+
+# # Let's start 1-D array
+# arr1 = np.array([2,3,1,5,3,2,6])
+
+# # print(arr1[6])
+
+# # arr1[6] = 1000
+# # print(arr1)
+
+# # I can also perform operation 
+# print(arr1[1] - arr1[3])
+
+# # Lets move on to 2D array
+# arr2 = np.array([[1,2,3,4],[5,6,7,8]])
+# print('last element in second row :', arr2[0,1])
+# print('second element in second row :', arr2[1,1])
+
+# # Let's move on 3D array
+# # Lemme just create a 3D arrat first 
+# print("last element in the second row is: ", arr2[-1,-1])
+# print(arr2)
+# print("last element in the second last element is: ", arr2[-2,-2])
+
+# # This was all negative indexing 
+# # Create a 1D array and access the last element by using positive indexing
+# # negative indexing 
+
+# import numpy as np 
+
+# arr0 = np.array(32)
+# arr1 = np.array([1,2,3,4])    
+# arr2 = np.array([[1,2,3,4],[2,3,4,1]])
+
+# print("The dimeonsion of the first array:",arr0.ndim)
+# print("The dimeonsion of the second array:",arr1.ndim)
+# print("The dimeonsion of the third array:",arr2.ndim)
+
 import numpy as np 
-  
-my_array = np.arange(8)
-print(my_array)
-print(type(my_array))
-my_array = np.arange(3, 8)
-print(my_array)
-my_array = np.arange(-1, 9.25, 0.5)
-print(my_array)
 
-# arrays from list 
+arr = np.array([1,2,3,4,5])
 
-from_list = np.array([1,2,3], dtype = np.int8 )
-print(from_list)
-print(type(from_list))
-print(type(from_list[0]))
+# Slice elements from index 1 to index 5 
 
-# 2D array
+print(arr[1:4])
 
-from_list = np.array([[1,2,3],[4,5,6]], dtype = np.int8)
-print(from_list)
-print(type(from_list))
+# It has included the element at index 1 
+# It does not include the element at index 4 
+# so in general when we write arr[start:end]
+# Start will be included in result while and wont be included in the results 
+# Let's see what happens when we don't pass start 
+print(arr)
+print(arr[:2])
 
-array_2d = np.array((np.arange(0, 8, 2), np.arange(1, 8, 2)))
-print(array_2d)
+# Let's see what happends when we don't pass end 
+print(arr[1:])
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# Here we did not pass the step size so bu default it is taken as 1 
+# Now let's pass step size 
+arr1 = np.array([1,2,3,4,5,6,7,8,9,0])
+print(arr1)
+print(arr1[0:4:1])
 
 
 
@@ -7718,309 +7714,6 @@ print(array_2d)
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
 
 
 
