@@ -7480,33 +7480,33 @@ thisList = ["apple", "banana", "cherry"]
 
 # print()
 
-import numpy as np
+# import numpy as np
 
-arr = np.array([1,2,3,4,5])
-x = arr.view()
-print(arr)
-print(x)
+# arr = np.array([1,2,3,4,5])
+# x = arr.view()
+# print(arr)
+# print(x)
 
-# now let's make a change to original array 
+# # now let's make a change to original array 
 
-arr[0] = 69
+# arr[0] = 69
 
-print(arr)
-print(x)
+# print(arr)
+# print(x)
 
-# We can see that view is affected by the changes made to the original array 
-# now lets move on to copy 
+# # We can see that view is affected by the changes made to the original array 
+# # now lets move on to copy 
 
-y = arr.copy()
-print(y)
-print(arr)
-print(x)
+# y = arr.copy()
+# print(y)
+# print(arr)
+# print(x)
 
-# let's make change one more time 
-arr[2] = 100
-print(arr)
-print(y)
-print(x)
+# # let's make change one more time 
+# arr[2] = 100
+# print(arr)
+# print(y)
+# print(x)
 
 # So The copy y is not affected by the changes while the view x is affected 
 
@@ -7527,49 +7527,124 @@ print(x)
 
 # # Array shape 
 
-import numpy as np
+# import numpy as np
 
-# Starting with 0-D array 
-arr0 = np.array(19)        # 0-D array
-print(arr0)
-print(arr0.shape)
+# # Starting with 0-D array 
+# arr0 = np.array(19)        # 0-D array
+# print(arr0)
+# print(arr0.shape)
 
-# 1-D array
-arr1 = np.array([1,2,3,4,5,6,7,8,9])      # 1-D array
-print(arr1)
-print(arr1.shape)
+# # 1-D array
+# arr1 = np.array([1,2,3,4,5,6,7,8,9])      # 1-D array
+# print(arr1)
+# print(arr1.shape)
 
-# 2-D array 
-arr2 = np.array([[1,2,3,4],[5,6,7,8]])
-print(arr2)
-print("The shape of the arr2 (2 rows and 4 columns: (2x4)): ",arr2.shape)
+# # 2-D array 
+# arr2 = np.array([[1,2,3,4],[5,6,7,8]])
+# print(arr2)
+# print("The shape of the arr2 (2 rows and 4 columns: (2x4)): ",arr2.shape)
 
-# 4-D array 
-arr3 = np.array([[[[1,2,3,8,56,45,1525,1254,254,2,54,2,454,2],
-                   [10,20,30,80,5600,450,15250,12504,2054,2,54,2,454,2]]],
-                 [[[1,2,3,8,56,45,1525,1254,254,2,54,2,454,2],
-                   [1,2,3,8,56,45,1525,1254,254,2,540,20,454,2]]]])
-print(arr3)
-print(arr3.shape)
+# # 4-D array 
+# arr3 = np.array([[[[1,2,3,8,56,45,1525,1254,254,2,54,2,454,2],
+#                    [10,20,30,80,5600,450,15250,12504,2054,2,54,2,454,2]]],
+#                  [[[1,2,3,8,56,45,1525,1254,254,2,54,2,454,2],
+#                    [1,2,3,8,56,45,1525,1254,254,2,540,20,454,2]]]])
+# print(arr3)
+# print(arr3.shape)
 
-# 4-D array 
-arr4 = np.array([[[[1,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4],[1,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4]]],
-                 [[[1,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4],[1,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4]]]])
+# # 4-D array 
+# arr4 = np.array([[[[1,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4],[1,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4]]],
+#                  [[[1,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4],[1,2,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4]]]])
 
-print(arr4)
-print(arr4.shape)
+# print(arr4)
+# print(arr4.shape)
 
+# Pandas is a Python Library.
+# Pandas is used to analyze data.
+# We have created 14 tutorial pages for you to learn more about Pandas
+# Pandas is a Python Library used for working with data sets.
 
+# import pandas 
 
+# mydataset = {
+#     'cars': ["BMW", "Volvo","Ford"],
+#     'passing': [3, 7, 2]
+# }
 
+# myvar = pandas.DataFrame(mydataset)
+# print(myvar)
 
+# Creating a simple Pandas Series from a list 
 
+# import pandas as pd 
 
+# a = [1,7,28,58,65,2,10,23,2,0]
 
+# myvar = pd.Series(a)
+# print(myvar)
 
+# print(myvar[0])
 
+# import pandas as pd 
 
+# a = [1, 7, 2]
+# myvar = pd.Series(a, index = ["x", "y", "z"])
+# print(myvar)
+# print(myvar["z"])
 
+#-------------------------------------------------------------------------------
+# Pandas DataFrames 
+
+# what is a DataFrame?
+
+# A Pandas dataframe is a 2 Dimensional data structure, like a 2-D array, or a 
+# table with rows and columns  
+
+# create a simple dataframe 
+
+# import pandas as pd 
+
+# data = {
+#     "calories": [420, 380, 390],
+#     "duration": [50, 40, 45],
+#     "Metehan": [85,996,85]    
+# }
+
+# # Load data into a DataFrame object 
+# df = pd.DataFrame(data)
+# print(df)
+
+# # refer to the row index 
+# print(df.loc[0])
+# print(df.loc[1])
+# print(df.loc[2])
+
+# # This example returns a Pandas Series 
+# # use a list of indexes 
+
+# print(df.loc[[0]])
+
+# Note: When using [], The result is a Pandas DataFrame 
+
+# Add a list names to give each row a name 
+
+# import pandas as pd
+
+# data = {
+#      "calories": [150, 380, 390],
+#      "duration": [50, 58, 96]      
+# }
+
+# df = pd.DataFrame(data, index = ["day1","day2","day3"])
+# # print(df)
+
+# # refer to the named index 
+# print(df.loc["day2"])
+
+import pandas as pd 
+
+df = pd.read_csv(r'C:\Users\User\Downloads\data.csv')
+print(df.to_string())
 
 
 
