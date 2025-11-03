@@ -7636,131 +7636,225 @@ thisList = ["apple", "banana", "cherry"]
 # }
 
 # df = pd.DataFrame(data, index = ["day1","day2","day3"])
-# # print(df)
+# # # print(df)
 
-# # refer to the named index 
-# print(df.loc["day2"])
+# # # refer to the named index 
+# # print(df.loc["day2"])
 
-import pandas as pd 
+# import pandas as pd 
 
-df = pd.read_csv(r'C:\Users\User\Downloads\data.csv')
-print(df.to_string())
+# df = pd.read_csv(r'C:\Users\User\Downloads\data.csv')
+# print(df.to_string())
 
+# # Tip: use to_string() to print the entire DataFrame 
 
+# import numpy as np
 
+# arr = np.array([1,0,3,0,1])
+# print(arr)
+# print(arr.dtype)
+# new = arr.astype(bool)
+# print(new)
+# print(new.dtype)
 
+# import numpy as np
 
+# # starting with 0D array
 
+# arr0 = np.array(19)
+# print(arr0)
+# print(arr0.shape)
 
+# # empty tuple 
+# # 1D array 
 
+# arr1 = np.array([1,2,3,4,5,6,7,8,9])
+# print(arr1)
+# print(arr1.shape)
+ 
+# # 2D array 
 
+# arr2 = np.array([[1,2,3,4],[5,6,7,8]])
+# print(arr2)
+# print(arr2.shape)
 
+# # 3D array
+# arr3 = np.array([[[1,2,3],[2,3,4]],[[1,3,2],[3,4,2]]])
+# # print(arr3)
+# # print(arr3.shape)
 
+# import numpy as np
 
+# # reshape from 1d to 2d
 
+# # arr = np.array([1,2,3,4,5,6,3,2,1,2,3,4])
 
+# # convert the 1d array with 12 elements into a 2d Array 
+# # newarr = arr.reshape(4, 3)
+# # print(newarr)
 
+# # so we have 4 rows with 3 elements each 
+# # reshaoe from 1d to 3d 
 
+# # newarr = arr.reshape(2,3,2)
+# # print(newarr)
+ 
+# # observation?
+# # product of parameters = number of elements in 1 d array 
 
+# # Can we reshape into any shape 
+# # the answer is no 
+# # So, we can not reshape into any shape 
 
+# # Let's see an example 
 
+# # Lemme create an array
+ 
+# arr = np.array([1,2,3,4,5,6,7,8])
 
+# # it has 8 elements 
 
+# # We can make a 2D array with 4 rows and 2 columns
+# # We can make a 2D arrat with 2 rows and 4 columns 
+# # We can't make a 2D array with 3 rows and 4 columns because that would require 3*4 = 12 
+# # elements but we have only 8 elements 
 
+# arrnew = arr.reshape(4, 2)  # 4 rows and 2 columns 
+# print(arrnew)
 
+# arrnew = arr.reshape(2, 4) # 2 rows and 4 columns
+# print(arrnew)
 
+# arrnew = arr.reshape(8,1  )
+# print(arrnew)
 
+# import numpy as np
 
+# arr = np.array([1,2,3,4,5,6,7,8,9]) 
+# print(arr.reshape(3, 3).base)
 
+# import numpy as np 
 
+# arr = np.array([1,2,1,3,2,4,2,3])
+# newarr = arr.reshape(2, 2, -1)
+# print("original array:", arr)
+
+# print("automatically calculeted array: ", newarr)
+# # print(newarr.shape)
+
+# import numpy as np
+
+# # lemme create a 2D array 
+
+# arr2 = np.array([[1,2,3,4],[5,6,7,8]])
 
+# print(arr2)
+# print("shape of the original array:", arr2.shape)
+# newarr = arr2.reshape(-1)
+# print(newarr)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# arr3 = np.array([[[[1,2,3,4],[5,6,7,8],[7,8,9,52],[25,36,58,41]]]])
+# print(arr3)
+# print(arr3.shape)
+# newarr = arr3.reshape(-1) # Flattened array
+# print(newarr)
+# # print(newarr.shape)
+
+# import numpy as np 
+
+# # Let's create a 2d array first 
+
+# arr2 = np.array([[1,2,3,],[4,5,6]])
+# print(arr2,"\n")
+
+# print(np.transpose(arr2))
+
+# arr3 = np.array([[[1,2,3,4,5],[6,7,9,8,10]],[[11,12,13,14,15],[16,17,18,15,10]]])
+# print(arr3, "\n")
+# print(np.transpose(arr3))
+# print(arr3.shape)
+
+import numpy as np 
+
+# let's create a 1D array first 
+arr = np.array([1,2,3,4,5,6,8,8])
+# now let's reshape this array
+x = arr.reshape(4,2)
+# now let's print the original array, array after reshaping and the transpose original array
+print("original array : ", arr)
+print("after reshaping : ", x)
+
+print(x)
+print(np.transpose(x))
+
+# So we have fulfilled the requirements of the question 
+x = 50 
+print(x)
+x = 60.6
+print(x)
+x = "hello world"
+print(x)
+x = ["geek", "for", "geeks"] # list
+print(x)
+x = ("geek", "for", "geeks") # tuple
+print(x)
+a = 5
+print(type(a))
+b = 5.0
+print(type(b))
+c = 2 + 4j
+print(type(c))
+
+s = 'welcome to the geeks wprld'
+print(s)
+
+# check data type
+print(type(s))
+
+# Access string with index
+print(s[1])
+print(s[2])
+print(s[3])
+print(s[0])
+
+a = []
+
+a = [1, 2, 3]
+print(a)
+
+b = ["geeks", "for", "geeks", 4, 5]
+print(b) 
+a = ["geeks", "for", "geesk"]
+print("acessing element from the list")
+print(a[0])
+print(a[2])
+
+# initialize empty tuple 
+tup = ()
+
+tup1 = ("geeks", "for")
+print("\nTuple with the use of string: ", tup1)
+
+tup1 = (1, 2, 3, 4, 5, 6)
+
+print(tup1[0])
+print(tup1[-1])
+print(tup1[-3])
+
+print(type(True))
+print(type(False))
+
+if 1: 
+    print("1 is truthy")
+
+if not 0: 
+    print("0 is falsy")
+
+s1 = set()
+s1 = set("geeksforgeeks")
+print("set with the use of the string: ", s1)
+s2 = set(["geeks", "for", "geeks"])
+print("set with the use of list: ", s2)
 
 
 
