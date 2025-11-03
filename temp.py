@@ -7855,39 +7855,113 @@ s1 = set("geeksforgeeks")
 print("set with the use of the string: ", s1)
 s2 = set(["geeks", "for", "geeks"])
 print("set with the use of list: ", s2)
+print("---------------------------------------------------------")
+set1 = set(["geeks", "for", "geeks"])
+print(set1)
 
+# loop through set
+for i in set1:
+    print(i, end = " ")  # prints elements one by one 
+print("geeks" in set1)
 
+d = {}
 
+d = {1: "geeks", 2: "for", 3: "geeks"}
+print(d)
 
+# creating dictionary using dict() constructor
+d1 = dict({1: "geeks", 2: "for", 3: "geeks"}) 
+print(d1)
 
+d = {1: "metehanGencer", "name": "for", 3: "geeks"}
 
+print(d['name'])
 
+# accessing a element using get 
+print(d.get(1))
 
+a = 10.5
+b = -3.14
+c = 2.0
+d = 1.23e4 # Scientific notation (1.23 x 10^4 = 12300.0) 
+e = 5e-3        # Scientific notation (5 x 10 ^ -3 = 0.005)
+print(a,b,c,d,e)
 
+f = 2.75 
+ratio = f.as_integer_ratio()
+print(ratio)
 
+f = 5.5
+print(f.conjugate())
 
+s = "0x1.91eb851eb851fp+1"
+a = float.fromhex(s)
+print(a)     
 
+f = 3.14
+print(f.hex())
 
+print((4.0).is_integer())
+print((4.5).is_integer())
 
+f = -7.3
+print(f.__abs__())
+print(abs(f))
 
+a = -10.152
+print(a.__abs__())
 
+a = 5.5
+b = 2.2
+print(a.__add__(b))
+print(a+b)
 
+a = 10.5
+b = 3.2
 
+print(a.__sub__(b))
+print(a-b)
 
+a = 4.2
+b =     2.0
 
+print(a.__mul__(b))
+print(a*b)
 
+a = 7.5 
+b = 2.5
+print(a.__floordiv__(b))
+print(a/b)
 
+a = 10.5
+b = 4.0
 
+print(a.__mod__(b))
+print(a%b)
+a = 3.0
+b = 2.0
 
+print(a.__pow__(b))
+print(a ** b)
 
+f = 3.14159
+print(f.__round__(2))
+print(round(f, 2))      # same as line 7948
 
+#------------------------------------------------------------------
+# display the power of 2 using anonymous function 
 
+#terms = 10 
 
+# uncomment code below to take input from the user 
+terms = int(input("How many terms? "))
 
-
-
-
-
+# use anonymous function 
+result = list(map(lambda x: 2 ** x, range(terms)))
+print("New Code********************")
+print("The total terms are: ", terms)
+for i in range(terms):
+    print("2 raised to power", i, "is", result[i])
 
 
 
